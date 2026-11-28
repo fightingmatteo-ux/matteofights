@@ -39,7 +39,7 @@
         "21:00"
       ],
       "topic": "Combat Sports",
-      "last_slot": "2026-11-28T15:00:00Z"
+      "last_slot": "2026-11-28T20:30:00Z"
     },
     "facebook_slides": {
       "enabled": false,
@@ -2352,7 +2352,14 @@
         "id": "taWqfPfhKqY",
         "url": "https://youtube.com/shorts/taWqfPfhKqY",
         "privacy": "public"
+      },
+      "threads": {
+        "status": "posted",
+        "at": "2026-11-28T20:36:43Z",
+        "id": "18117094226057029",
+        "url": "https://www.threads.com/@matteofights/post/DgTIJ9VhpzI"
       }
-    }
+    },
+    "lst-2026-11-25-make-them-miss": {}
   }
 }
