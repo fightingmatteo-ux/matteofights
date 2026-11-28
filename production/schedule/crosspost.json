@@ -27,7 +27,7 @@
         "19:00"
       ],
       "privacy_note": "Matteo: 'youtube approved' (2026-10-16). If YouTube still forces private, the audit isn't through yet.",
-      "last_slot": "2026-11-28T17:30:00Z"
+      "last_slot": "2026-11-28T21:00:00Z"
     },
     "threads": {
       "enabled": true,
@@ -2360,6 +2360,14 @@
         "url": "https://www.threads.com/@matteofights/post/DgTIJ9VhpzI"
       }
     },
-    "lst-2026-11-25-make-them-miss": {}
+    "lst-2026-11-25-make-them-miss": {
+      "youtube": {
+        "status": "posted",
+        "at": "2026-11-28T21:06:12Z",
+        "id": "TJYmfwusoI0",
+        "url": "https://youtube.com/shorts/TJYmfwusoI0",
+        "privacy": "public"
+      }
+    }
   }
 }
