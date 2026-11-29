@@ -5973,7 +5973,7 @@
       "caption_file": "production/listicles/2026-11-26-calmer-not-angrier/caption.txt",
       "strategy": "MANUAL",
       "thumb_offset_ms": 500,
-      "not_before": "2026-11-26T23:30:00Z",
+      "not_before": "2026-11-30T23:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
       "status": "queued",
@@ -5993,7 +5993,7 @@
       "caption_file": "production/listicles/2026-11-27-steal-from-saenchai/caption.txt",
       "strategy": "MANUAL",
       "thumb_offset_ms": 500,
-      "not_before": "2026-11-27T23:30:00Z",
+      "not_before": "2026-12-01T23:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
       "status": "queued",
@@ -6013,7 +6013,7 @@
       "caption_file": "production/listicles/2026-11-28-friends-dont-get-it/caption.txt",
       "strategy": "MANUAL",
       "thumb_offset_ms": 500,
-      "not_before": "2026-11-28T23:30:00Z",
+      "not_before": "2026-12-02T23:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
       "status": "queued",
@@ -6033,7 +6033,7 @@
       "caption_file": "production/listicles/2026-11-29-rather-train/caption.txt",
       "strategy": "MANUAL",
       "thumb_offset_ms": 500,
-      "not_before": "2026-11-29T23:30:00Z",
+      "not_before": "2026-12-03T23:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
       "status": "queued",
@@ -6053,7 +6053,7 @@
       "caption_file": "production/listicles/2026-11-30-stop-squaring-up/caption.txt",
       "strategy": "MANUAL",
       "thumb_offset_ms": 500,
-      "not_before": "2026-11-30T23:30:00Z",
+      "not_before": "2026-12-04T23:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
       "status": "queued",
@@ -6073,7 +6073,7 @@
       "caption_file": "production/listicles/2026-12-01-gym-longer-than-most/caption.txt",
       "strategy": "MANUAL",
       "thumb_offset_ms": 500,
-      "not_before": "2026-12-01T23:30:00Z",
+      "not_before": "2026-12-05T23:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
       "status": "queued",
@@ -6093,7 +6093,7 @@
       "caption_file": "production/listicles/2026-12-02-fun-and-serious/caption.txt",
       "strategy": "MANUAL",
       "thumb_offset_ms": 500,
-      "not_before": "2026-12-02T23:30:00Z",
+      "not_before": "2026-12-06T23:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
       "status": "queued",
@@ -6116,10 +6116,11 @@
       "not_before": "2026-11-27T02:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "read",
       "app_audio": "id:576492425503806 Echo Sax Endless - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-11-26-set-up-head-kick-music.mp4"
+      "video_asset_music": "lst-2026-11-26-set-up-head-kick-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-11-27-liver-shot",
@@ -6136,10 +6137,11 @@
       "not_before": "2026-11-28T02:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "protocol",
       "app_audio": "id:530317382955170 Echo Sax End - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-11-27-liver-shot-music.mp4"
+      "video_asset_music": "lst-2026-11-27-liver-shot-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-11-28-keeps-clinching",
@@ -6156,10 +6158,11 @@
       "not_before": "2026-11-29T02:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "protocol",
       "app_audio": "id:496614019576474 Echo Sax Feeling Blue - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-11-28-keeps-clinching-music.mp4"
+      "video_asset_music": "lst-2026-11-28-keeps-clinching-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-11-29-stop-telegraphing",
@@ -6176,10 +6179,11 @@
       "not_before": "2026-11-30T02:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "read",
       "app_audio": "id:530317382955170 Echo Sax End - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-11-29-stop-telegraphing-music.mp4"
+      "video_asset_music": "lst-2026-11-29-stop-telegraphing-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-11-30-spar-someone-better",
@@ -6196,10 +6200,11 @@
       "not_before": "2026-12-01T02:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "read",
       "app_audio": "id:576492425503806 Echo Sax Endless - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-11-30-spar-someone-better-music.mp4"
+      "video_asset_music": "lst-2026-11-30-spar-someone-better-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-12-01-defend-uppercut",
@@ -6216,10 +6221,11 @@
       "not_before": "2026-12-02T02:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "read",
       "app_audio": "id:530317382955170 Echo Sax End - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-12-01-defend-uppercut-music.mp4"
+      "video_asset_music": "lst-2026-12-01-defend-uppercut-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-12-02-switch-hitter",
@@ -6236,10 +6242,11 @@
       "not_before": "2026-12-03T02:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "protocol",
       "app_audio": "id:496614019576474 Echo Sax Feeling Blue - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-12-02-switch-hitter-music.mp4"
+      "video_asset_music": "lst-2026-12-02-switch-hitter-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-11-26-drink-hard-day",
@@ -6256,10 +6263,11 @@
       "not_before": "2026-11-26T17:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "read",
       "app_audio": "id:530317382955170 Echo Sax End - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-11-26-drink-hard-day-music.mp4"
+      "video_asset_music": "lst-2026-11-26-drink-hard-day-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-11-27-wet-wraps",
@@ -6276,10 +6284,11 @@
       "not_before": "2026-11-27T17:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "read",
       "app_audio": "id:576492425503806 Echo Sax Endless - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-11-27-wet-wraps-music.mp4"
+      "video_asset_music": "lst-2026-11-27-wet-wraps-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-11-28-nobody-cares-job",
@@ -6296,10 +6305,11 @@
       "not_before": "2026-11-28T17:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "protocol",
       "app_audio": "id:530317382955170 Echo Sax End - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-11-28-nobody-cares-job-music.mp4"
+      "video_asset_music": "lst-2026-11-28-nobody-cares-job-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-11-29-never-say-out-loud",
@@ -6316,10 +6326,11 @@
       "not_before": "2026-11-29T17:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "protocol",
       "app_audio": "id:496614019576474 Echo Sax Feeling Blue - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-11-29-never-say-out-loud-music.mp4"
+      "video_asset_music": "lst-2026-11-29-never-say-out-loud-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-11-30-snack-between-sessions",
@@ -6336,10 +6347,11 @@
       "not_before": "2026-11-30T17:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "protocol",
       "app_audio": "id:530317382955170 Echo Sax End - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-11-30-snack-between-sessions-music.mp4"
+      "video_asset_music": "lst-2026-11-30-snack-between-sessions-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-12-01-coach-leading-people",
@@ -6356,10 +6368,11 @@
       "not_before": "2026-12-01T17:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "read",
       "app_audio": "id:576492425503806 Echo Sax Endless - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-12-01-coach-leading-people-music.mp4"
+      "video_asset_music": "lst-2026-12-01-coach-leading-people-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-12-02-used-it-on-street",
@@ -6376,10 +6389,11 @@
       "not_before": "2026-12-02T17:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "read",
       "app_audio": "id:530317382955170 Echo Sax End - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-12-02-used-it-on-street-music.mp4"
+      "video_asset_music": "lst-2026-12-02-used-it-on-street-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-11-27-combos-balance",
@@ -6396,10 +6410,11 @@
       "not_before": "2026-11-27T14:00:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "read",
       "app_audio": "id:496614019576474 Echo Sax Feeling Blue - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-11-27-combos-balance-music.mp4"
+      "video_asset_music": "lst-2026-11-27-combos-balance-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-11-28-mirror-says-no",
@@ -6416,10 +6431,11 @@
       "not_before": "2026-11-28T14:00:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "read",
       "app_audio": "id:530317382955170 Echo Sax End - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-11-28-mirror-says-no-music.mp4"
+      "video_asset_music": "lst-2026-11-28-mirror-says-no-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-11-29-knees-in-clinch",
@@ -6436,10 +6452,11 @@
       "not_before": "2026-11-29T14:00:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "protocol",
       "app_audio": "id:576492425503806 Echo Sax Endless - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-11-29-knees-in-clinch-music.mp4"
+      "video_asset_music": "lst-2026-11-29-knees-in-clinch-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-11-30-peace-with-getting-hit",
@@ -6456,10 +6473,11 @@
       "not_before": "2026-11-30T14:00:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "protocol",
       "app_audio": "id:530317382955170 Echo Sax End - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-11-30-peace-with-getting-hit-music.mp4"
+      "video_asset_music": "lst-2026-11-30-peace-with-getting-hit-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-12-01-between-rounds",
@@ -6476,10 +6494,11 @@
       "not_before": "2026-12-01T14:00:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "protocol",
       "app_audio": "id:496614019576474 Echo Sax Feeling Blue - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-12-01-between-rounds-music.mp4"
+      "video_asset_music": "lst-2026-12-01-between-rounds-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-12-02-patience",
@@ -6496,10 +6515,11 @@
       "not_before": "2026-12-02T14:00:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "protocol",
       "app_audio": "id:530317382955170 Echo Sax End - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-12-02-patience-music.mp4"
+      "video_asset_music": "lst-2026-12-02-patience-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "lst-2026-12-03-defend-high-kicks",
@@ -6516,10 +6536,11 @@
       "not_before": "2026-12-03T14:00:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
-      "status": "queued",
+      "status": "parked",
       "cta": "protocol",
       "app_audio": "id:576492425503806 Echo Sax Endless - Caleb Arredondo (add in the Instagram app)",
-      "video_asset_music": "lst-2026-12-03-defend-high-kicks-music.mp4"
+      "video_asset_music": "lst-2026-12-03-defend-high-kicks-music.mp4",
+      "note": "Matteo 2026-11-29: listicles down to 1 a day (18:30 NY); parked, not posting"
     },
     {
       "id": "2026-11-24-spotting-danger-A",
@@ -6557,7 +6578,7 @@
       "caption_file": "production/listicles/2026-12-03-turned-into-coach/caption.txt",
       "strategy": "MANUAL",
       "thumb_offset_ms": 500,
-      "not_before": "2026-12-03T23:30:00Z",
+      "not_before": "2026-12-07T23:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
       "status": "queued",
@@ -6577,7 +6598,7 @@
       "caption_file": "production/listicles/2026-12-04-steal-from-canelo/caption.txt",
       "strategy": "MANUAL",
       "thumb_offset_ms": 500,
-      "not_before": "2026-12-04T23:30:00Z",
+      "not_before": "2026-12-08T23:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
       "status": "queued",
@@ -6597,7 +6618,7 @@
       "caption_file": "production/listicles/2026-12-05-partner-best-friend/caption.txt",
       "strategy": "MANUAL",
       "thumb_offset_ms": 500,
-      "not_before": "2026-12-05T23:30:00Z",
+      "not_before": "2026-12-09T23:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
       "status": "queued",
@@ -6617,7 +6638,7 @@
       "caption_file": "production/listicles/2026-12-06-ruined-normal-workouts/caption.txt",
       "strategy": "MANUAL",
       "thumb_offset_ms": 500,
-      "not_before": "2026-12-06T23:30:00Z",
+      "not_before": "2026-12-10T23:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
       "status": "queued",
@@ -6637,7 +6658,7 @@
       "caption_file": "production/listicles/2026-12-07-good-coach-one-day/caption.txt",
       "strategy": "MANUAL",
       "thumb_offset_ms": 500,
-      "not_before": "2026-12-07T23:30:00Z",
+      "not_before": "2026-12-11T23:30:00Z",
       "min_gap_hours": 2.5,
       "approved": false,
       "status": "queued",
