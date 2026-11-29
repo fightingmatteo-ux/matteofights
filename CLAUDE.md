@@ -49,7 +49,7 @@ task needs it. Open items: [STATUS.md](STATUS.md) (read at session start, update
   builds", format `builder`; judged on follows per 1k views vs fight content.
 - **Cadence (2026-10-20): 5 posts a day** (New York): listicles 09:00, 12:30, 18:30, 21:30 with an Instagram
   sound attached, plus 1 talking-head variant 15:30. Listicles run themselves
-  ([tools/listicle/README.md](tools/listicle/README.md)).
+  ([tools/listicle/README.md](tools/listicle/README.md)). **Paused (Matteo 2026-11-29): listicle factory and Threads (reel copies + written posts) are off, STATUS 14.**
 - **Pins + series (Matteo 2026-11-14):** pin 1 is the START HERE reel; pins 2-3 origin + Fighter Breakdown Ep. 1
   (`production/reels/FILM-2026-11-14-pinned.md`). Pro fighter reels are a numbered series, "Comment PLAN and the
   fighter you want next" (`production/reels/BREAKDOWNS-2026-11-14.md`). Rants and talking heads first.

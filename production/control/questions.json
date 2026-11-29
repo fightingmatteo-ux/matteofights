@@ -82,6 +82,7 @@
       "Post the late ones every 2.5 h until caught up",
       "Drop the late ones, keep the rest"
     ],
-    "status": "open"
+    "status": "closed",
+    "answer": "Moot: Matteo paused listicles 2026-11-29"
   }
 ]

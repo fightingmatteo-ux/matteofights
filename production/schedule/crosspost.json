@@ -30,7 +30,7 @@
       "last_slot": "2026-11-29T00:00:00Z"
     },
     "threads": {
-      "enabled": true,
+      "enabled": false,
       "since": "2026-10-15T17:50:38Z",
       "approved_note": "Matteo: 'yes enable threads' in chat 2026-10-16",
       "slots": [
@@ -39,7 +39,8 @@
         "21:00"
       ],
       "topic": "Combat Sports",
-      "last_slot": "2026-11-29T02:00:00Z"
+      "last_slot": "2026-11-29T02:00:00Z",
+      "paused": "Matteo 2026-11-29: paused"
     },
     "facebook_slides": {
       "enabled": false,
@@ -52,10 +53,11 @@
       "paused_note": "Matteo: 'Yes' in chat 2026-10-22: paused until Facebook reels recover"
     },
     "threads_text": {
-      "enabled": true,
+      "enabled": false,
       "min_gap_hours": 2,
       "max_late_hours": 6,
-      "approved_note": "Matteo: 'let's start doing all of that' (per-platform plan, 2026-10-16); each week's posts still need his approval"
+      "approved_note": "Matteo: 'let's start doing all of that' (per-platform plan, 2026-10-16); each week's posts still need his approval",
+      "paused": "Matteo 2026-11-29: paused"
     }
   },
   "posts": {
