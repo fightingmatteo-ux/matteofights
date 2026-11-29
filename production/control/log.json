@@ -722,6 +722,6 @@
   {
     "at": "2026-11-29T10:59:23Z",
     "who": "Claude",
-    "text": "Sunday: dispatched the listicle factory by hand for 3 - 10 Dec (Sunday crons still do not fire). 4 LEDGER rows for 25 Nov, no winner (median 2617). Added question q-1129-missed-week: week 26 Nov - 3 Dec still unapproved, 13 slots missed."
+    "text": "Sunday: dispatched the listicle factory by hand for 3 - 10 Dec (Sunday crons still do not fire). 4 LEDGER rows for 25 Nov, no winner (median 2617). Added question q-1129-missed-week: week 26 Nov - 3 Dec still unapproved, 10 slots missed (Thu evening to Sat night)."
   }
 ]
