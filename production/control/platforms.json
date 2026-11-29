@@ -1,51 +1,51 @@
 {
-  "updated": "2026-11-28T20:13:47Z",
+  "updated": "2026-11-29T07:37:36Z",
   "platforms": {
     "instagram": {
-      "followers": 2134,
+      "followers": 2135,
       "last_post": "2026-11-26T14:01:52Z",
       "failed": [],
       "next_slot": null,
       "plan_per_day": 3,
       "plan_mix": "3 trial reels",
-      "posted_7d": 20,
+      "posted_7d": 18,
       "token_expires": "2026-12-13",
-      "warn": "Login expires in 15 days"
+      "warn": "Login expires in 14 days"
     },
     "facebook": {
-      "followers": 1293,
+      "followers": 1292,
       "insights": true,
       "enabled": true,
-      "last_post": "2026-11-28T00:36:40Z",
+      "last_post": "2026-11-29T00:36:54Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-11-29T00:30:00Z",
+      "next_slot": "2026-11-30T00:30:00Z",
       "plan_per_day": 1,
       "plan_mix": "1 reel (best Instagram reel at 72 h)",
-      "posted_7d": 5,
+      "posted_7d": 6,
       "token_expires": null,
       "warn": null
     },
     "threads": {
       "followers": 47,
       "enabled": true,
-      "last_post": "2026-11-28T15:06:34Z",
+      "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-11-28T20:30:00Z",
+      "next_slot": "2026-11-29T15:00:00Z",
       "plan_per_day": 6,
       "plan_mix": "3 reels + 3 written posts",
-      "posted_7d": 37,
+      "posted_7d": 36,
       "token_expires": "2026-12-14",
-      "warn": "Login expires in 16 days"
+      "warn": "Login expires in 15 days"
     },
     "youtube": {
       "followers": 49,
       "enabled": true,
-      "last_post": "2026-11-28T17:41:06Z",
+      "last_post": "2026-11-29T00:06:06Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-11-28T21:00:00Z",
+      "next_slot": "2026-11-29T17:30:00Z",
       "privacy": "public",
       "plan_per_day": 3,
       "plan_mix": "3 Shorts",
@@ -167,7 +167,7 @@
     },
     "2026-11-02-plan-L1-D": {
       "instagram": {
-        "views": 2320,
+        "views": 2322,
         "likes": 100,
         "comments": 41,
         "shares": 15,
@@ -257,7 +257,7 @@
     },
     "2026-11-24-spotting-danger-A": {
       "instagram": {
-        "views": 5854,
+        "views": 5871,
         "likes": 62,
         "comments": 0,
         "shares": 6,
@@ -267,7 +267,7 @@
     },
     "lst-2026-10-24-nerves-without-faking": {
       "instagram": {
-        "views": 8386,
+        "views": 8387,
         "likes": 129,
         "comments": 2,
         "shares": 13,
@@ -282,7 +282,7 @@
     "lst-2026-10-24-training-too-long": {
       "instagram": {
         "views": 4574,
-        "likes": 46,
+        "likes": 45,
         "comments": 0,
         "shares": 2,
         "saves": 6,
@@ -329,7 +329,7 @@
         "url": "https://www.instagram.com/reel/De7aPhYkrhf/"
       },
       "facebook": {
-        "views": 376,
+        "views": null,
         "url": "https://www.facebook.com/reel/1663534268451425"
       }
     },
@@ -349,11 +349,11 @@
     },
     "lst-2026-10-26-fit-without-running": {
       "instagram": {
-        "views": 17277,
+        "views": 17332,
         "likes": 230,
-        "comments": 3,
+        "comments": 4,
         "shares": 24,
-        "saves": 188,
+        "saves": 189,
         "url": "https://www.instagram.com/reel/De-XEeRD96o/"
       },
       "facebook": {
@@ -438,7 +438,7 @@
     "lst-2026-10-28-my-bad": {
       "instagram": {
         "views": 2596,
-        "likes": 36,
+        "likes": 35,
         "comments": 0,
         "shares": 2,
         "saves": 0,
@@ -467,7 +467,7 @@
     },
     "lst-2026-10-29-body-kicks": {
       "instagram": {
-        "views": 3618,
+        "views": 3619,
         "likes": 33,
         "comments": 0,
         "shares": 0,
@@ -585,7 +585,7 @@
     },
     "lst-2026-11-01-footwork-drills": {
       "instagram": {
-        "views": 2498,
+        "views": 2502,
         "likes": 35,
         "comments": 0,
         "shares": 7,
@@ -863,7 +863,7 @@
     },
     "lst-2026-11-07-hands-when-kicking": {
       "instagram": {
-        "views": 1512,
+        "views": 1514,
         "likes": 14,
         "comments": 0,
         "shares": 0,
@@ -873,7 +873,7 @@
     },
     "lst-2026-11-07-partners-respect": {
       "instagram": {
-        "views": 4726,
+        "views": 4732,
         "likes": 47,
         "comments": 0,
         "shares": 0,
@@ -905,7 +905,7 @@
         "url": "https://www.instagram.com/reel/Dfe7EwZgsm1/"
       },
       "facebook": {
-        "views": 2422,
+        "views": 2423,
         "url": "https://www.facebook.com/reel/2058275348209803"
       }
     },
@@ -1044,7 +1044,7 @@
     },
     "lst-2026-11-11-check-leg-kicks": {
       "instagram": {
-        "views": 2157,
+        "views": 2159,
         "likes": 22,
         "comments": 0,
         "shares": 0,
@@ -1201,12 +1201,7 @@
       },
       "facebook": {
         "views": 294,
-        "url": "https://www.facebook.com/reel/2717074672081161",
-        "reach": null,
-        "plays": 251,
-        "replays": 43,
-        "follows": 0,
-        "avg_watch_s": 6.9
+        "url": "https://www.facebook.com/reel/2717074672081161"
       }
     },
     "lst-2026-11-14-win-exchanges": {
@@ -1227,25 +1222,11 @@
         "shares": 0,
         "saves": 10,
         "url": "https://www.instagram.com/reel/DfyScW6nNnB/"
-      },
-      "threads": {
-        "views": 13,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "shares": 0,
-        "url": "https://www.threads.com/@matteofights/post/Df5989ThBur"
-      },
-      "youtube": {
-        "views": 39,
-        "likes": 1,
-        "comments": 0,
-        "url": "https://youtube.com/shorts/Q56O2myjvhQ"
       }
     },
     "lst-2026-11-15-combo-finally-lands": {
       "instagram": {
-        "views": 2721,
+        "views": 2722,
         "likes": 32,
         "comments": 0,
         "shares": 0,
@@ -1270,14 +1251,6 @@
         "replays": 67,
         "follows": 0,
         "avg_watch_s": 5.3
-      },
-      "threads": {
-        "views": 42,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "shares": 0,
-        "url": "https://www.threads.com/@matteofights/post/Df5XhuhtelH"
       }
     },
     "lst-2026-11-15-hands-feet": {
@@ -1322,12 +1295,6 @@
         "shares": 0,
         "saves": 0,
         "url": "https://www.instagram.com/reel/DfzhgZRFVw6/"
-      },
-      "youtube": {
-        "views": 1070,
-        "likes": 7,
-        "comments": 0,
-        "url": "https://youtube.com/shorts/kZVHvtmVLmA"
       }
     },
     "lst-2026-11-16-new-people-watch": {
@@ -1422,7 +1389,7 @@
     },
     "lst-2026-11-17-steal-from-loma": {
       "instagram": {
-        "views": 2324,
+        "views": 2328,
         "likes": 34,
         "comments": 2,
         "shares": 20,
@@ -1438,7 +1405,7 @@
         "url": "https://www.threads.com/@matteofights/post/Df-hzGtBGpn"
       },
       "youtube": {
-        "views": 1046,
+        "views": 1052,
         "likes": 12,
         "comments": 0,
         "url": "https://youtube.com/shorts/suNGK8OmkIA"
@@ -1486,7 +1453,7 @@
         "url": "https://www.threads.com/@matteofights/post/DgBsWdQBT2i"
       },
       "youtube": {
-        "views": 969,
+        "views": 973,
         "likes": 5,
         "comments": 0,
         "url": "https://youtube.com/shorts/GszlSVUWSsk"
@@ -1518,7 +1485,7 @@
     },
     "lst-2026-11-19-before-hard-sparring": {
       "instagram": {
-        "views": 3235,
+        "views": 3239,
         "likes": 17,
         "comments": 0,
         "shares": 7,
@@ -1536,11 +1503,11 @@
     },
     "lst-2026-11-19-hate-sparring-you": {
       "instagram": {
-        "views": 6936,
+        "views": 6958,
         "likes": 48,
         "comments": 0,
         "shares": 1,
-        "saves": 7,
+        "saves": 8,
         "url": "https://www.instagram.com/reel/Df8RBlSmu9T/"
       },
       "facebook": {
@@ -1585,7 +1552,7 @@
         "url": "https://www.threads.com/@matteofights/post/DgERJy3JZE4"
       },
       "youtube": {
-        "views": 51,
+        "views": 52,
         "likes": 0,
         "comments": 0,
         "url": "https://youtube.com/shorts/MufQG6BYVK4"
@@ -1627,7 +1594,7 @@
         "url": "https://www.threads.com/@matteofights/post/DgG19GRID1N"
       },
       "youtube": {
-        "views": 979,
+        "views": 980,
         "likes": 6,
         "comments": 0,
         "url": "https://youtube.com/shorts/7iQwyHuv-xE"
@@ -1635,7 +1602,7 @@
     },
     "lst-2026-11-20-heavier-opponent": {
       "instagram": {
-        "views": 2146,
+        "views": 2147,
         "likes": 23,
         "comments": 0,
         "shares": 2,
@@ -1675,7 +1642,7 @@
     },
     "lst-2026-11-21-counter-the-jab": {
       "instagram": {
-        "views": 2822,
+        "views": 2824,
         "likes": 24,
         "comments": 2,
         "shares": 1,
@@ -1706,18 +1673,27 @@
         "saves": 19,
         "url": "https://www.instagram.com/reel/DgAxhnPCUEz/"
       },
+      "facebook": {
+        "views": 305,
+        "url": "https://www.facebook.com/reel/1164741293189269",
+        "reach": null,
+        "plays": 273,
+        "replays": 32,
+        "follows": 0,
+        "avg_watch_s": 4.9
+      },
       "threads": {
-        "views": 44,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "shares": 0,
+        "views": null,
+        "likes": null,
+        "replies": null,
+        "reposts": null,
+        "shares": null,
         "url": "https://www.threads.com/@matteofights/post/DgIPPqXgyfn"
       }
     },
     "lst-2026-11-21-sparring-no-fear": {
       "instagram": {
-        "views": 4098,
+        "views": 4102,
         "likes": 50,
         "comments": 0,
         "shares": 0,
@@ -1725,10 +1701,10 @@
         "url": "https://www.instagram.com/reel/DgBassXD2XE/"
       },
       "facebook": {
-        "views": 966,
+        "views": 967,
         "url": "https://www.facebook.com/reel/1713631550092840",
         "reach": null,
-        "plays": 856,
+        "plays": 857,
         "replays": 110,
         "follows": 2,
         "avg_watch_s": 7.2
@@ -1742,7 +1718,7 @@
         "url": "https://www.threads.com/@matteofights/post/DgI0_Hyhzku"
       },
       "youtube": {
-        "views": 1238,
+        "views": 1237,
         "likes": 9,
         "comments": 0,
         "url": "https://youtube.com/shorts/Tc2axzi4gLg"
@@ -1758,13 +1734,13 @@
         "url": "https://www.instagram.com/reel/DgAZatCAIdR/"
       },
       "facebook": {
-        "views": 337,
+        "views": 338,
         "url": "https://www.facebook.com/reel/1341269474737429",
         "reach": null,
-        "plays": 302,
+        "plays": 303,
         "replays": 35,
         "follows": 0,
-        "avg_watch_s": 6.4
+        "avg_watch_s": 6.5
       },
       "youtube": {
         "views": 407,
@@ -1915,7 +1891,7 @@
     },
     "lst-2026-11-23-scary-good-five-years": {
       "instagram": {
-        "views": 4767,
+        "views": 4774,
         "likes": 60,
         "comments": 0,
         "shares": 0,
@@ -1923,11 +1899,11 @@
         "url": "https://www.instagram.com/reel/DgGkOF5pb4P/"
       },
       "facebook": {
-        "views": 411,
+        "views": 467,
         "url": "https://www.facebook.com/reel/1620232376516624",
         "reach": null,
-        "plays": 364,
-        "replays": 47,
+        "plays": 415,
+        "replays": 52,
         "follows": 0,
         "avg_watch_s": 6.1
       },
@@ -1940,7 +1916,7 @@
         "url": "https://www.threads.com/@matteofights/post/DgN-kzEvccy"
       },
       "youtube": {
-        "views": 17,
+        "views": 18,
         "likes": 0,
         "comments": 0,
         "url": "https://youtube.com/shorts/igr20t7TgIM"
@@ -1948,7 +1924,7 @@
     },
     "lst-2026-11-24-body-shots-hurt": {
       "instagram": {
-        "views": 2757,
+        "views": 2760,
         "likes": 22,
         "comments": 0,
         "shares": 0,
@@ -1964,7 +1940,7 @@
         "url": "https://www.threads.com/@matteofights/post/DgRJIZxJQxc"
       },
       "youtube": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "comments": 0,
         "url": "https://youtube.com/shorts/wkFxmEIPgBc"
@@ -1980,7 +1956,7 @@
         "url": "https://www.instagram.com/reel/DgIHyg9Ept9/"
       },
       "youtube": {
-        "views": 791,
+        "views": 823,
         "likes": 6,
         "comments": 0,
         "url": "https://youtube.com/shorts/mV0nmitTpmk"
@@ -1988,7 +1964,7 @@
     },
     "lst-2026-11-24-hard-conversations": {
       "instagram": {
-        "views": 2483,
+        "views": 2484,
         "likes": 13,
         "comments": 0,
         "shares": 0,
@@ -2006,7 +1982,7 @@
     },
     "lst-2026-11-24-wont-stop-kicking": {
       "instagram": {
-        "views": 2903,
+        "views": 2905,
         "likes": 15,
         "comments": 3,
         "shares": 3,
@@ -2022,7 +1998,7 @@
         "url": "https://www.threads.com/@matteofights/post/DgQjYJpRwKs"
       },
       "youtube": {
-        "views": 18,
+        "views": 22,
         "likes": 0,
         "comments": 0,
         "url": "https://youtube.com/shorts/TJAbefV5p20"
@@ -2030,7 +2006,7 @@
     },
     "lst-2026-11-25-consistent-busy": {
       "instagram": {
-        "views": 370,
+        "views": 377,
         "likes": 2,
         "comments": 0,
         "shares": 0,
@@ -2048,7 +2024,7 @@
     },
     "lst-2026-11-25-fighting-in-your-head": {
       "instagram": {
-        "views": 3797,
+        "views": 3815,
         "likes": 35,
         "comments": 0,
         "shares": 2,
@@ -2070,16 +2046,38 @@
         "shares": 13,
         "saves": 5,
         "url": "https://www.instagram.com/reel/DgMChHIAlZu/"
+      },
+      "threads": {
+        "views": 62,
+        "likes": 2,
+        "replies": 1,
+        "reposts": 0,
+        "shares": 0,
+        "url": "https://www.threads.com/@matteofights/post/DgTt684BJef"
+      },
+      "youtube": {
+        "views": 577,
+        "likes": 7,
+        "comments": 1,
+        "url": "https://youtube.com/shorts/TJYmfwusoI0"
       }
     },
     "lst-2026-11-25-train-for-yourself": {
       "instagram": {
-        "views": 2198,
+        "views": 2200,
         "likes": 16,
         "comments": 0,
         "shares": 1,
         "saves": 5,
         "url": "https://www.instagram.com/reel/DgLt2D7ldkG/"
+      },
+      "threads": {
+        "views": 23,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "shares": 0,
+        "url": "https://www.threads.com/@matteofights/post/DgTIJ9VhpzI"
       },
       "youtube": {
         "views": 14,
@@ -2090,12 +2088,18 @@
     },
     "lst-2026-11-26-lead-hand": {
       "instagram": {
-        "views": 2290,
+        "views": 2291,
         "likes": 19,
         "comments": 0,
         "shares": 1,
         "saves": 15,
         "url": "https://www.instagram.com/reel/DgNRXz0j9E4/"
+      },
+      "youtube": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "url": "https://youtube.com/shorts/ZnyVtdXXPUc"
       }
     },
     "saenchai-v3-B": {
@@ -2256,6 +2260,26 @@
   "inbox": [
     {
       "platform": "threads",
+      "id": "17902643175479208",
+      "who": "railawsports",
+      "text": "Are you looking for high-quality custom martial arts uniforms for your academy or club? We manufacture customized uniforms tailored to your team's style and requirements. Feel free to connect with us to discuss your uniform needs. We'd love to work with you!",
+      "at": "2026-11-29T03:30:26+0000",
+      "on": "6 WAYS TO MAKE YOUR SPARRING PARTNER MISS",
+      "url": "https://www.threads.com/@railawsports/post/DgT3kU1iMS2",
+      "answered": false
+    },
+    {
+      "platform": "instagram",
+      "id": "18134402191864281",
+      "who": null,
+      "text": "Help",
+      "at": "2026-11-29T03:20:29+0000",
+      "on": "8 WAYS TO GET FIGHT FIT WITHOUT RUNNING EVERY MORNING",
+      "url": "https://www.instagram.com/reel/De-XEeRD96o/",
+      "answered": false
+    },
+    {
+      "platform": "threads",
       "id": "18126140089820869",
       "who": "neofit_movement",
       "text": "Тяжёлая еда перед спаррингом превращает пресс в мишень, банан за час до выхода на ковёр спасает куда надёжнее плотного обеда 🍌",
@@ -2323,67 +2347,9 @@
       "on": "Boxing or BJJ for a total beginner who wants to feel confident fast?",
       "url": "https://www.threads.com/@robbed_again/post/DgKODCnlf-e",
       "answered": false
-    },
-    {
-      "platform": "instagram",
-      "id": "18111734129258796",
-      "who": null,
-      "text": "Ok now fight a muay Thai fighter and upload the video it takes more than a couple of instructions to beat a kick boxer you need months of training before you can learn to fight them correctly",
-      "at": "2026-11-25T01:54:39+0000",
-      "on": "6 WAYS TO FIGHT SOMEONE WHO WON'T STOP KICKING",
-      "url": "https://www.instagram.com/reel/DgJJBI3nNEJ/",
-      "answered": false
-    },
-    {
-      "platform": "threads",
-      "id": "17987170182105950",
-      "who": "tim.lapietra",
-      "text": "Boxing, then judo or wrestling honestly.",
-      "at": "2026-11-25T00:54:32+0000",
-      "on": "Boxing or BJJ for a total beginner who wants to feel confident fast?",
-      "url": "https://www.threads.com/@tim.lapietra/post/DgJSi-LGyuf",
-      "answered": false
-    },
-    {
-      "platform": "threads",
-      "id": "18102212504100847",
-      "who": "thehumansoftwareupdate",
-      "text": "Boxing for sure",
-      "at": "2026-11-24T22:52:46+0000",
-      "on": "Boxing or BJJ for a total beginner who wants to feel confident fast?",
-      "url": "https://www.threads.com/@thehumansoftwareupdate/post/DgJEnItjFhu",
-      "answered": false
-    },
-    {
-      "platform": "threads",
-      "id": "17998927539020310",
-      "who": "callmejoni21",
-      "text": "Boxing, BJJ take long time to learn",
-      "at": "2026-11-24T21:38:09+0000",
-      "on": "Boxing or BJJ for a total beginner who wants to feel confident fast?",
-      "url": "https://www.threads.com/@callmejoni21/post/DgI8ErAEivh",
-      "answered": false
-    },
-    {
-      "platform": "threads",
-      "id": "18117684629584411",
-      "who": "ronnie_flaco",
-      "text": "Boxing. I'm 11 years into BJJ and I'm still not confident lol",
-      "at": "2026-11-24T21:13:46+0000",
-      "on": "Boxing or BJJ for a total beginner who wants to feel confident fast?",
-      "url": "https://www.threads.com/@ronnie_flaco/post/DgI5R-kI5RY",
-      "answered": false
     }
   ],
   "threads_written": {
-    "th-1118-3": {
-      "views": 318,
-      "likes": 7,
-      "replies": 0,
-      "reposts": 1,
-      "shares": 0,
-      "url": "https://www.threads.com/@matteofights/post/Df5l6PgFMGy"
-    },
     "th-1119-1": {
       "views": 241,
       "likes": 0,
@@ -2513,7 +2479,7 @@
       "url": "https://www.threads.com/@matteofights/post/DgH-C4pFaC0"
     },
     "th-1124-2": {
-      "views": 2117,
+      "views": 2118,
       "likes": 11,
       "replies": 10,
       "reposts": 0,
@@ -2545,7 +2511,7 @@
       "url": "https://www.threads.com/@matteofights/post/DgLFwdvCTkl"
     },
     "th-1125-3": {
-      "views": 192,
+      "views": 194,
       "likes": 1,
       "replies": 0,
       "reposts": 0,
@@ -2577,5 +2543,7 @@
       "url": "https://www.threads.com/@matteofights/post/DgOMTGiozxE"
     }
   },
-  "warned": []
+  "warned": [
+    "instagram:2026-12-13"
+  ]
 }
