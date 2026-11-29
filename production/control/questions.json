@@ -72,5 +72,16 @@
     "answer": "Filming this week",
     "answered_at": "2026-11-16T16:07:35Z",
     "via": "dashboard"
+  },
+  {
+    "id": "q-1129-missed-week",
+    "question": "No listicle has posted since Thursday morning. When you approve the 26 Nov - 3 Dec week, what should happen to the reels whose slots already passed?",
+    "context": "The 28 reels for 26 Nov - 3 Dec are rendered but not approved, so 13 slots (Thu evening to Sun) went out empty. If approved as they are, the queue posts the late ones first, one every 2.5 h (about 9 a day) until it catches up. Next week's 28 (3 - 10 Dec) are rendering today.",
+    "options": [
+      "Shift them forward, start from the next slot",
+      "Post the late ones every 2.5 h until caught up",
+      "Drop the late ones, keep the rest"
+    ],
+    "status": "open"
   }
 ]

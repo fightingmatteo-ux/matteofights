@@ -181,6 +181,10 @@ Sort by follows per 1k views when looking for what grows the account.
 | 2026-11-24 | lst-2026-11-24-hard-conversations | - | 18205334620380242 | 6 THINGS TRAINING TEACHES YOU ABOUT HARD CONVERSATIONS | builder (identity) | text-on-clip | trial | 2483 (0.92x) | ? | 0 | 3 | 0 | no | builder: 0.92x, 3 saves |
 | 2026-11-24 | lst-2026-11-24-wont-stop-kicking | - | 18403997686201659 | 6 WAYS TO FIGHT SOMEONE WHO WON'T STOP KICKING | listicle (tactical) | text-on-clip | trial | 2902 (1.08x) | ? | 3 | 12 | 3 | no | tactical, 18:30: 1.08x |
 | 2026-11-25 | lst-2026-11-24-body-shots-hurt | - | 18390528502232053 | 6 WAYS TO STOP GETTING HURT BY BODY SHOTS | listicle (tactical) | text-on-clip | trial | 2757 (1.02x) | ? | 0 | 18 | 0 | no | tactical, 21:30: 1.02x, 18 saves |
+| 2026-11-25 | lst-2026-11-25-fighting-in-your-head | - | 17998860926843171 | 6 SIGNS FIGHTING GOT INTO YOUR HEAD FOR GOOD | listicle (identity) | text-on-clip | trial | 3815 (1.46x) | ? | 2 | 10 | 0 | no | identity, 09:00: 1.46x, best of the day |
+| 2026-11-25 | lst-2026-11-25-consistent-busy | - | 18097900676691444 | HOW PEOPLE WHO TRAIN STAY CONSISTENT WHEN LIFE GETS BUSY | lifestyle (tactical) | text-on-clip | trial | 377 (0.14x) | ? | 0 | 0 | 0 | no | lifestyle, 12:30: 0.14x; barely served, 2nd since read-a-feint (203) |
+| 2026-11-25 | lst-2026-11-25-train-for-yourself | - | 18292047583295785 | 6 SIGNS YOU STOPPED TRAINING FOR ANYONE ELSE | listicle (identity) | text-on-clip | trial | 2200 (0.84x) | ? | 1 | 5 | 0 | no | identity, 18:30: 0.84x |
+| 2026-11-26 | lst-2026-11-25-make-them-miss | - | 18356491828265781 | 6 WAYS TO MAKE YOUR SPARRING PARTNER MISS | listicle (tactical) | text-on-clip | trial | 2629 (1.00x) | ? | 13 | 5 | 0 | no | tactical, 21:30: 1.00x, 13 shares |
 
 ## Patterns so far
 - _Add a line whenever a test is decided. Keep it to what the numbers showed._
