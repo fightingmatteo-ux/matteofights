@@ -1813,6 +1813,255 @@
       "posted_at": "2026-11-26T22:36:19Z",
       "thread_id": "18001290950830406",
       "url": "https://www.threads.com/@matteofights/post/DgOMTGiozxE"
+    },
+    {
+      "id": "th-1127-1",
+      "at": "2026-11-27T12:30:00Z",
+      "kind": "take",
+      "topic": "Fight Psychology",
+      "text": "Quitting sparring usually happens on a Tuesday, not in the ring.\n\nYou get hit, you go home, and by Thursday you've found a reason to skip.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1127-2",
+      "at": "2026-11-27T17:30:00Z",
+      "kind": "question",
+      "topic": "Combat Sports",
+      "text": "Hit pads or hit the heavy bag first as a beginner?\n\nPick one and say why.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1127-3",
+      "at": "2026-11-27T22:30:00Z",
+      "kind": "tip",
+      "topic": "Combat Sports",
+      "text": "Forearms burning on the bag after one round? You're gripping too hard between punches.\n\nStay loose and squeeze only on impact.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1128-1",
+      "at": "2026-11-28T12:30:00Z",
+      "kind": "take",
+      "topic": "Combat Sports",
+      "text": "Bad sparring partners aren't the ones who hit hard.\n\nThey're the ones who never let you finish a thought. Every exchange turns into a scramble.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1128-2",
+      "at": "2026-11-28T17:30:00Z",
+      "kind": "chain",
+      "topic": "Combat Sports",
+      "text": "Five signs you're ready for harder sparring.",
+      "chain": [
+        "1. You see the jab coming before it lands.\nNot every time. Most times.",
+        "2. You can breathe through a body shot.\nIt still hurts. You just don't panic.",
+        "3. You stop closing your eyes on contact.\nBlinking is the first thing that goes when you're nervous.",
+        "4. You can talk after a round.\nIf you can't, you're surviving, not sparring.",
+        "5. You got hurt once and came back the next week.\nThat's the real one."
+      ],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1128-3",
+      "at": "2026-11-28T22:30:00Z",
+      "kind": "question",
+      "topic": "Combat Sports",
+      "text": "I've trained in Zurich, Rome, Sao Paulo, Koh Samui and Essaouira.\n\nEvery gym warms up differently. What's the weirdest warm-up you've ever been handed?",
+      "chain": [],
+      "from": "founder",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1129-1",
+      "at": "2026-11-29T12:30:00Z",
+      "kind": "question",
+      "topic": "Combat Sports",
+      "text": "What do you do first when you're gassed in sparring?\n\nCover up, clinch, or walk backwards?",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1129-2",
+      "at": "2026-11-29T17:30:00Z",
+      "kind": "tip",
+      "topic": "Combat Sports",
+      "text": "Lying awake the night before a hard session? Stop checking the clock.\n\nResting with your eyes closed still helps. Watching the time only adds stress.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1129-3",
+      "at": "2026-11-29T22:30:00Z",
+      "kind": "take",
+      "topic": "Combat Sports",
+      "text": "Shadowboxing looks easy and it's the most honest drill in the gym.\n\nNo partner, no bag, no excuse. You see exactly how lazy your footwork is.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1130-1",
+      "at": "2026-11-30T12:30:00Z",
+      "kind": "take",
+      "topic": "Fight Psychology",
+      "text": "Mondays decide more than people think.\n\nThe session after a lazy weekend is the one that tells you whether you're really doing this.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1130-2",
+      "at": "2026-11-30T17:30:00Z",
+      "kind": "question",
+      "topic": "Combat Sports",
+      "text": "Bad habit from learning alone, or one a coach taught you?\n\nWhich is harder to fix?",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1130-3",
+      "at": "2026-11-30T22:30:00Z",
+      "kind": "tip",
+      "topic": "Combat Sports",
+      "text": "Stiff shoulders on the pads? You're hunching up before the punch.\n\nDrop them on the exhale. Loose shoulders throw faster than tight ones.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1201-1",
+      "at": "2026-12-01T12:30:00Z",
+      "kind": "take",
+      "topic": "Combat Sports",
+      "text": "Cutting weight is mostly an exercise in staying polite while hungry.\n\nThe scale is the easy part. Your mood is the hard part.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1201-2",
+      "at": "2026-12-01T17:30:00Z",
+      "kind": "chain",
+      "topic": "Combat Sports",
+      "text": "Five things nobody tells you about your first week at a boxing gym.",
+      "chain": [
+        "1. Your calves hurt before your arms do.\nSkipping and bouncing will do that.",
+        "2. Nobody is watching you.\nThey're all worried about their own hands.",
+        "3. You'll forget the combo mid-round.\nEveryone does. Keep moving and start again.",
+        "4. Wrapping your hands is the hardest part.\nAsk someone to show you. Nobody minds.",
+        "5. Around day four you'll want to quit.\nThat's soreness talking, not a verdict."
+      ],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1201-3",
+      "at": "2026-12-01T22:30:00Z",
+      "kind": "story",
+      "topic": "Combat Sports",
+      "text": "I tore a knee ligament in a street fight.\n\nI took someone down like a BJJ guy. On the mat that works. On pavement it costs you a knee.",
+      "chain": [],
+      "from": "founder",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1202-1",
+      "at": "2026-12-02T12:30:00Z",
+      "kind": "question",
+      "topic": "Combat Sports",
+      "text": "Do you watch the round clock or ignore it?\n\nWhich one gets you through the last 30 seconds?",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1202-2",
+      "at": "2026-12-02T17:30:00Z",
+      "kind": "take",
+      "topic": "Combat Sports",
+      "text": "A hard training week doesn't make you tougher if you sleep five hours.\n\nYou're just practicing being tired.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1202-3",
+      "at": "2026-12-02T22:30:00Z",
+      "kind": "tip",
+      "topic": "Combat Sports",
+      "text": "Wrists hurt after the bag? Line your knuckles up with your forearm.\n\nA bent wrist takes the hit instead of your arm.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1203-1",
+      "at": "2026-12-03T12:30:00Z",
+      "kind": "take",
+      "topic": "Fight Psychology",
+      "text": "A good coach tells you what you don't want to hear.\n\nThen holds pads for you anyway. Be careful with the ones who only do the second part.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1203-2",
+      "at": "2026-12-03T17:30:00Z",
+      "kind": "chain",
+      "topic": "Fight Psychology",
+      "text": "What a bad sparring day is actually telling you.",
+      "chain": [
+        "1. You were tired, not bad.\nCheck sleep, food and stress before you blame your skill.",
+        "2. You rushed.\nLosing the round usually starts with trying to win the first second.",
+        "3. One shot made you freeze.\nOne clean hit and your brain left the room. Notice which shot.",
+        "4. You fought the person, not the plan.\nPick one thing to try next round and only that.",
+        "5. You're still here.\nWrite down one thing before you leave. Forget the rest."
+      ],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1203-3",
+      "at": "2026-12-03T22:30:00Z",
+      "kind": "question",
+      "topic": "Fight Psychology",
+      "text": "What did your first coach say that you still hear in every round?",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
     }
   ]
 }
