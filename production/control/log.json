@@ -733,5 +733,10 @@
     "at": "2026-11-29T11:14:07Z",
     "who": "Claude",
     "text": "Matteo paused the listicle factory and Threads. Cancelled the 3 - 10 Dec render run, removed the factory crons (schedules.json regenerated), set crosspost threads + threads_text enabled:false, closed q-1129-missed-week. Unapproved listicles stay queued and will not post."
+  },
+  {
+    "at": "2026-11-29T11:27:41Z",
+    "who": "Claude",
+    "text": "Matteo: talking heads are the main format (2 a day, 3 openings each), listicles 1 a day at 18:30 NY. Approved on his yes in chat: Loma F/G/H Mon 30 Nov, Floyd B/D/C 1 Dec, Gane B/C/A 2 Dec, Inoue C/A/B 3 Dec (15:00-15:30 NY); other 6 variants dropped. 12 rendered 18:30 listicles re-slotted 30 Nov - 11 Dec (unapproved), 21 parked. Talking points brief now 14 a week."
   }
 ]
