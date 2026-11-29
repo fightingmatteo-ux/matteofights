@@ -47,14 +47,16 @@ task needs it. Open items: [STATUS.md](STATUS.md) (read at session start, update
 - **Lanes:** training, sparring and technique; fight breakdowns; gym life; fighter mindset (one lane, not the
   brand); not injury stories. Adjacent lifestyle lane (nutrition, recovery, routine) framed for people who train. **Builder lane:** about 2 of 14 reels/week on "fighter who
   builds", format `builder`; judged on follows per 1k views vs fight content.
-- **Cadence (2026-10-20): 5 posts a day** (New York): listicles 09:00, 12:30, 18:30, 21:30 with an Instagram
-  sound attached, plus 1 talking-head variant 15:30. Listicles run themselves
-  ([tools/listicle/README.md](tools/listicle/README.md)). **Paused (Matteo 2026-11-29): listicle factory and Threads (reel copies + written posts) are off, STATUS 14.**
+- **Cadence (Matteo 2026-11-29): talking heads are the main format.** 2 talking-head reels a day (Matteo films ~14 a
+  week from talking points), each posted as 3 trial openings 15 min apart: reel 1 at 15:00-15:30 NY, reel 2 at
+  11:00-11:30 NY. Plus 1 listicle a day as filler at 18:30 NY (identity lists won that slot). Threads is paused and
+  the listicle factory has no timers (STATUS 14): dispatch it by hand for 18:30 only (count 7) when fewer than 5
+  rendered listicles are left. Old cadence (5 a day, 4 listicles) is retired.
 - **Pins + series (Matteo 2026-11-14):** pin 1 is the START HERE reel; pins 2-3 origin + Fighter Breakdown Ep. 1
   (`production/reels/FILM-2026-11-14-pinned.md`). Pro fighter reels are a numbered series, "Comment PLAN and the
   fighter you want next" (`production/reels/BREAKDOWNS-2026-11-14.md`). Rants and talking heads first.
 - **Talking heads ("trial reel maxing", Matteo 2026-10-30):** Matteo films from talking points, not scripts, and
-  films **5 hooks** per reel (each labelled with an opening type), posted as trial reels the SAME day 15:00-16:00 NY, 15 min apart,
+  films **3 openings** per reel (each labelled with an opening type; 3 that look different beat 5 lookalikes, Matteo 2026-11-29), posted as trial reels the SAME day, 15 min apart,
   slot order rotated per set (`trials.py schedule`). Never spread one reel's hooks over days: hooks posted after a
   sibling took off starved (Saenchai Ep. 1, 2026-11-19, STATUS 12). This beats the "one variant per day" line in the
   Reel winners check routine (step 7): never move, split or re-slot queue items that have a `trial_set` (Matteo 2026-11-19).
