@@ -5314,7 +5314,14 @@
       "posting_since": "2026-11-25T14:01:08Z",
       "media_id": "17998860926843171",
       "permalink": "https://www.instagram.com/reel/DgKsqgKGgNc/",
-      "posted_at": "2026-11-25T14:02:36Z"
+      "posted_at": "2026-11-25T14:02:36Z",
+      "video_asset_fb": "lst-2026-11-25-fighting-in-your-head-fb.mp4",
+      "fb_pick": {
+        "at": "2026-11-29T01:14:49Z",
+        "ig_views": 3785,
+        "vs_median": 1.41,
+        "shares_saves_per_1k": 3.2
+      }
     },
     {
       "id": "lst-2026-11-26-lead-hand",
