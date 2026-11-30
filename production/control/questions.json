@@ -84,5 +84,16 @@
     ],
     "status": "closed",
     "answer": "Moot: Matteo paused listicles 2026-11-29"
+  },
+  {
+    "id": "q-1130-film",
+    "question": "Can you film this week's talking heads? Only 1 a day is ready, through Thu 3 Dec, and nothing after that.",
+    "context": "Plan is 2 talking heads a day (3 openings each, 11:00 and 15:00 NY). Loma, Floyd, Gane and Inoue fill 30 Nov - 3 Dec at 15:00 NY; the 11:00 NY slot is empty all week and nothing is filmed for 4 Dec on. Talking points are in Studio (14 a week from today's run). Your 'spotting danger' talking head just did 2.3x the listicle median.",
+    "options": [
+      "Filming in the next 2 days",
+      "Filming this weekend",
+      "Send me different talking points"
+    ],
+    "status": "open"
   }
 ]
