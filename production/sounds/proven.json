@@ -1,39 +1,10 @@
 {
- "updated": "2026-11-23",
- "read": 68,
- "blocked": 3,
+ "updated": "2026-11-30",
+ "read": 63,
+ "blocked": 4,
  "no_sound_info": 0,
  "_how": "tools/instagram/sound_scout.py. cleared=true sounds can be attached by the Audio API (audio_id); others only in the Instagram app.",
  "sounds": [
-  {
-   "key": "Closer - Nuages",
-   "title": "Closer",
-   "artist": "Nuages",
-   "kind": "music",
-   "instagram_audio_page": "https://www.instagram.com/reels/audio/1106567238454816/",
-   "reels": 2,
-   "views": 178502,
-   "best_x": 15.3,
-   "examples": [
-    {
-     "url": "https://www.instagram.com/reel/Df9S916qR0C/",
-     "views": 124348,
-     "x": 15.3,
-     "handle": "brezojr",
-     "hook": "One day…"
-    },
-    {
-     "url": "https://www.instagram.com/reel/DgAiDUeKTRx/",
-     "views": 54154,
-     "x": 6.7,
-     "handle": "brezojr",
-     "hook": "One day…."
-    }
-   ],
-   "audio_id": null,
-   "cleared": false,
-   "first_seen": "2026-11-23"
-  },
   {
    "key": "Original audio @superbadvlad (https://www.instagram.com/reel/Dd-IyyyK-KX/)",
    "title": "Original audio",
@@ -63,12 +34,12 @@
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 656994,
+   "views": 657093,
    "best_x": 12.4,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DaLP8_Wus1p/",
-     "views": 656994,
+     "views": 657093,
      "x": 12.4,
      "handle": "themuaythaiguy",
      "hook": "Here’s a complete cost breakdown 🇹🇭"
@@ -85,13 +56,13 @@
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 627399,
-   "best_x": 11.9,
+   "views": 627437,
+   "best_x": 11.8,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DaS0ZqoRLRN/",
-     "views": 627399,
-     "x": 11.9,
+     "views": 627437,
+     "x": 11.8,
      "handle": "themuaythaiguy",
      "hook": "Honestly, how many of these do you do 👇"
     }
@@ -129,12 +100,12 @@
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 494457,
+   "views": 494570,
    "best_x": 9.5,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DPWfDVTjn7j/",
-     "views": 494457,
+     "views": 494570,
      "x": 9.5,
      "handle": "firas_zahabi",
      "hook": "The cross block is one of my favourite defensive technique. It’s really useful i"
@@ -151,12 +122,12 @@
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 455045,
+   "views": 459400,
    "best_x": 8.6,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/Derjcc2J-Cl/",
-     "views": 455045,
+     "views": 459400,
      "x": 8.6,
      "handle": "themuaythaiguy",
      "hook": "How many can you honestly check off? 🥊"
@@ -173,13 +144,13 @@
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 401143,
-   "best_x": 7.6,
+   "views": 401374,
+   "best_x": 7.5,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DeKJV-UJ77V/",
-     "views": 401143,
-     "x": 7.6,
+     "views": 401374,
+     "x": 7.5,
      "handle": "themuaythaiguy",
      "hook": "What’s your go to technique when you’re looking to land?"
     }
@@ -195,12 +166,12 @@
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 367528,
+   "views": 367547,
    "best_x": 7.0,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DTiRzTJjml7/",
-     "views": 367528,
+     "views": 367547,
      "x": 7.0,
      "handle": "firas_zahabi",
      "hook": "Try this armbar switch whenever your opponent is resisting with a figure 4 grip."
@@ -239,12 +210,12 @@
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 328123,
+   "views": 328147,
    "best_x": 6.2,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DZsT6qjx3Oa/",
-     "views": 328123,
+     "views": 328147,
      "x": 6.2,
      "handle": "themuaythaiguy",
      "hook": "Try these “secrets” 👇"
@@ -253,28 +224,6 @@
    "audio_id": null,
    "cleared": false,
    "first_seen": "2026-10-20"
-  },
-  {
-   "key": "Original audio @brezojr (https://www.instagram.com/reel/Df2Ag30KDSt/)",
-   "title": "Original audio",
-   "artist": "",
-   "kind": "original",
-   "instagram_audio_page": null,
-   "reels": 1,
-   "views": 318015,
-   "best_x": 39.1,
-   "examples": [
-    {
-     "url": "https://www.instagram.com/reel/Df2Ag30KDSt/",
-     "views": 318015,
-     "x": 39.1,
-     "handle": "brezojr",
-     "hook": "🥲🥲"
-    }
-   ],
-   "audio_id": null,
-   "cleared": false,
-   "first_seen": "2026-11-23"
   },
   {
    "key": "Original audio @thejosephabell (https://www.instagram.com/reel/Dd_3xmAjeXP/)",
@@ -305,12 +254,12 @@
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 306619,
+   "views": 306795,
    "best_x": 5.9,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DO_QxFVjvu2/",
-     "views": 306619,
+     "views": 306795,
      "x": 5.9,
      "handle": "firas_zahabi",
      "hook": "The ruotolobrothersjiujitsu showed me this half guard trick to fight pressure, I"
@@ -327,12 +276,12 @@
    "kind": "music",
    "instagram_audio_page": "https://www.instagram.com/reels/audio/739780896710229/",
    "reels": 1,
-   "views": 282499,
+   "views": 282860,
    "best_x": 5.3,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DezAWDpxsSd/",
-     "views": 282499,
+     "views": 282860,
      "x": 5.3,
      "handle": "themuaythaiguy",
      "hook": "My non-negotiables:"
@@ -343,19 +292,41 @@
    "first_seen": "2026-10-26"
   },
   {
+   "key": "Original audio @radu_rewers (https://www.instagram.com/reel/Df-HYsEKrBc/)",
+   "title": "Original audio",
+   "artist": "",
+   "kind": "original",
+   "instagram_audio_page": null,
+   "reels": 1,
+   "views": 282858,
+   "best_x": 16.5,
+   "examples": [
+    {
+     "url": "https://www.instagram.com/reel/Df-HYsEKrBc/",
+     "views": 282858,
+     "x": 16.5,
+     "handle": "radu_rewers",
+     "hook": "Sper ca nu a observat ))"
+    }
+   ],
+   "audio_id": null,
+   "cleared": false,
+   "first_seen": "2026-11-23"
+  },
+  {
    "key": "Original audio @themuaythaiguy (https://www.instagram.com/reel/DemSq8wpd1O/)",
    "title": "Original audio",
    "artist": "",
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 273749,
-   "best_x": 5.2,
+   "views": 273878,
+   "best_x": 5.1,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DemSq8wpd1O/",
-     "views": 273749,
-     "x": 5.2,
+     "views": 273878,
+     "x": 5.1,
      "handle": "themuaythaiguy",
      "hook": "How many have you unlocked? 👀 Drop your rarest Muay Thai experience below. Bragg"
     }
@@ -371,12 +342,12 @@
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 263239,
+   "views": 263327,
    "best_x": 5.0,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DbdjpxKuUBp/",
-     "views": 263239,
+     "views": 263327,
      "x": 5.0,
      "handle": "themuaythaiguy",
      "hook": "This is what I wish I knew when I first started… 👇"
@@ -393,13 +364,13 @@
    "kind": "music",
    "instagram_audio_page": "https://www.instagram.com/reels/audio/306890676517563/",
    "reels": 1,
-   "views": 257252,
-   "best_x": 4.9,
+   "views": 257279,
+   "best_x": 4.8,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DZpZcsSR5Pz/",
-     "views": 257252,
-     "x": 4.9,
+     "views": 257279,
+     "x": 4.8,
      "handle": "themuaythaiguy",
      "hook": "Here’s what a Muay Thai Vacations retreat looks like 👇"
     }
@@ -415,12 +386,12 @@
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 254376,
+   "views": 254470,
    "best_x": 4.9,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DQULQT_jqqj/",
-     "views": 254376,
+     "views": 254470,
      "x": 4.9,
      "handle": "firas_zahabi",
      "hook": "We’re seeing the calf kick more than ever in MMA, here’s when to throw it for ef"
@@ -431,41 +402,19 @@
    "first_seen": "2026-10-20"
   },
   {
-   "key": "Original audio @radu_rewers (https://www.instagram.com/reel/Df-HYsEKrBc/)",
-   "title": "Original audio",
-   "artist": "",
-   "kind": "original",
-   "instagram_audio_page": null,
-   "reels": 1,
-   "views": 243215,
-   "best_x": 14.6,
-   "examples": [
-    {
-     "url": "https://www.instagram.com/reel/Df-HYsEKrBc/",
-     "views": 243215,
-     "x": 14.6,
-     "handle": "radu_rewers",
-     "hook": "Sper ca nu a observat ))"
-    }
-   ],
-   "audio_id": null,
-   "cleared": false,
-   "first_seen": "2026-11-23"
-  },
-  {
    "key": "Original audio @tinapham.co (https://www.instagram.com/reel/De4vF3Ilr13/)",
    "title": "Original audio",
    "artist": "",
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 240820,
-   "best_x": 125.9,
+   "views": 247900,
+   "best_x": 121.2,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/De4vF3Ilr13/",
-     "views": 240820,
-     "x": 125.9,
+     "views": 247900,
+     "x": 121.2,
      "handle": "tinapham.co",
      "hook": "Calling out ALL quad hiders, please explain yourself."
     }
@@ -475,48 +424,48 @@
    "first_seen": "2026-11-23"
   },
   {
-   "key": "Original audio @brezojr (https://www.instagram.com/reel/Df42g7pKbF8/)",
+   "key": "Original audio @brezojr (https://www.instagram.com/reel/DgNclwHKFDD/)",
    "title": "Original audio",
    "artist": "",
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 193426,
-   "best_x": 23.8,
+   "views": 188481,
+   "best_x": 17.3,
    "examples": [
     {
-     "url": "https://www.instagram.com/reel/Df42g7pKbF8/",
-     "views": 193426,
-     "x": 23.8,
+     "url": "https://www.instagram.com/reel/DgNclwHKFDD/",
+     "views": 188481,
+     "x": 17.3,
      "handle": "brezojr",
-     "hook": "Reality of this sport🥲"
+     "hook": "Follow my journey to the top brezojr 🫡"
     }
    ],
    "audio_id": null,
    "cleared": false,
-   "first_seen": "2026-11-23"
+   "first_seen": "2026-11-30"
   },
   {
-   "key": "Original audio @brezojr (https://www.instagram.com/reel/Df13wJ5qXl3/)",
+   "key": "Original audio @radu_rewers (https://www.instagram.com/reel/DgP8c_kM13o/)",
    "title": "Original audio",
    "artist": "",
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 169201,
-   "best_x": 20.8,
+   "views": 160364,
+   "best_x": 9.3,
    "examples": [
     {
-     "url": "https://www.instagram.com/reel/Df13wJ5qXl3/",
-     "views": 169201,
-     "x": 20.8,
-     "handle": "brezojr",
-     "hook": "Always 🙏🏻🙏🏻"
+     "url": "https://www.instagram.com/reel/DgP8c_kM13o/",
+     "views": 160364,
+     "x": 9.3,
+     "handle": "radu_rewers",
+     "hook": "Ai înțeles?)"
     }
    ],
    "audio_id": null,
    "cleared": false,
-   "first_seen": "2026-11-23"
+   "first_seen": "2026-11-30"
   },
   {
    "key": "Original audio @radu_rewers (https://www.instagram.com/reel/DfnFEv1qkjh/)",
@@ -525,13 +474,13 @@
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 142203,
-   "best_x": 8.5,
+   "views": 149607,
+   "best_x": 8.7,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DfnFEv1qkjh/",
-     "views": 142203,
-     "x": 8.5,
+     "views": 149607,
+     "x": 8.7,
      "handle": "radu_rewers",
      "hook": "Da poate mergi drept da nu vii spre mine?"
     }
@@ -547,13 +496,13 @@
    "kind": "music",
    "instagram_audio_page": "https://www.instagram.com/reels/audio/1035177415800650/",
    "reels": 1,
-   "views": 116394,
-   "best_x": 4.7,
+   "views": 123340,
+   "best_x": 5.0,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/Df28hFyNy2y/",
-     "views": 116394,
-     "x": 4.7,
+     "views": 123340,
+     "x": 5.0,
      "handle": "chewjitsu",
      "hook": "The reality of being a skilled 40+ year old black belt. 🤣"
     }
@@ -563,41 +512,19 @@
    "first_seen": "2026-11-23"
   },
   {
-   "key": "Original audio @radu_rewers (https://www.instagram.com/reel/DfVFbuHsTA7/)",
-   "title": "Original audio",
-   "artist": "",
-   "kind": "original",
-   "instagram_audio_page": null,
-   "reels": 1,
-   "views": 114210,
-   "best_x": 6.9,
-   "examples": [
-    {
-     "url": "https://www.instagram.com/reel/DfVFbuHsTA7/",
-     "views": 114210,
-     "x": 6.9,
-     "handle": "radu_rewers",
-     "hook": "Realitatea.. )"
-    }
-   ],
-   "audio_id": null,
-   "cleared": false,
-   "first_seen": "2026-11-16"
-  },
-  {
    "key": "Kamin - EMIN, JONY",
    "title": "Kamin",
    "artist": "EMIN, JONY",
    "kind": "music",
    "instagram_audio_page": "https://www.instagram.com/reels/audio/4743630242320734/",
    "reels": 1,
-   "views": 68768,
-   "best_x": 4.1,
+   "views": 75604,
+   "best_x": 4.4,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/Df13YkjqFHc/",
-     "views": 68768,
-     "x": 4.1,
+     "views": 75604,
+     "x": 4.4,
      "handle": "radu_rewers",
      "hook": ""
     }
@@ -607,26 +534,26 @@
    "first_seen": "2026-11-23"
   },
   {
-   "key": "Clocks (Ambient) - Inan, pandora.",
-   "title": "Clocks (Ambient)",
-   "artist": "Inan, pandora.",
+   "key": "Your Next Opponent Is You - Eclipse",
+   "title": "Your Next Opponent Is You",
+   "artist": "Eclipse",
    "kind": "music",
-   "instagram_audio_page": "https://www.instagram.com/reels/audio/1107017680259767/",
+   "instagram_audio_page": "https://www.instagram.com/reels/audio/888413034327063/",
    "reels": 1,
-   "views": 56478,
-   "best_x": 6.9,
+   "views": 54700,
+   "best_x": 5.0,
    "examples": [
     {
-     "url": "https://www.instagram.com/reel/Df2LuYXqWqG/",
-     "views": 56478,
-     "x": 6.9,
+     "url": "https://www.instagram.com/reel/DgFrn96KagI/",
+     "views": 54700,
+     "x": 5.0,
      "handle": "brezojr",
-     "hook": "Tag in the comments 👇🏻"
+     "hook": "#Lock in guys no distractions 🫡"
     }
    ],
    "audio_id": null,
    "cleared": false,
-   "first_seen": "2026-11-23"
+   "first_seen": "2026-11-30"
   },
   {
    "key": "Sunrise - Chela Rivas",
@@ -635,13 +562,13 @@
    "kind": "music",
    "instagram_audio_page": "https://www.instagram.com/reels/audio/4613952585395467/",
    "reels": 1,
-   "views": 7707,
-   "best_x": 51.0,
+   "views": 8413,
+   "best_x": 53.9,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/Df_lpHihHgS/",
-     "views": 7707,
-     "x": 51.0,
+     "views": 8413,
+     "x": 53.9,
      "handle": "_coachdino_",
      "hook": "🏮 NEW TO PHUKET? OR JUST LOOKING TO GET MORE OUT OF ISLAND LIFE? 🌴💙"
     }
@@ -651,48 +578,26 @@
    "first_seen": "2026-11-23"
   },
   {
-   "key": "Andalucia - Hugel, GROSSOMODDO",
-   "title": "Andalucia",
-   "artist": "Hugel, GROSSOMODDO",
+   "key": "Woah! (Instrumental) - Black Rob",
+   "title": "Woah! (Instrumental)",
+   "artist": "Black Rob",
    "kind": "music",
-   "instagram_audio_page": "https://www.instagram.com/reels/audio/403849989105377/",
+   "instagram_audio_page": "https://www.instagram.com/reels/audio/636521273364566/",
    "reels": 1,
-   "views": 7088,
-   "best_x": 46.9,
+   "views": 7089,
+   "best_x": 45.4,
    "examples": [
     {
-     "url": "https://www.instagram.com/reel/DfmzCuhPMGB/",
-     "views": 7088,
-     "x": 46.9,
+     "url": "https://www.instagram.com/reel/DgK16vGSFPf/",
+     "views": 7089,
+     "x": 45.4,
      "handle": "_coachdino_",
-     "hook": "SUPER EXCITED TO ANNOUNCE lantern.phuket IS LAUNCHING THIS WEEKEND!!"
+     "hook": "I say secret.."
     }
    ],
    "audio_id": null,
    "cleared": false,
-   "first_seen": "2026-11-16"
-  },
-  {
-   "key": "Who Let The Dogs Out - Baha Men",
-   "title": "Who Let The Dogs Out",
-   "artist": "Baha Men",
-   "kind": "music",
-   "instagram_audio_page": "https://www.instagram.com/reels/audio/1918631674900824/",
-   "reels": 1,
-   "views": 6717,
-   "best_x": 44.5,
-   "examples": [
-    {
-     "url": "https://www.instagram.com/reel/DfmZv5FvMPi/",
-     "views": 6717,
-     "x": 44.5,
-     "handle": "_coachdino_",
-     "hook": "Just a standard Wednesday arvo bang in the middle of Phuket"
-    }
-   ],
-   "audio_id": null,
-   "cleared": false,
-   "first_seen": "2026-11-16"
+   "first_seen": "2026-11-30"
   },
   {
    "key": "If I Can't - 50 Cent",
@@ -701,13 +606,13 @@
    "kind": "music",
    "instagram_audio_page": "https://www.instagram.com/reels/audio/283756909172938/",
    "reels": 1,
-   "views": 5575,
-   "best_x": 36.9,
+   "views": 5997,
+   "best_x": 38.4,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/Df_YDmsBAbp/",
-     "views": 5575,
-     "x": 36.9,
+     "views": 5997,
+     "x": 38.4,
      "handle": "_coachdino_",
      "hook": "Training to be unbreakable 🦾"
     }
@@ -717,26 +622,26 @@
    "first_seen": "2026-11-23"
   },
   {
-   "key": "Talk To You (ft. 54 Ultra) - ANOTR, 54 Ultra",
-   "title": "Talk To You (ft. 54 Ultra)",
-   "artist": "ANOTR, 54 Ultra",
+   "key": "Brujeria - El Gran Combo",
+   "title": "Brujeria",
+   "artist": "El Gran Combo",
    "kind": "music",
-   "instagram_audio_page": "https://www.instagram.com/reels/audio/2592086547851682/",
+   "instagram_audio_page": "https://www.instagram.com/reels/audio/1496377554328005/",
    "reels": 1,
-   "views": 5550,
-   "best_x": 36.8,
+   "views": 3578,
+   "best_x": 22.9,
    "examples": [
     {
-     "url": "https://www.instagram.com/reel/DfxGy9tBLgr/",
-     "views": 5550,
-     "x": 36.8,
+     "url": "https://www.instagram.com/reel/DgIQB_8hc7D/",
+     "views": 3578,
+     "x": 22.9,
      "handle": "_coachdino_",
-     "hook": "Yesterdays launch party was a huge success, thank you to everyone for coming dow"
+     "hook": "Motivating my homeboy to lift heavier in a way that he’ll finally understand.."
     }
    ],
    "audio_id": null,
    "cleared": false,
-   "first_seen": "2026-11-16"
+   "first_seen": "2026-11-30"
   }
  ]
 }
