@@ -1,9 +1,5 @@
 [
   {
-    "id": "xp-69f59539",
-    "text": "📤 YouTube Shorts: 6 WAYS TO KEEP YOUR CHIN DOWN WITHOUT THINKING ABOUT IT\nhttps://youtube.com/shorts/1rKXuiFdrNE"
-  },
-  {
     "id": "health-queue:lst-2026-10-30-not-a-beginner:failed-2026111220",
     "text": "⚠️ lst-2026-10-30-not-a-beginner failed to post: GET https://graph.facebook.com/v23.0/530317382955170 -> 404: {\"title\":\"Not Found\",\"detail\":\"No audio asset found for the given ID\",\"status\":404}"
   },
@@ -798,5 +794,9 @@
   {
     "id": "xp-799c03c6",
     "text": "📤 Facebook Reels: 6 SIGNS FIGHTING GOT INTO YOUR HEAD FOR GOOD\nhttps://www.facebook.com/reel/1519648933622278"
+  },
+  {
+    "id": "xp-3e8caeaf",
+    "text": "🔑 The Threads login expires in 14 days (2026-12-14). Tell Claude to refresh it."
   }
 ]
