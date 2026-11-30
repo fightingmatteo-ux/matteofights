@@ -5914,10 +5914,14 @@
       "hook": "Four opponents in a row quit on their stools against Lomachenko. Here's what he did to them.",
       "opening": "result",
       "approved": true,
-      "status": "queued",
+      "status": "posted",
       "slot_note": "hook test, same day: 2026-11-21 15:00 NY (trials.py schedule)",
       "not_before": "2026-11-30T20:00:00Z",
-      "approved_note": "Matteo: yes in chat 2026-11-29 (Loma Monday 15:00-15:30 NY; Floyd/Gane/Inoue post as they are) (recorded 2026-11-29T11:26Z)"
+      "approved_note": "Matteo: yes in chat 2026-11-29 (Loma Monday 15:00-15:30 NY; Floyd/Gane/Inoue post as they are) (recorded 2026-11-29T11:26Z)",
+      "posting_since": "2026-11-30T20:01:07Z",
+      "media_id": "18138014536667455",
+      "permalink": "https://www.instagram.com/reel/DgYNwtPBI0D/",
+      "posted_at": "2026-11-30T20:01:57Z"
     },
     {
       "id": "2026-11-20-loma-3open-G",
