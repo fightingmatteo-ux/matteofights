@@ -1650,9 +1650,16 @@
       "th-1203-1",
       "th-1203-2",
       "th-1203-3"
+    ],
+    "5d645429": [
+      "th-1202-2",
+      "th-1202-3",
+      "th-1203-1",
+      "th-1203-2",
+      "th-1203-3"
     ]
   },
-  "announced_threads": "th-1202-1,th-1202-2,th-1202-3,th-1203-1,th-1203-2,th-1203-3",
+  "announced_threads": "th-1202-2,th-1202-3,th-1203-1,th-1203-2,th-1203-3",
   "sent_questions": [
     "q-12d88f",
     "q-stadium",
@@ -2146,7 +2153,8 @@
     "health-job:2026-11-20-origin-pin-C-20261120T154222:stuck-2026120203",
     "health-job:2026-11-20-origin-pin-C-20261120T170840:stuck-2026120203",
     "health-job:2026-11-20-origin-pin-C-20261120T171912:stuck-2026120203",
-    "trial-loma-3open"
+    "trial-loma-3open",
+    "n-1202-listicles-waiting"
   ],
   "announced_week": "lst-2026-11-26-calmer-not-angrier,lst-2026-11-27-steal-from-saenchai,lst-2026-11-28-friends-dont-get-it,lst-2026-11-29-rather-train,lst-2026-11-30-stop-squaring-up,lst-2026-12-01-gym-longer-than-most,lst-2026-12-02-fun-and-serious,lst-2026-12-03-turned-into-coach,lst-2026-12-04-steal-from-canelo,lst-2026-12-05-partner-best-friend,lst-2026-12-06-ruined-normal-workouts,lst-2026-12-07-good-coach-one-day",
   "sent_failed": [
