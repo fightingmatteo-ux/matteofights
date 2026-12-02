@@ -1657,9 +1657,15 @@
       "th-1203-1",
       "th-1203-2",
       "th-1203-3"
+    ],
+    "efbe77e9": [
+      "th-1202-3",
+      "th-1203-1",
+      "th-1203-2",
+      "th-1203-3"
     ]
   },
-  "announced_threads": "th-1202-2,th-1202-3,th-1203-1,th-1203-2,th-1203-3",
+  "announced_threads": "th-1202-3,th-1203-1,th-1203-2,th-1203-3",
   "sent_questions": [
     "q-12d88f",
     "q-stadium",
