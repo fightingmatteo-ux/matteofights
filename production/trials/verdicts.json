@@ -472,5 +472,76 @@
         "follows": null
       }
     ]
+  },
+  "loma-3open": {
+    "decided_at": "2026-12-02T03:31:17Z",
+    "winner": "2026-11-20-loma-3open-H",
+    "too_close": false,
+    "metrics_used": [
+      "hold",
+      "watch",
+      "reach",
+      "keep"
+    ],
+    "round": 1,
+    "variants": [
+      {
+        "id": "2026-11-20-loma-3open-H",
+        "variant": "H",
+        "hook": "Why do good boxers look completely lost against Lomachenko?",
+        "opening": "question",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18181331395449917",
+        "permalink": "https://www.instagram.com/reel/DgYUoj6h9EP/",
+        "score": 1.0,
+        "views": 12735,
+        "reach": 11068,
+        "shares": 108,
+        "saves": 292,
+        "avg_watch_s": 15.9,
+        "skip_rate": 29.2,
+        "follows": null
+      },
+      {
+        "id": "2026-11-20-loma-3open-G",
+        "variant": "G",
+        "hook": "Most people drill punches. Lomachenko drilled his feet.",
+        "opening": "contrast",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18215460967367466",
+        "permalink": "https://www.instagram.com/reel/DgYROcwuLpg/",
+        "score": 0.611,
+        "views": 2198,
+        "reach": 1963,
+        "shares": 1,
+        "saves": 23,
+        "avg_watch_s": 12.8,
+        "skip_rate": 38.2,
+        "follows": null
+      },
+      {
+        "id": "2026-11-20-loma-3open-F",
+        "variant": "F",
+        "hook": "Four opponents in a row quit on their stools against Lomachenko. Here's what he did to them.",
+        "opening": "result",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18138014536667455",
+        "permalink": "https://www.instagram.com/reel/DgYNwtPBI0D/",
+        "score": 0.567,
+        "views": 2216,
+        "reach": 1969,
+        "shares": 1,
+        "saves": 23,
+        "avg_watch_s": 11.7,
+        "skip_rate": 43.5,
+        "follows": null
+      }
+    ]
   }
 }
