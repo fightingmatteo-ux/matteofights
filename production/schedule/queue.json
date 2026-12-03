@@ -5879,9 +5879,13 @@
       "opening": "question",
       "not_before": "2026-12-03T20:30:00Z",
       "approved": true,
-      "status": "queued",
+      "status": "posted",
       "slot_note": "held 2026-11-19 (Matteo): re-edit with 3 visually different openings before posting. Old version = 5 hooks on the same shot, only the first line differs, 78-80 s long, CTA at ~76 s. Do not post.",
-      "approved_note": "Matteo: yes in chat 2026-11-29 (Loma Monday 15:00-15:30 NY; Floyd/Gane/Inoue post as they are) (recorded 2026-11-29T11:26Z)"
+      "approved_note": "Matteo: yes in chat 2026-11-29 (Loma Monday 15:00-15:30 NY; Floyd/Gane/Inoue post as they are) (recorded 2026-11-29T11:26Z)",
+      "posting_since": "2026-12-03T21:01:24Z",
+      "media_id": "18000634902111539",
+      "permalink": "https://www.instagram.com/reel/DggDCPKBWMP/",
+      "posted_at": "2026-12-03T21:02:27Z"
     },
     {
       "id": "2026-11-17-inoue-breakdown-C",
