@@ -190,6 +190,9 @@ Sort by follows per 1k views when looking for what grows the account.
 | 2026-12-02 | loma-3open | H | 18181331395449917 | Why do good boxers look completely lost against Lomachenko? | talking head, question opening, full | own experience | trial | 12735 (4.87x) | ? | 108 | 292 | | **WINNER** | 71% past 3 s, 15.9 s watch, score 1.0 (auto verdict) |
 | 2026-12-02 | loma-3open | G | 18215460967367466 | Most people drill punches. Lomachenko drilled his feet. | talking head, contrast opening, full | own experience | trial | 2198 (0.84x) | ? | 1 | 23 | | no | 62% past 3 s, 12.8 s watch, score 0.611 (auto verdict) |
 | 2026-12-02 | loma-3open | F | 18138014536667455 | Four opponents in a row quit on their stools against Lomachenko. Here's what he did to them. | talking head, result opening, full | own experience | trial | 2216 (0.85x) | ? | 1 | 23 | | no | 56% past 3 s, 11.7 s watch, score 0.567 (auto verdict) |
+| 2026-12-03 | floyd-breakdown | D | 18376359835246621 | Why couldn't anyone land a clean right hand on Floyd Mayweather? | talking head, question opening, full | own experience | trial | 2053 (0.78x) | ? | 8 | 22 | | **WINNER** | 53% past 3 s, 13.2 s watch, score 1.0 (auto verdict) |
+| 2026-12-03 | floyd-breakdown | B | 18122340652778814 | Most boxers block punches. Floyd made them miss by an inch, then made them pay. | talking head, contrast opening, full | own experience | trial | 1335 (0.51x) | ? | 5 | 9 | | no | 52% past 3 s, 10.1 s watch, score 0.806 (auto verdict) |
+| 2026-12-03 | floyd-breakdown | C | 18206324701346117 | 50 fights, 50 wins. He barely got hit clean. | talking head, result opening, full | own experience | trial | 251 (0.10x) | ? | 0 | 2 | | no | 40% past 3 s, 7.8 s watch, score 0.53 (auto verdict) |
 
 ## Patterns so far
 - _Add a line whenever a test is decided. Keep it to what the numbers showed._
@@ -219,3 +222,4 @@ Sort by follows per 1k views when looking for what grows the account.
 - 2026-11-16 (normal 2557): good-gym is the first 2x winner since 23 Oct, and it's an identity 'N signs' list (6781, reach 4313). Since 1 Nov identity 'N signs' median 3174 views (n=9, best 6781) vs tactical 'N ways' 2551 (n=26, best 4012); statements 1695 (n=5). Tactical still owns saves/shares (taller-opponent 44 shares, stop-blinking 46 saves). Next batch: identity up from 6 to ~9 per 28, statements down to 1.
 - 2026-11-23 (normal 2812): both 2x winners since 23 Oct are identity 'N signs' lists in the 18:30 NY slot about gym relationships (good-gym 2.65x, hate-sparring-you 2.38x), n=2. Both won on reach and rewatch (views/reach 1.57, 1.83) with few saves/shares. Tactical lists still own saves.
 - 2026-12-02 (auto, loma-3open): question opening won over contrast, result.
+- 2026-12-03 (auto, floyd-breakdown): question opening won over contrast, result.

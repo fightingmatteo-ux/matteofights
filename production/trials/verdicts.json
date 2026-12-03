@@ -543,5 +543,76 @@
         "follows": null
       }
     ]
+  },
+  "floyd-breakdown": {
+    "decided_at": "2026-12-03T08:13:14Z",
+    "winner": "2026-11-17-floyd-breakdown-D",
+    "too_close": false,
+    "metrics_used": [
+      "hold",
+      "watch",
+      "reach",
+      "keep"
+    ],
+    "round": 1,
+    "variants": [
+      {
+        "id": "2026-11-17-floyd-breakdown-D",
+        "variant": "D",
+        "hook": "Why couldn't anyone land a clean right hand on Floyd Mayweather?",
+        "opening": "question",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18376359835246621",
+        "permalink": "https://www.instagram.com/reel/Dga1-erhxG-/",
+        "score": 1.0,
+        "views": 2053,
+        "reach": 1794,
+        "shares": 8,
+        "saves": 22,
+        "avg_watch_s": 13.2,
+        "skip_rate": 46.8,
+        "follows": null
+      },
+      {
+        "id": "2026-11-17-floyd-breakdown-B",
+        "variant": "B",
+        "hook": "Most boxers block punches. Floyd made them miss by an inch, then made them pay.",
+        "opening": "contrast",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18122340652778814",
+        "permalink": "https://www.instagram.com/reel/DgaykMlCGRw/",
+        "score": 0.806,
+        "views": 1335,
+        "reach": 1225,
+        "shares": 5,
+        "saves": 9,
+        "avg_watch_s": 10.1,
+        "skip_rate": 47.5,
+        "follows": null
+      },
+      {
+        "id": "2026-11-17-floyd-breakdown-C",
+        "variant": "C",
+        "hook": "50 fights, 50 wins. He barely got hit clean.",
+        "opening": "result",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18206324701346117",
+        "permalink": "https://www.instagram.com/reel/Dga5aYHTaSA/",
+        "score": 0.53,
+        "views": 251,
+        "reach": 227,
+        "shares": 0,
+        "saves": 2,
+        "avg_watch_s": 7.8,
+        "skip_rate": 60.5,
+        "follows": null
+      }
+    ]
   }
 }

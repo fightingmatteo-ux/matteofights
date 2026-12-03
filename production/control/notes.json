@@ -798,5 +798,9 @@
   {
     "id": "health-job:2026-11-20-origin-pin-C-20261120T171912:stuck-2026120307",
     "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T171912 has had no result for over 2 h."
+  },
+  {
+    "id": "trial-floyd-breakdown",
+    "text": "🏆 Hook test done: floyd-breakdown (24 h, 3 variants)\n\nWinner: D, question opening\n\"Why couldn't anyone land a clean right hand on Floyd Mayweather?\"\n53% stayed past 3 s, 13.2 s avg watch, 2,053 views (0.78x normal), 15 saves+shares per 1k\n\nThe others: B 52% stayed past 3 s, 10.1 s avg watch, 1,335 views, 10 saves+shares per 1k; C 40% stayed past 3 s, 7.8 s avg watch, 251 views, 8 saves+shares per 1k\n\nRound 2 next: I re-cut D 5 ways, aimed at where people drop off, and queue them unapproved for your yes. Want the cuts to follow the exact drop-offs? In the next 4 h open the reel's Insights, look at the retention graph and send where it drops (a Studio revision note on 2026-11-17-floyd-breakdown-D, e.g. \"drops at 3 s and 12 s\", or a screenshot upload with the note \"retention 2026-11-17-floyd-breakdown-D\"). Don't share it to the grid yet. https://www.instagram.com/reel/Dga1-erhxG-/\n\nAcross all tests so far: question openings place best (64% avg placing, 3 clear wins in 7 variants)."
   }
 ]
