@@ -1,45 +1,5 @@
 [
   {
-    "id": "xp-d2d16155",
-    "text": "📤 Threads: 6 WAYS TO CHECK LEG KICKS THAT ACTUALLY WORK\nhttps://www.threads.com/@matteofights/post/DfvFBi7vB6x"
-  },
-  {
-    "id": "xp-2feff8a8",
-    "text": "📤 YouTube Shorts: 6 WAYS TO GET MORE OUT OF A BAG SESSION\nhttps://youtube.com/shorts/ZteTyMBBzXk"
-  },
-  {
-    "id": "health-run:Edit worker-2026111422",
-    "text": "⚠️ Workflow 'Edit worker' failed: https://github.com/fightingmatteo-ux/matteofights/actions/runs/43626784884"
-  },
-  {
-    "id": "xp-bb2c3a84",
-    "text": "📤 YouTube Shorts: WHAT FIGHTERS EAT AFTER A HARD SPARRING DAY\nhttps://youtube.com/shorts/rEG23fdgn4o"
-  },
-  {
-    "id": "xp-d8672f73",
-    "text": "📤 Facebook Reels: 7 WAYS TO STOP BLINKING WHEN PUNCHES COME\nhttps://www.facebook.com/reel/2158875318038158"
-  },
-  {
-    "id": "xp-692077f2",
-    "text": "📤 Threads: 6 WAYS TO GET MORE OUT OF A BAG SESSION\nhttps://www.threads.com/@matteofights/post/Dfvqy74CqyM"
-  },
-  {
-    "id": "health-queue:lst-2026-10-30-not-a-beginner:failed-2026111506",
-    "text": "⚠️ lst-2026-10-30-not-a-beginner failed to post: GET https://graph.facebook.com/v23.0/530317382955170 -> 404: {\"title\":\"Not Found\",\"detail\":\"No audio asset found for the given ID\",\"status\":404}"
-  },
-  {
-    "id": "xp-dbd2647c",
-    "text": "📤 Threads: WHAT FIGHTERS EAT AFTER A HARD SPARRING DAY\nhttps://www.threads.com/@matteofights/post/DfxECwOB3sf"
-  },
-  {
-    "id": "xp-1b54c31f",
-    "text": "📤 YouTube Shorts: 6 SIGNS YOU FOUND A GOOD GYM\nhttps://youtube.com/shorts/qj8psCKOlXQ"
-  },
-  {
-    "id": "health-run:Listicle factory-2026111518",
-    "text": "⚠️ Workflow 'Listicle factory' failed: https://github.com/fightingmatteo-ux/matteofights/actions/runs/43742249726"
-  },
-  {
     "id": "xp-8b9c0646",
     "text": "📤 Threads: 6 SIGNS YOU FOUND A GOOD GYM\nhttps://www.threads.com/@matteofights/post/Dfxp0IFBpj8"
   },
@@ -806,5 +766,37 @@
   {
     "id": "n-1202-listicles-waiting",
     "text": "Reminder: the 18:30 NY listicles (1 a day, 12 rendered, 2 - 11 Dec) still need your yes, so none have posted since 26 Nov. Approve on Home, or tell me to drop them and go talking heads only. Meanwhile Loma H (question opening) is at 12.7k views in 38 h, your best talking head yet: filming more breakdowns like it is the priority."
+  },
+  {
+    "id": "health-queue:lst-2026-10-30-not-a-beginner:failed-2026120307",
+    "text": "⚠️ lst-2026-10-30-not-a-beginner failed to post: GET https://graph.facebook.com/v23.0/530317382955170 -> 404: {\"title\":\"Not Found\",\"detail\":\"No audio asset found for the given ID\",\"status\":404}"
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-A-20261120T152131:stuck-2026120307",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-A-20261120T152131 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-A-20261120T171805:stuck-2026120307",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-A-20261120T171805 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-B-20261120T152232:stuck-2026120307",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-B-20261120T152232 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-B-20261120T171718:stuck-2026120307",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-B-20261120T171718 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-C-20261120T154222:stuck-2026120307",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T154222 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-C-20261120T170840:stuck-2026120307",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T170840 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-C-20261120T171912:stuck-2026120307",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T171912 has had no result for over 2 h."
   }
 ]
