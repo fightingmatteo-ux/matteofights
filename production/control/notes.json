@@ -1,41 +1,5 @@
 [
   {
-    "id": "xp-8b9c0646",
-    "text": "📤 Threads: 6 SIGNS YOU FOUND A GOOD GYM\nhttps://www.threads.com/@matteofights/post/Dfxp0IFBpj8"
-  },
-  {
-    "id": "xp-9636f42c",
-    "text": "📤 YouTube Shorts: 6 WAYS TO SLIP THE JAB AND MAKE THEM PAY\nhttps://youtube.com/shorts/4Dg90HFfXhc"
-  },
-  {
-    "id": "xp-ce10b736",
-    "text": "📤 YouTube Shorts: 6 THINGS FIGHTERS DO THAT MOST PEOPLE AT WORK DON'T\nhttps://youtube.com/shorts/INhcFkyfoPk"
-  },
-  {
-    "id": "xp-c8c30436",
-    "text": "📤 Facebook Reels: THE BAG DOESN'T HIT BACK. THAT'S WHY IT FEELS SO GOOD.\nhttps://www.facebook.com/reel/2058275348209803"
-  },
-  {
-    "id": "xp-4cf0590d",
-    "text": "📤 Threads: 6 WAYS TO SLIP THE JAB AND MAKE THEM PAY\nhttps://www.threads.com/@matteofights/post/DfyPmMCBgZ6"
-  },
-  {
-    "id": "health-queue:lst-2026-10-30-not-a-beginner:failed-2026111606",
-    "text": "⚠️ lst-2026-10-30-not-a-beginner failed to post: GET https://graph.facebook.com/v23.0/530317382955170 -> 404: {\"title\":\"Not Found\",\"detail\":\"No audio asset found for the given ID\",\"status\":404}"
-  },
-  {
-    "id": "n-1116-winner-good-gym",
-    "text": "WINNER: '6 SIGNS YOU FOUND A GOOD GYM' (12 Nov) hit 6,781 views, 2.65x normal, reach 4,313. Belonging angle ('Some gyms sell memberships. Some gyms build people.') travels to anyone who trains. Re-post it to the grid from the app with an uplifting sound, e.g. 'Anything Could Happen' (Ellie Goulding). Check the sound page shows it's still active first."
-  },
-  {
-    "id": "xp-e63835d0",
-    "text": "📤 Threads: MOST FIGHTS ARE LOST BEFORE THE FIRST PUNCH\nhttps://www.threads.com/@matteofights/post/Dfzo2Agi_e2"
-  },
-  {
-    "id": "xp-4a8c2db0",
-    "text": "📤 YouTube Shorts: 6 WAYS TO STOP WALKING ONTO PUNCHES\nhttps://youtube.com/shorts/MiMOH3zrrjE"
-  },
-  {
     "id": "xp-4d1d0e2b",
     "text": "📤 Threads: 6 WAYS TO STOP WALKING ONTO PUNCHES\nhttps://www.threads.com/@matteofights/post/Df0OnIiPmUI"
   },
@@ -802,5 +766,37 @@
   {
     "id": "trial-floyd-breakdown",
     "text": "🏆 Hook test done: floyd-breakdown (24 h, 3 variants)\n\nWinner: D, question opening\n\"Why couldn't anyone land a clean right hand on Floyd Mayweather?\"\n53% stayed past 3 s, 13.2 s avg watch, 2,053 views (0.78x normal), 15 saves+shares per 1k\n\nThe others: B 52% stayed past 3 s, 10.1 s avg watch, 1,335 views, 10 saves+shares per 1k; C 40% stayed past 3 s, 7.8 s avg watch, 251 views, 8 saves+shares per 1k\n\nRound 2 next: I re-cut D 5 ways, aimed at where people drop off, and queue them unapproved for your yes. Want the cuts to follow the exact drop-offs? In the next 4 h open the reel's Insights, look at the retention graph and send where it drops (a Studio revision note on 2026-11-17-floyd-breakdown-D, e.g. \"drops at 3 s and 12 s\", or a screenshot upload with the note \"retention 2026-11-17-floyd-breakdown-D\"). Don't share it to the grid yet. https://www.instagram.com/reel/Dga1-erhxG-/\n\nAcross all tests so far: question openings place best (64% avg placing, 3 clear wins in 7 variants)."
+  },
+  {
+    "id": "health-queue:lst-2026-10-30-not-a-beginner:failed-2026120408",
+    "text": "⚠️ lst-2026-10-30-not-a-beginner failed to post: GET https://graph.facebook.com/v23.0/530317382955170 -> 404: {\"title\":\"Not Found\",\"detail\":\"No audio asset found for the given ID\",\"status\":404}"
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-A-20261120T152131:stuck-2026120408",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-A-20261120T152131 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-A-20261120T171805:stuck-2026120408",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-A-20261120T171805 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-B-20261120T152232:stuck-2026120408",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-B-20261120T152232 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-B-20261120T171718:stuck-2026120408",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-B-20261120T171718 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-C-20261120T154222:stuck-2026120408",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T154222 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-C-20261120T170840:stuck-2026120408",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T170840 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-C-20261120T171912:stuck-2026120408",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T171912 has had no result for over 2 h."
   }
 ]
