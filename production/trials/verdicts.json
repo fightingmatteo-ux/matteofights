@@ -614,5 +614,76 @@
         "follows": null
       }
     ]
+  },
+  "inoue-breakdown": {
+    "decided_at": "2026-12-04T21:11:15Z",
+    "winner": "2026-11-17-inoue-breakdown-C",
+    "too_close": false,
+    "metrics_used": [
+      "hold",
+      "watch",
+      "reach",
+      "keep"
+    ],
+    "round": 1,
+    "variants": [
+      {
+        "id": "2026-11-17-inoue-breakdown-C",
+        "variant": "C",
+        "hook": "33 fights, 0 losses, a sold-out Tokyo Dome.",
+        "opening": "result",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18135723997766228",
+        "permalink": "https://www.instagram.com/reel/Dgf8IhLAwMl/",
+        "score": 1.0,
+        "views": 1775,
+        "reach": 1589,
+        "shares": 5,
+        "saves": 19,
+        "avg_watch_s": 11.6,
+        "skip_rate": 48.1,
+        "follows": null
+      },
+      {
+        "id": "2026-11-17-inoue-breakdown-B",
+        "variant": "B",
+        "hook": "How does a 5'5\" super bantamweight hit this hard?",
+        "opening": "question",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18000634902111539",
+        "permalink": "https://www.instagram.com/reel/DggDCPKBWMP/",
+        "score": 0.642,
+        "views": 302,
+        "reach": 275,
+        "shares": 1,
+        "saves": 1,
+        "avg_watch_s": 9.1,
+        "skip_rate": 52.5,
+        "follows": null
+      },
+      {
+        "id": "2026-11-17-inoue-breakdown-A",
+        "variant": "A",
+        "hook": "Everyone talks about Inoue's power.",
+        "opening": "contrast",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18091257773305632",
+        "permalink": "https://www.instagram.com/reel/Dgf_rBDB2bm/",
+        "score": 0.314,
+        "views": 49,
+        "reach": 47,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 4.5,
+        "skip_rate": 68.9,
+        "follows": null
+      }
+    ]
   }
 }

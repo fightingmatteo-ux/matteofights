@@ -193,6 +193,9 @@ Sort by follows per 1k views when looking for what grows the account.
 | 2026-12-03 | floyd-breakdown | D | 18376359835246621 | Why couldn't anyone land a clean right hand on Floyd Mayweather? | talking head, question opening, full | own experience | trial | 2053 (0.78x) | ? | 8 | 22 | | **WINNER** | 53% past 3 s, 13.2 s watch, score 1.0 (auto verdict) |
 | 2026-12-03 | floyd-breakdown | B | 18122340652778814 | Most boxers block punches. Floyd made them miss by an inch, then made them pay. | talking head, contrast opening, full | own experience | trial | 1335 (0.51x) | ? | 5 | 9 | | no | 52% past 3 s, 10.1 s watch, score 0.806 (auto verdict) |
 | 2026-12-03 | floyd-breakdown | C | 18206324701346117 | 50 fights, 50 wins. He barely got hit clean. | talking head, result opening, full | own experience | trial | 251 (0.10x) | ? | 0 | 2 | | no | 40% past 3 s, 7.8 s watch, score 0.53 (auto verdict) |
+| 2026-12-04 | inoue-breakdown | C | 18135723997766228 | 33 fights, 0 losses, a sold-out Tokyo Dome. | talking head, result opening, full | own experience | trial | 1775 (0.68x) | ? | 5 | 19 | | **WINNER** | 52% past 3 s, 11.6 s watch, score 1.0 (auto verdict) |
+| 2026-12-04 | inoue-breakdown | B | 18000634902111539 | How does a 5'5" super bantamweight hit this hard? | talking head, question opening, full | own experience | trial | 302 (0.12x) | ? | 1 | 1 | | no | 48% past 3 s, 9.1 s watch, score 0.642 (auto verdict) |
+| 2026-12-04 | inoue-breakdown | A | 18091257773305632 | Everyone talks about Inoue's power. | talking head, contrast opening, full | own experience | trial | 49 (0.02x) | ? | 0 | 0 | | no | 31% past 3 s, 4.5 s watch, score 0.314 (auto verdict) |
 
 ## Patterns so far
 - _Add a line whenever a test is decided. Keep it to what the numbers showed._
@@ -223,3 +226,4 @@ Sort by follows per 1k views when looking for what grows the account.
 - 2026-11-23 (normal 2812): both 2x winners since 23 Oct are identity 'N signs' lists in the 18:30 NY slot about gym relationships (good-gym 2.65x, hate-sparring-you 2.38x), n=2. Both won on reach and rewatch (views/reach 1.57, 1.83) with few saves/shares. Tactical lists still own saves.
 - 2026-12-02 (auto, loma-3open): question opening won over contrast, result.
 - 2026-12-03 (auto, floyd-breakdown): question opening won over contrast, result.
+- 2026-12-04 (auto, inoue-breakdown): result opening won over question, contrast.
