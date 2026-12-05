@@ -220,14 +220,14 @@
     "at": "2026-11-08T06:40:56Z"
   },
   "18079880432725099": {
-    "views": 3584,
+    "views": 3585,
     "reach": 3032,
     "shares": 18,
     "saves": 91,
     "avg_watch_s": 20.8,
     "skip_rate": 46.2,
     "follows": null,
-    "at": "2026-12-05T08:24:42Z"
+    "at": "2026-12-05T20:52:31Z"
   },
   "17879904522572492": {
     "views": 354,
@@ -237,17 +237,17 @@
     "avg_watch_s": 17.1,
     "skip_rate": 45.8,
     "follows": null,
-    "at": "2026-12-05T08:24:48Z"
+    "at": "2026-12-05T20:52:40Z"
   },
   "18120859006794561": {
-    "views": 304,
+    "views": 306,
     "reach": 264,
     "shares": 0,
-    "saves": 2,
-    "avg_watch_s": 15.0,
+    "saves": 1,
+    "avg_watch_s": 14.9,
     "skip_rate": 47.2,
     "follows": null,
-    "at": "2026-12-05T08:24:44Z"
+    "at": "2026-12-05T20:52:34Z"
   },
   "18108318434617931": {
     "views": 121,
@@ -257,7 +257,7 @@
     "avg_watch_s": 10.4,
     "skip_rate": 60.4,
     "follows": null,
-    "at": "2026-12-05T08:24:46Z"
+    "at": "2026-12-05T20:52:36Z"
   },
   "18138014536667455": {
     "views": 2216,
@@ -327,7 +327,7 @@
     "avg_watch_s": 7.6,
     "skip_rate": 65.2,
     "follows": null,
-    "at": "2026-12-05T08:24:38Z"
+    "at": "2026-12-05T20:52:23Z"
   },
   "18646339804062786": {
     "views": null,
@@ -337,7 +337,7 @@
     "avg_watch_s": null,
     "skip_rate": null,
     "follows": null,
-    "at": "2026-12-05T08:24:39Z"
+    "at": "2026-12-05T20:52:25Z"
   },
   "17999369756844266": {
     "views": 312,
@@ -347,7 +347,7 @@
     "avg_watch_s": 5.8,
     "skip_rate": 63.6,
     "follows": null,
-    "at": "2026-12-05T08:24:41Z"
+    "at": "2026-12-05T20:52:28Z"
   },
   "18091257773305632": {
     "views": 49,
@@ -378,5 +378,35 @@
     "skip_rate": 48.1,
     "follows": null,
     "at": "2026-12-04T21:11:09Z"
+  },
+  "18124041931966543": {
+    "views": 647,
+    "reach": 89,
+    "shares": 1,
+    "saves": 6,
+    "avg_watch_s": 10.9,
+    "skip_rate": 3.7,
+    "follows": null,
+    "at": "2026-12-05T20:52:42Z"
+  },
+  "18222360310359377": {
+    "views": 115,
+    "reach": 0,
+    "shares": 0,
+    "saves": 1,
+    "avg_watch_s": 0.0,
+    "skip_rate": 0,
+    "follows": null,
+    "at": "2026-12-05T20:52:45Z"
+  },
+  "18173816008471056": {
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saves": 0,
+    "avg_watch_s": 0.0,
+    "skip_rate": 0,
+    "follows": null,
+    "at": "2026-12-05T20:52:48Z"
   }
 }
