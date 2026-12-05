@@ -1,0 +1,22 @@
+{
+ "hC": {
+  "start": 0.0,
+  "dur": 2.91
+ },
+ "lost": {
+  "start": 2.91,
+  "dur": 3.16
+ },
+ "setlong": {
+  "start": 6.07,
+  "dur": 6.85
+ },
+ "pivotlong": {
+  "start": 19.49,
+  "dur": 5.9
+ },
+ "side2": {
+  "start": 25.39,
+  "dur": 2.35
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "src": "../../../media/2026-12-05-loma-ep1/raw.mp4",
+ "words": "work/words.json",
+ "speed": 1.0,
+ "takes": {
+  "closeJ": [
+   6.25,
+   11.08
+  ],
+  "hookJ": [
+   11.08,
+   17.15
+  ],
+  "pivot": [
+   21.766,
+   30.216
+  ],
+  "ask": [
+   32.612,
+   39.032
+  ],
+  "setup": [
+   51.565,
+   60.065
+  ],
+  "setupk": [
+   53.115,
+   60.065
+  ],
+  "takeaway": [
+   62.345,
+   69.165
+  ],
+  "reminder": [
+   71.648,
+   74.098
+  ],
+  "closeK": [
+   77.831,
+   81.911
+  ],
+  "hookK": [
+   81.911,
+   87.981
+  ]
+ },
+ "variants": {
+  "J": [
+   "hookJ",
+   "pivot",
+   "ask",
+   "setup",
+   "takeaway",
+   "reminder",
+   "closeJ"
+  ],
+  "K": [
+   "hookK",
+   "setupk",
+   "ask",
+   "pivot",
+   "closeK"
+  ],
+  "M": [
+   "hookJ",
+   "pivot",
+   "ask",
+   "closeJ"
+  ]
+ },
+ "why": {
+  "takes": "Matteo picked one take per line himself (Drive input, 7 clips, 2026-12-05)",
+  "J": "answer first: the pivot (the answer to the hook) lands at 6 s; ask right after it; loop close last",
+  "K": "stakes first: stool opening, setup, ask before the payoff, pivot, loop close; takeaway and reminder out so 'Keep that up' follows the pivot directly",
+  "M": "short: J without setup, takeaway and reminder (25.8 s). Tests whether a shorter reel holds more people to the ask and the loop; opens on the pivot shot itself so the first 2 s differ from J on mute",
+  "speed": "1.0: any time-stretch made his voice sound robotic (assemble.py)"
+ },
+ "fix": {}
+}

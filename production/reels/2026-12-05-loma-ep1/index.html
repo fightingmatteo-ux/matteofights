@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/lib/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; background: #000; }
+      .full { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      #cam { position: absolute; inset: 0; overflow: hidden; }
+      #cam-inner { position: absolute; inset: 0; transform-origin: 50% 100%; }
+      /* hook title: on frame 0 (it is the thumbnail), inside the grid crop */
+      #title { position: absolute; left: 70px; right: 70px; top: 250px; text-align: center; font-family: "Geist", sans-serif; color: #fff;
+        text-shadow: 0 2px 6px rgba(0,0,0,0.45), 0 8px 34px rgba(0,0,0,0.4); }
+      #title .lead { display: block; font-weight: 700; font-size: 70px; line-height: 1.05; letter-spacing: -0.035em; }
+      /* cold opens (footage on frame 0, no face): the hook word sits in the title, red, instead of behind his head */
+      #title .word { display: block; margin-top: 14px; font-weight: 800; font-size: 150px; line-height: 0.9; letter-spacing: -0.06em; color: #E8112D; }
+      /* the big word sits BEHIND his head: A-roll -> #behind -> cut-out (fg_<V>_full.webm), all inside the camera */
+      /* on the spoken hook word it jumps through him: #behind (under the cut-out) hands over to #front-head (over it) */
+      #behind, #front-head { position: absolute; left: 0; right: 0; top: 538px; text-align: center; font-family: "Geist", sans-serif;
+        font-weight: 800; font-size: 346px; line-height: 0.8; letter-spacing: -0.065em; color: #E8112D; white-space: nowrap; }
+      #front-head { text-shadow: 0 6px 14px rgba(0,0,0,0.5), 0 20px 60px rgba(0,0,0,0.45); transform-origin: 50% 60%; }
+      #behind { transform-origin: 50% 60%; }
+      #series, #cta { position: absolute; left: 0; right: 0; top: 140px; text-align: center; }
+      #series span, #cta span { display: inline-block; font-family: "Geist", sans-serif; font-weight: 700; font-size: 30px; letter-spacing: 0.24em;
+        color: #fff; background: rgba(10,10,12,0.62); padding: 14px 26px 14px 22px; border-radius: 999px; }
+      #series span::before, #cta span::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: #E8112D;
+        margin-right: 16px; vertical-align: 3px; }
+      .ed-broll { filter: brightness(0.8); }
+      /* Editorial captions + white quote cards. Needs the Geist variable font at assets/fonts/Geist-latin.woff2. */
+@font-face { font-family: "Geist"; src: url("assets/fonts/Geist-latin.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+:root { --ed-white: #FFFFFF; --ed-paper: #FFFFFF; --ed-ink: #0B0B0D; --ed-red: #E8112D; --ed-cap-top: 1180px; --ed-back-top: 460px; }
+
+/* captions: front layer above everything; back layer sits inside the camera, under Matteo's cut-out */
+#ed-caps { position: absolute; left: 60px; right: 60px; top: var(--ed-cap-top); height: 360px; pointer-events: none; }
+#ed-caps-back { position: absolute; left: 60px; right: 60px; top: var(--ed-back-top); height: 360px; pointer-events: none; }
+.ed-ph { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+  text-align: center; opacity: 0; font-family: "Geist", sans-serif; color: var(--ed-white);
+  text-shadow: 0 2px 6px rgba(0,0,0,0.45), 0 6px 28px rgba(0,0,0,0.35); }
+/* lead top-left, keyword, tail bottom-right: the staggered layout of the reference */
+.ed-ph.ed-split { align-items: stretch; }
+.ed-ph.ed-split .ed-lead { align-self: center; transform: translateX(-90px); }
+.ed-ph.ed-split .ed-tail { align-self: center; transform: translateX(120px); }
+.ed-lead, .ed-tail { font-weight: 700; font-size: 70px; line-height: 1.05; letter-spacing: -0.035em; }
+.ed-tail { margin-top: -8px; }
+.ed-keyline { position: relative; margin-top: -6px; font-weight: 800; font-size: 176px; line-height: 0.95; letter-spacing: -0.055em; color: var(--ed-red); }
+#ed-caps-back .ed-keyline { font-size: 220px; }
+.ed-w { display: inline-block; position: relative; opacity: 0; will-change: transform, filter, opacity; }
+.ed-c { display: inline-block; will-change: transform, opacity, filter; }
+.ed-ghost { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 2.6em; line-height: 1; color: transparent;
+  -webkit-text-stroke: 4px rgba(255,255,255,0.9); text-shadow: none; opacity: 0; z-index: -1; pointer-events: none; }
+.ed-card .ed-ghost { -webkit-text-stroke: 4px rgba(232,17,45,0.5); }
+
+/* quote card: white page, black type building on the voice, keyword huge in red */
+.ed-card { position: absolute; inset: 0; background: var(--ed-paper); overflow: hidden; }
+.ed-cardbox { position: absolute; left: 80px; right: 80px; top: 640px; font-family: "Geist", sans-serif; color: var(--ed-ink); }
+.ed-cardlead { font-weight: 700; font-size: 64px; line-height: 1.08; letter-spacing: -0.035em; text-align: left; }
+.ed-cardkey { font-weight: 800; font-size: 230px; line-height: 0.9; letter-spacing: -0.06em; color: var(--ed-red); white-space: nowrap; margin: 4px 0 6px -8px; }
+.ed-cardkey.ed-slam { font-size: 300px; }
+.ed-cardtail { font-weight: 700; font-size: 64px; line-height: 1.08; letter-spacing: -0.035em; text-align: right; }
+#ed-dip, #ed-flash { position: absolute; inset: 0; opacity: 0; pointer-events: none; }
+#ed-dip { background: #000; }
+#ed-flash { background: #fff; }
+
+      :root { --ed-cap-top: 330px; --ed-back-top: 0px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="25.770" data-width="1080" data-height="1920">
+      <div id="cam"><div id="cam-inner">
+        <video id="aroll" class="clip full" src="assets/media/aroll_M.mp4" data-start="0" data-duration="25.770" data-track-index="0" muted playsinline></video>
+        <div id="behind" class="clip" data-start="0" data-duration="2.280" data-track-index="1"></div>
+        <div id="ed-caps-back">
+        
+        </div>
+        <video id="fg" class="clip full" src="assets/media/fg_M_full.webm" data-start="0" data-duration="25.770" data-track-index="2" muted playsinline></video>
+        <div id="front-head" class="clip" data-start="2.280" data-duration="2.540" data-track-index="3"></div>
+        <video id="br-pivotlong" class="clip full ed-broll" src="assets/broll/b_pivotlong.mp4" data-start="0.000" data-duration="5.900" data-track-index="4" muted playsinline></video>
+        <video id="br-hD" class="clip full ed-broll" src="assets/broll/b_hD.mp4" data-start="6.070" data-duration="3.080" data-track-index="4" muted playsinline></video>
+        <video id="br-lost" class="clip full ed-broll" src="assets/broll/b_lost.mp4" data-start="9.150" data-duration="2.840" data-track-index="4" muted playsinline></video>
+        <video id="br-side2" class="clip full ed-broll" src="assets/broll/b_side2.mp4" data-start="11.990" data-duration="2.380" data-track-index="4" muted playsinline></video>
+      </div></div>
+
+      <div id="title" class="clip" data-start="0" data-duration="4.820" data-track-index="5">
+        <span class="lead">Why do good boxers look</span><span class="lead">completely</span><span class="word">lost?</span>
+      </div>
+
+      <div id="series" class="clip" data-start="0" data-duration="6.130" data-track-index="6"><span>FIGHTER BREAKDOWN · EP 1</span></div>
+      <div id="cta" class="clip" data-start="6.130" data-duration="19.640" data-track-index="7"><span>COMMENT PLAN + YOUR FIGHTER</span></div>
+
+      <div id="ed-caps">
+      <div id="ph0" class="ed-ph ed-split"><div class="ed-lead"><span id="ph0w0" class="ed-w">watch</span> <span id="ph0w1" class="ed-w">his</span> <span id="ph0w2" class="ed-w">front</span></div><div class="ed-keyline"><span id="ph0w3" class="ed-w ed-key" data-fx="focus"><span class="ed-c">f</span><span class="ed-c">o</span><span class="ed-c">o</span><span class="ed-c">t</span></span></div></div>
+      <div id="ph1" class="ed-ph"><div class="ed-lead"><span id="ph1w0" class="ed-w">he</span> <span id="ph1w1" class="ed-w">lands</span></div></div>
+      <div id="ph2" class="ed-ph ed-split"><div class="ed-lead"><span id="ph2w0" class="ed-w">then</span></div><div class="ed-keyline"><span id="ph2w1" class="ed-w ed-key" data-fx="focus"><span class="ed-c">p</span><span class="ed-c">i</span><span class="ed-c">v</span><span class="ed-c">o</span><span class="ed-c">t</span><span class="ed-c">s</span></span></div><div class="ed-tail"><span id="ph2w2" class="ed-w">around</span> <span id="ph2w3" class="ed-w">his</span></div></div>
+      <div id="ph3" class="ed-ph ed-split"><div class="ed-lead"><span id="ph3w0" class="ed-w">front</span></div><div class="ed-keyline"><span id="ph3w1" class="ed-w ed-key" data-fx="focus"><span class="ed-c">f</span><span class="ed-c">o</span><span class="ed-c">o</span><span class="ed-c">t</span></span></div></div>
+      <div id="ph4" class="ed-ph"><div class="ed-lead"><span id="ph4w0" class="ed-w">now</span> <span id="ph4w1" class="ed-w">he&#x27;s</span> <span id="ph4w2" class="ed-w">at</span> <span id="ph4w3" class="ed-w">your</span></div></div>
+      <div id="ph5" class="ed-ph"><div class="ed-lead"><span id="ph5w0" class="ed-w">side</span> <span id="ph5w1" class="ed-w">and</span> <span id="ph5w2" class="ed-w">you</span> <span id="ph5w3" class="ed-w">have</span></div></div>
+      <div id="ph6" class="ed-ph ed-split"><div class="ed-lead"><span id="ph6w0" class="ed-w">to</span></div><div class="ed-keyline"><span id="ph6w1" class="ed-w ed-key" data-fx="focus"><span class="ed-c">t</span><span class="ed-c">u</span><span class="ed-c">r</span><span class="ed-c">n</span></span></div><div class="ed-tail"><span id="ph6w2" class="ed-w">to</span> <span id="ph6w3" class="ed-w">find</span></div></div>
+      <div id="ph7" class="ed-ph"><div class="ed-lead"><span id="ph7w0" class="ed-w">him</span></div></div>
+      <div id="ph8" class="ed-ph"><div class="ed-lead"><span id="ph8w0" class="ed-w">while</span> <span id="ph8w1" class="ed-w">you&#x27;re</span> <span id="ph8w2" class="ed-w">turning</span> <span id="ph8w3" class="ed-w">he&#x27;s</span></div></div>
+      <div id="ph9" class="ed-ph"><div class="ed-lead"><span id="ph9w0" class="ed-w">already</span> <span id="ph9w1" class="ed-w">punching</span> <span id="ph9w2" class="ed-w">you</span> <span id="ph9w3" class="ed-w">again</span></div></div>
+      <div id="ph10" class="ed-ph"><div class="ed-lead"><span id="ph10w0" class="ed-w">comment</span> <span id="ph10w1" class="ed-w">the</span> <span id="ph10w2" class="ed-w">fighter</span> <span id="ph10w3" class="ed-w">you</span></div></div>
+      <div id="ph11" class="ed-ph"><div class="ed-lead"><span id="ph11w0" class="ed-w">want</span> <span id="ph11w1" class="ed-w">for</span> <span id="ph11w2" class="ed-w">episode</span> <span id="ph11w3" class="ed-w">two</span></div></div>
+      <div id="ph12" class="ed-ph"><div class="ed-lead"><span id="ph12w0" class="ed-w">and</span> <span id="ph12w1" class="ed-w">I&#x27;ll</span> <span id="ph12w2" class="ed-w">send</span> <span id="ph12w3" class="ed-w">you</span></div></div>
+      <div id="ph13" class="ed-ph"><div class="ed-lead"><span id="ph13w0" class="ed-w">the</span></div></div>
+      <div id="ph14" class="ed-ph"><div class="ed-lead"><span id="ph14w0" class="ed-w">four</span> <span id="ph14w1" class="ed-w">opponents</span> <span id="ph14w2" class="ed-w">in</span> <span id="ph14w3" class="ed-w">a</span></div></div>
+      <div id="ph15" class="ed-ph"><div class="ed-lead"><span id="ph15w0" class="ed-w">row</span> <span id="ph15w1" class="ed-w">quit</span> <span id="ph15w2" class="ed-w">on</span> <span id="ph15w3" class="ed-w">their</span></div></div>
+      <div id="ph16" class="ed-ph"><div class="ed-lead"><span id="ph16w0" class="ed-w">stools</span> <span id="ph16w1" class="ed-w">against</span> <span id="ph16w2" class="ed-w">him</span></div></div>
+      <div id="ph17" class="ed-ph"><div class="ed-lead"><span id="ph17w0" class="ed-w">and</span> <span id="ph17w1" class="ed-w">that</span> <span id="ph17w2" class="ed-w">begs</span> <span id="ph17w3" class="ed-w">the</span></div></div>
+      <div id="ph18" class="ed-ph ed-split"><div class="ed-lead"></div><div class="ed-keyline"><span id="ph18w0" class="ed-w ed-key" data-fx="focus"><span class="ed-c">q</span><span class="ed-c">u</span><span class="ed-c">e</span><span class="ed-c">s</span><span class="ed-c">t</span><span class="ed-c">i</span><span class="ed-c">o</span><span class="ed-c">n</span></span></div></div>
+      </div>
+      <div id="card0" class="clip ed-card" data-start="17.960" data-duration="3.010" data-track-index="6"><div class="ed-cardbox"><div class="ed-cardlead"><span id="card0w0" class="ed-w">five</span> <span id="card0w1" class="ed-w">day</span> <span id="card0w2" class="ed-w">lomachenko</span> <span id="card0w3" class="ed-w">footwork</span></div><div class="ed-cardkey ed-slam" style="font-size:300px"><span id="card0w4" class="ed-w ed-key" data-fx="focus"><span class="ed-c">p</span><span class="ed-c">l</span><span class="ed-c">a</span><span class="ed-c">n</span></span></div><div class="ed-cardtail"><span id="card0w5" class="ed-w">for</span> <span id="card0w6" class="ed-w">free</span></div></div></div>
+      <style>
+.dc { position:absolute; inset:0; background:#0A0A0C; font-family:"Geist",sans-serif; color:#F4F4F5; }
+.dc-in { position:absolute; inset:0; padding:300px 80px 0; transform-origin:50% 40%; }
+.dc-top { display:flex; justify-content:space-between; align-items:flex-end; }
+.dc-h { font-weight:800; font-size:200px; line-height:.86; letter-spacing:-.055em; margin:0; }
+.dc-pos { font-weight:700; font-size:64px; color:#E8112D; font-variant-numeric:tabular-nums; letter-spacing:-.02em; padding-bottom:14px; }
+.dc-list { list-style:none; margin:64px 0 0; padding:0; }
+.dc-list li { display:flex; gap:34px; align-items:baseline; padding:30px 0; border-top:2px solid rgba(255,255,255,.08); position:relative; }
+.dc-list li:first-child { border-top:0; }
+.dc-n { font-weight:600; font-size:40px; color:#71717A; font-variant-numeric:tabular-nums; width:34px; }
+.dc-name { font-weight:650; font-size:54px; letter-spacing:-.025em; line-height:1.05; }
+.dc-dose { display:block; margin-top:10px; font-weight:500; font-size:40px; color:#D4A24C; font-variant-numeric:tabular-nums; }
+.dc-list li.lock .dc-b { filter:blur(16px); opacity:.85; }
+.dc-pill { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); display:flex; gap:18px; align-items:center;
+  background:#E8112D; color:#fff; font-weight:650; font-size:40px; letter-spacing:-.01em; padding:24px 40px; border-radius:999px;
+  white-space:nowrap; box-shadow:0 18px 40px rgba(232,17,45,.28); }
+.dc-pill svg { width:34px; height:40px; }
+.dc-foot { position:absolute; left:80px; right:80px; bottom:250px; border-top:2px solid rgba(255,255,255,.08); padding-top:36px; }
+.dc-plan { font-weight:600; font-size:38px; color:#A1A1AA; letter-spacing:-.01em; }
+.dc-lv { display:inline-flex; margin-top:24px; padding:6px; border-radius:999px; background:#18181B; }
+.dc-lv span { font-weight:600; font-size:32px; color:#A1A1AA; padding:14px 30px; border-radius:999px; }
+.dc-lv span.on { background:#F4F4F5; color:#0A0A0C; }
+</style>
+      <div id="ed-flash"></div>
+      <div id="ed-dip"></div>
+
+      <audio id="vo" src="assets/media/aroll_M.mp4" data-start="0" data-duration="25.770" data-track-index="10" data-volume="1"></audio>
+      <audio id="ed-sfx0" src="assets/sfx/ed/shimmer.wav" data-start="0.000" data-duration="0.350" data-track-index="20" data-volume="0.25"></audio>
+      <audio id="ed-sfx1" src="assets/sfx/ed/tick.wav" data-start="4.830" data-duration="0.070" data-track-index="21" data-volume="0.22"></audio>
+      <audio id="ed-sfx2" src="assets/sfx/ed/key.wav" data-start="5.320" data-duration="0.450" data-track-index="22" data-volume="0.3"></audio>
+      <audio id="ed-sfx3" src="assets/sfx/ed/tick.wav" data-start="6.180" data-duration="0.070" data-track-index="23" data-volume="0.22"></audio>
+      <audio id="ed-sfx4" src="assets/sfx/ed/tick.wav" data-start="7.060" data-duration="0.070" data-track-index="20" data-volume="0.22"></audio>
+      <audio id="ed-sfx5" src="assets/sfx/ed/key.wav" data-start="7.310" data-duration="0.450" data-track-index="21" data-volume="0.3"></audio>
+      <audio id="ed-sfx6" src="assets/sfx/ed/tick.wav" data-start="8.120" data-duration="0.070" data-track-index="22" data-volume="0.22"></audio>
+      <audio id="ed-sfx7" src="assets/sfx/ed/key.wav" data-start="8.390" data-duration="0.450" data-track-index="23" data-volume="0.3"></audio>
+      <audio id="ed-sfx8" src="assets/sfx/ed/tick.wav" data-start="9.200" data-duration="0.070" data-track-index="20" data-volume="0.22"></audio>
+      <audio id="ed-sfx9" src="assets/sfx/ed/tick.wav" data-start="9.800" data-duration="0.070" data-track-index="21" data-volume="0.22"></audio>
+      <audio id="ed-sfx10" src="assets/sfx/ed/tick.wav" data-start="10.700" data-duration="0.070" data-track-index="22" data-volume="0.22"></audio>
+      <audio id="ed-sfx11" src="assets/sfx/ed/key.wav" data-start="10.930" data-duration="0.450" data-track-index="23" data-volume="0.3"></audio>
+      <audio id="ed-sfx12" src="assets/sfx/ed/tick.wav" data-start="11.460" data-duration="0.070" data-track-index="20" data-volume="0.22"></audio>
+      <audio id="ed-sfx13" src="assets/sfx/ed/tick.wav" data-start="12.040" data-duration="0.070" data-track-index="21" data-volume="0.22"></audio>
+      <audio id="ed-sfx14" src="assets/sfx/ed/tick.wav" data-start="13.000" data-duration="0.070" data-track-index="22" data-volume="0.22"></audio>
+      <audio id="ed-sfx15" src="assets/sfx/ed/tick.wav" data-start="14.630" data-duration="0.070" data-track-index="23" data-volume="0.22"></audio>
+      <audio id="ed-sfx16" src="assets/sfx/ed/tick.wav" data-start="15.870" data-duration="0.070" data-track-index="20" data-volume="0.22"></audio>
+      <audio id="ed-sfx17" src="assets/sfx/ed/tick.wav" data-start="16.990" data-duration="0.070" data-track-index="21" data-volume="0.22"></audio>
+      <audio id="ed-sfx18" src="assets/sfx/ed/whoom.wav" data-start="17.780" data-duration="0.600" data-track-index="22" data-volume="0.3"></audio>
+      <audio id="ed-sfx19" src="assets/sfx/ed/tick.wav" data-start="17.850" data-duration="0.070" data-track-index="23" data-volume="0.22"></audio>
+      <audio id="ed-sfx20" src="assets/sfx/ed/key.wav" data-start="19.720" data-duration="0.450" data-track-index="20" data-volume="0.4"></audio>
+      <audio id="ed-sfx21" src="assets/sfx/ed/sub.wav" data-start="19.800" data-duration="1.400" data-track-index="21" data-volume="0.5"></audio>
+      <audio id="ed-sfx22" src="assets/sfx/ed/tick.wav" data-start="21.040" data-duration="0.070" data-track-index="22" data-volume="0.22"></audio>
+      <audio id="ed-sfx23" src="assets/sfx/ed/tick.wav" data-start="21.920" data-duration="0.070" data-track-index="23" data-volume="0.22"></audio>
+      <audio id="ed-sfx24" src="assets/sfx/ed/tick.wav" data-start="22.880" data-duration="0.070" data-track-index="20" data-volume="0.22"></audio>
+      <audio id="ed-sfx25" src="assets/sfx/ed/tick.wav" data-start="23.800" data-duration="0.070" data-track-index="21" data-volume="0.22"></audio>
+      <audio id="ed-sfx26" src="assets/sfx/ed/tick.wav" data-start="25.000" data-duration="0.070" data-track-index="22" data-volume="0.22"></audio>
+      <audio id="ed-sfx27" src="assets/sfx/ed/key.wav" data-start="25.010" data-duration="0.450" data-track-index="23" data-volume="0.3"></audio>
+      <audio id="ed-bed" src="assets/media/bed.mp3" data-start="0" data-duration="25.770" data-track-index="11" data-volume="1" data-automation='{"version":1,"lanes":[{"target":"volume","points":[{"t":0,"v":0.2},{"t":17.91,"v":0.2},{"t":18.06,"v":0.45},{"t":20.97,"v":0.45},{"t":21.22,"v":0.2},{"t":25.47,"v":0.2},{"t":25.77,"v":0}]}]}'></audio>
+      <audio id="sfx-head" src="assets/sfx/ed/punch.wav" data-start="2.190" data-duration="0.34" data-track-index="26" data-volume="0.55"></audio>
+    </div>
+
+    <script>// Editorial motion for the PLAN that plan.py writes.
+//   Editorial.animate(tl, PLAN, { cam: "#cam-inner", shake: "#cam" })
+// Words come into focus (blur -> sharp, ~0.3 s), phrases dissolve into blur while the next focuses in, and each
+// keyword gets an effect that means the word (FX). Everything is seeded/deterministic so renders repeat exactly.
+window.Editorial = {
+  animate(tl, P, o = {}) {
+    const IN = 0.3, OUT = 0.18;
+    const q = (id) => "#" + id;
+    const chars = (id) => Array.from(document.querySelectorAll("#" + id + " .ed-c"));
+    const seed = (s) => { let h = 2166136261; for (const ch of s) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return h >>> 0; };
+    const rng = (s) => { let a = seed(s); return () => { a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; };
+    const SHADOW = "0px 2px 6px rgba(0,0,0,0.45), 0px 6px 28px rgba(0,0,0,0.35)";
+    const NOSHADOW = "0px 0px 0px rgba(0,0,0,0), 0px 0px 0px rgba(0,0,0,0)";
+    const shake = o.shake || "#cam";
+
+    const focusIn = (sel, t, d = IN, from = {}) =>
+      tl.fromTo(sel, { opacity: 0, filter: "blur(14px)", scale: 1.04, ...from },
+        { opacity: 1, filter: "blur(0px)", scale: 1, x: 0, y: 0, duration: d, ease: "power2.out" }, Math.max(0, t));
+    const show = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.01 }, Math.max(0, t));
+    const punchCam = (t, a) => {
+      tl.fromTo(shake, { scale: 1 }, { scale: 1 + a, duration: 0.06, ease: "power2.out", immediateRender: false }, t);
+      tl.to(shake, { scale: 1, duration: 0.2, ease: "power2.out" }, t + 0.06);
+    };
+    const flash = (t, a) => { if (document.querySelector("#ed-flash"))
+      tl.fromTo("#ed-flash", { opacity: a }, { opacity: 0, duration: 0.22, ease: "power2.out", immediateRender: false }, t); };
+
+    const FX = {
+      // default: a slower, deeper focus pull than the small words
+      focus(id, t) { focusIn(q(id), t - 0.04, 0.36, { scale: 1.12, filter: "blur(20px)" }); },
+
+      // one / two / three: a giant outlined numeral swells behind the word and fades
+      count(id, t) {
+        focusIn(q(id), t - 0.04, 0.32, { scale: 1.15 });
+        const g = q(id) + " .ed-ghost";
+        tl.fromTo(g, { opacity: 0, scale: 1.7, xPercent: -50, yPercent: -50 }, { opacity: 0.4, scale: 1, xPercent: -50, yPercent: -50, duration: 0.55, ease: "expo.out" }, t - 0.04);
+        tl.to(g, { opacity: 0, scale: 0.9, duration: 0.6, ease: "sine.in" }, t + 0.7);
+      },
+
+      // jab: the word is thrown in from the side, overshoots like a straight punch, the camera takes the hit
+      jab(id, t) {
+        tl.fromTo(q(id), { opacity: 0, x: -620, skewX: -32, scaleX: 1.4, filter: "blur(16px)" },
+          { opacity: 1, x: 30, skewX: 0, scaleX: 1, filter: "blur(0px)", duration: 0.18, ease: "power3.out" }, t - 0.16);
+        tl.to(q(id), { x: 0, duration: 0.18, ease: "power2.out" }, t + 0.02);
+        punchCam(t + 0.02, 0.03);
+      },
+
+      // caught: lands hard, shakes, white flash: getting hit
+      impact(id, t) {
+        tl.fromTo(q(id), { opacity: 0, scale: 1.9, filter: "blur(10px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.1, ease: "power4.in" }, t - 0.1);
+        [18, -14, 11, -7, 4, -2, 0].forEach((x, k) => tl.set(q(id), { x, rotation: x * 0.2 }, t + k * 0.035));
+        flash(t, 0.3); punchCam(t, 0.04);
+      },
+
+      // relax: letters start packed tight and breathe out to their places, then the word floats
+      exhale(id, t) {
+        show(q(id), t - 0.06);
+        const cs = chars(id), mid = (cs.length - 1) / 2;
+        cs.forEach((c, i) => tl.fromTo(c, { x: (mid - i) * 16, opacity: 0, filter: "blur(8px)" },
+          { x: 0, opacity: 1, filter: "blur(0px)", duration: 0.95, ease: "sine.out" }, t - 0.06));
+        tl.fromTo(q(id), { y: 0 }, { y: -10, duration: 1.3, ease: "sine.inOut", immediateRender: false }, t);
+      },
+
+      // information: letters scramble through glyphs and lock in left to right
+      decode(id, t) {
+        show(q(id), t - 0.03);
+        const cs = chars(id), orig = cs.map((c) => c.textContent), G = "#%&@$*+=?<>/01234567890abcdefxyz";
+        const st = { p: 0 };
+        tl.fromTo(st, { p: 0 }, { p: 1, duration: 0.35, ease: "none", onUpdate() {
+          cs.forEach((c, i) => { c.textContent = st.p >= (i + 1) / cs.length ? orig[i] : G[(Math.floor(st.p * 30) + i * 7) % G.length]; });
+        } }, t - 0.03);
+      },
+
+      // reset: the letters are scattered, then rewind back into place and snap (chromatic ghost collapses)
+      rewind(id, t, slam, card) {
+        show(q(id), t - 0.46);
+        const r = rng(id), cs = chars(id).reverse();
+        cs.forEach((c, k) => tl.fromTo(c, { x: (r() - 0.5) * 560, y: (r() - 0.5) * 320, rotation: (r() - 0.5) * 100, opacity: 0, filter: "blur(10px)" },
+          { x: 0, y: 0, rotation: 0, opacity: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.in" }, t - 0.46 + k * 0.012));
+        tl.fromTo(q(id), { textShadow: "-30px 0px 0px rgba(0,210,255,0.7), 30px 0px 0px rgba(255,0,80,0.7)" },
+          { textShadow: card ? NOSHADOW : SHADOW, duration: 0.5, ease: "expo.in" }, t - 0.46);
+        tl.fromTo(q(id), { scale: slam ? 1.5 : 1.14 }, { scale: 1, duration: 0.2, ease: "power3.out", immediateRender: false }, t + 0.03);
+        if (slam) { flash(t + 0.03, 0.25); punchCam(t + 0.03, 0.035); }
+      },
+
+      // freeze: arrives ice-blue and shivering, then thaws to red
+      freeze(id, t) {
+        focusIn(q(id), t - 0.04, 0.3, { scale: 1.1 });
+        tl.fromTo(q(id), { color: "#BFEFFF" }, { color: "#E8112D", duration: 0.7, ease: "sine.in" }, t + 0.25);
+        [3, -3, 2, -2, 1, 0].forEach((x, k) => tl.set(q(id), { x }, t + 0.05 + k * 0.04));
+      },
+    };
+    const keyIn = (w, card) => (FX[w.fx] || FX.focus)(w.id, w.s, w.slam, card);
+
+    // captions: phrase appears, words focus in on the voice, phrase dissolves while the next focuses in
+    P.phrases.forEach((ph) => {
+      const t0 = Math.max(0, ph.t0 - 0.06);
+      tl.fromTo("#" + ph.id, { opacity: 0, filter: "blur(0px)", scale: 1 }, { opacity: 1, duration: 0.01 }, t0);
+      ph.words.forEach((w) => (w.key ? keyIn(w, false) : focusIn(q(w.id), w.s - 0.05)));
+      tl.to("#" + ph.id, { opacity: 0, filter: "blur(16px)", scale: 1.03, duration: OUT, ease: "power1.in" }, Math.max(t0 + 0.25, ph.t1 - OUT));
+    });
+
+    // quote cards: whip in (motion blur), words build on the voice, face whips back in after
+    P.cards.forEach((c) => {
+      tl.fromTo("#" + c.id, { filter: "blur(26px)", x: -160 }, { filter: "blur(0px)", x: 0, duration: 0.14, ease: "power3.out" }, c.t0);
+      c.words.forEach((w) => (w.key ? keyIn(w, true) : focusIn(q(w.id), Math.max(c.t0, w.s - 0.05))));
+      tl.fromTo("#" + c.id + " .ed-cardbox", { scale: 1.0 }, { scale: 1.03, duration: c.t1 - c.t0, ease: "none" }, c.t0);
+      if (o.cam) tl.fromTo(o.cam, { filter: "blur(18px)" }, { filter: "blur(0px)", duration: 0.16, ease: "power2.out", immediateRender: false }, c.t1);
+      // hide the card's text when the card ends: in a full render (frames captured in order) the words of a card could
+      // stay on screen to the end of the reel without the white card behind them (loma-3open G, 2026-11-19);
+      // a snapshot seeking straight past the card was clean, so this is renderer state, not the plan
+      tl.set("#" + c.id + " .ed-cardbox", { autoAlpha: 0 }, c.t1);
+    });
+
+    // cutaways (fight tape / b-roll): whip in with a motion blur, like the cards
+    (P.broll || []).forEach(([a]) => {
+      if (a < 0.05) return;  // a cold open (footage on frame 0): frame 0 is the thumbnail, so no whip-in blur there
+      const el = Array.from(document.querySelectorAll(".ed-broll")).find((v) => Math.abs(parseFloat(v.dataset.start) - a) < 0.002);
+      if (el) tl.fromTo(el, { filter: "blur(18px)", scale: 1.08 }, { filter: "blur(0px)", scale: 1, duration: 0.14, ease: "power3.out" }, a);
+    });
+
+    // camera: never static. Slow push on every face stretch, alternate framing after each card (jump-cut feel)
+    if (o.cam) {
+      const last = P.faces.length - 1;
+      P.faces.forEach(([a, b], k) => {
+        // the last stretch holds frame 0's framing so the loop has no visual jump
+        if (k === last && last > 0 && o.loop !== false) { tl.set(o.cam, { scale: 1.0 }, a); return; }
+        const z = k % 2 ? 1.1 : 1.0;
+        tl.fromTo(o.cam, { scale: z }, { immediateRender: k === 0, scale: z + 0.04, duration: b - a, ease: "none" }, a);
+      });
+    }
+
+    if (P.dip) {
+      tl.fromTo("#ed-dip", { opacity: 0 }, { opacity: 1, duration: P.dip[1] - P.dip[0], ease: "sine.inOut" }, P.dip[0]);
+    }
+  },
+};
+</script>
+    <script>
+      const PLAN = {"phrases":[{"id":"ph0","t0":4.88,"end":5.72,"words":[{"id":"ph0w0","s":4.88,"key":false},{"id":"ph0w1","s":5.02,"key":false},{"id":"ph0w2","s":5.22,"key":false},{"id":"ph0w3","s":5.36,"key":true,"fx":"focus"}],"layer":"front","t1":6.260000000000001},{"id":"ph1","t0":6.23,"end":7.11,"words":[{"id":"ph1w0","s":6.23,"key":false},{"id":"ph1w1","s":6.71,"key":false}],"layer":"front","t1":7.140000000000001},{"id":"ph2","t0":7.11,"end":8.17,"words":[{"id":"ph2w0","s":7.11,"key":false},{"id":"ph2w1","s":7.35,"key":true,"fx":"focus"},{"id":"ph2w2","s":7.75,"key":false},{"id":"ph2w3","s":8.01,"key":false}],"layer":"front","t1":8.2},{"id":"ph3","t0":8.17,"end":8.77,"words":[{"id":"ph3w0","s":8.17,"key":false},{"id":"ph3w1","s":8.43,"key":true,"fx":"focus"}],"layer":"front","t1":9.28},{"id":"ph4","t0":9.25,"end":9.85,"words":[{"id":"ph4w0","s":9.25,"key":false},{"id":"ph4w1","s":9.35,"key":false},{"id":"ph4w2","s":9.59,"key":false},{"id":"ph4w3","s":9.71,"key":false}],"layer":"front","t1":9.879999999999999},{"id":"ph5","t0":9.85,"end":10.75,"words":[{"id":"ph5w0","s":9.85,"key":false},{"id":"ph5w1","s":10.17,"key":false},{"id":"ph5w2","s":10.37,"key":false},{"id":"ph5w3","s":10.55,"key":false}],"layer":"front","t1":10.78},{"id":"ph6","t0":10.75,"end":11.51,"words":[{"id":"ph6w0","s":10.75,"key":false},{"id":"ph6w1","s":10.97,"key":true,"fx":"focus"},{"id":"ph6w2","s":11.09,"key":false},{"id":"ph6w3","s":11.29,"key":false}],"layer":"front","t1":11.54},{"id":"ph7","t0":11.51,"end":11.79,"words":[{"id":"ph7w0","s":11.51,"key":false}],"layer":"front","t1":12.12},{"id":"ph8","t0":12.09,"end":13.05,"words":[{"id":"ph8w0","s":12.09,"key":false},{"id":"ph8w1","s":12.27,"key":false},{"id":"ph8w2","s":12.47,"key":false},{"id":"ph8w3","s":12.73,"key":false}],"layer":"front","t1":13.08},{"id":"ph9","t0":13.05,"end":14.13,"words":[{"id":"ph9w0","s":13.05,"key":false},{"id":"ph9w1","s":13.23,"key":false},{"id":"ph9w2","s":13.59,"key":false},{"id":"ph9w3","s":13.83,"key":false}],"layer":"front","t1":14.709999999999999},{"id":"ph10","t0":14.68,"end":15.92,"words":[{"id":"ph10w0","s":14.68,"key":false},{"id":"ph10w1","s":15.24,"key":false},{"id":"ph10w2","s":15.52,"key":false},{"id":"ph10w3","s":15.72,"key":false}],"layer":"front","t1":15.95},{"id":"ph11","t0":15.92,"end":17.04,"words":[{"id":"ph11w0","s":15.92,"key":false},{"id":"ph11w1","s":16.1,"key":false},{"id":"ph11w2","s":16.34,"key":false},{"id":"ph11w3","s":16.64,"key":false}],"layer":"front","t1":17.07},{"id":"ph12","t0":17.04,"end":17.9,"words":[{"id":"ph12w0","s":17.04,"key":false},{"id":"ph12w1","s":17.38,"key":false},{"id":"ph12w2","s":17.6,"key":false},{"id":"ph12w3","s":17.72,"key":false}],"layer":"front","t1":17.93},{"id":"ph13","t0":17.9,"end":18.02,"words":[{"id":"ph13w0","s":17.9,"key":false}],"layer":"front","t1":17.94},{"id":"ph14","t0":21.09,"end":21.99,"words":[{"id":"ph14w0","s":21.09,"key":false},{"id":"ph14w1","s":21.27,"key":false},{"id":"ph14w2","s":21.67,"key":false},{"id":"ph14w3","s":21.85,"key":false}],"layer":"front","t1":22.0},{"id":"ph15","t0":21.97,"end":22.93,"words":[{"id":"ph15w0","s":21.97,"key":false},{"id":"ph15w1","s":22.23,"key":false},{"id":"ph15w2","s":22.59,"key":false},{"id":"ph15w3","s":22.81,"key":false}],"layer":"front","t1":22.96},{"id":"ph16","t0":22.93,"end":23.85,"words":[{"id":"ph16w0","s":22.93,"key":false},{"id":"ph16w1","s":23.27,"key":false},{"id":"ph16w2","s":23.63,"key":false}],"layer":"front","t1":23.880000000000003},{"id":"ph17","t0":23.85,"end":25.05,"words":[{"id":"ph17w0","s":23.85,"key":false},{"id":"ph17w1","s":24.11,"key":false},{"id":"ph17w2","s":24.39,"key":false},{"id":"ph17w3","s":24.81,"key":false}],"layer":"front","t1":25.080000000000002},{"id":"ph18","t0":25.05,"end":25.47,"words":[{"id":"ph18w0","s":25.05,"key":true,"fx":"focus"}],"layer":"front","t1":25.8}],"cards":[{"id":"card0","t0":17.96,"t1":20.97,"words":[{"id":"card0w0","s":18.02,"key":false},{"id":"card0w1","s":18.3,"key":false},{"id":"card0w2","s":18.56,"key":false},{"id":"card0w3","s":19.3,"key":false},{"id":"card0w4","s":19.76,"key":true,"slam":true,"fx":"focus"},{"id":"card0w5","s":20.04,"key":false},{"id":"card0w6","s":20.24,"key":false}]}],"faces":[[0.0,17.96],[20.97,25.77]],"dip":null,"title_end":4.82,"broll":[[0.0,5.9],[6.07,9.15],[9.15,11.99],[11.99,14.370000000000001]]};
+      const tl = gsap.timeline({ paused: true });
+      // the title is up on frame 0 (it is the thumbnail) and softens away as the captions take over
+      // on the spoken hook word: it winds back behind him, then flies forward through him toward the camera, over his forehead
+      tl.fromTo("#behind", { scale: 1, filter: "blur(0px)" }, { scale: 0.92, filter: "blur(2px)", duration: 0.16, ease: "power2.in" }, 2.280 - 0.16);
+      tl.fromTo("#front-head", { opacity: 1, scale: 0.92, y: 0, filter: "blur(8px)" }, { scale: 1.26, y: 70, filter: "blur(0px)", duration: 0.16, ease: "power3.out" }, 2.280);
+      tl.to("#front-head", { scale: 1.14, y: 56, duration: 0.3, ease: "power2.out" }, 2.280 + 0.16);
+      tl.fromTo("#cam", { scale: 1 }, { scale: 1.035, duration: 0.07, ease: "power2.out", immediateRender: false }, 2.280);
+      tl.to("#cam", { scale: 1, duration: 0.22, ease: "power2.out" }, 2.280 + 0.07);
+      tl.to("#title", { opacity: 0, y: -20, filter: "blur(10px)", duration: 0.12, ease: "power1.in" }, 4.820 - 0.12);
+      tl.to("#front-head", { opacity: 0, filter: "blur(10px)", duration: 0.12, ease: "power1.in" }, 4.820 - 0.12);
+      tl.fromTo("#cta", { opacity: 0, y: -12, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.22, ease: "back.out(2)" }, 6.130);
+      Editorial.animate(tl, PLAN, { cam: "#cam-inner", shake: "#cam" });
+      
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

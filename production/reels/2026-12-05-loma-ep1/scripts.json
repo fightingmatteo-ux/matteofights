@@ -1,0 +1,59 @@
+{
+ "updated": "2026-12-05",
+ "how": "Source of truth for the Lomachenko EP 1 reshoot. Edit here, then run: python -P production/reels/2026-12-05-loma-ep1/sheet_build.py (rebuilds prompter.html from sheet.tpl.html). Wrap a word in *stars* to print it red.",
+ "title": "Lomachenko EP 1",
+ "sub": "7 takes, about 10 minutes",
+ "rules": [
+  "Say the take number out loud, wait a second, then the line.",
+  "Two or three tries each. Say KEEP after the one you want.",
+  "Same spot, same settings, for all of it."
+ ],
+ "takes": [
+  {
+   "n": 1,
+   "name": "Loop",
+   "cue": "one sentence, don't move",
+   "parts": [
+    {"tag": "End of the reel", "lines": ["Four in a row quit on their stools against him.", "And that begs the question:"]},
+    {"tag": "Start of the reel", "lines": ["Why do good boxers look completely lost against Lomachenko?", "Watch his front foot."]}
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Pivot",
+   "parts": [{"lines": ["He lands, then pivots around his front foot.", "Now he's at your side, and you have to turn to find him.", "While you're turning, he's already punching again."]}]
+  },
+  {
+   "n": 3,
+   "name": "Ask",
+   "cue": "into the lens",
+   "parts": [{"lines": ["Comment *PLAN* and I'll send you the five-day Lomachenko footwork plan, free.", "Add the fighter you want for episode two."]}]
+  },
+  {
+   "n": 4,
+   "name": "Setup",
+   "parts": [{"lines": ["Here's what sets it up.", "He never steps straight back.", "He steps to the side.", "And his feet never stop, so you can't plant yours to punch."]}]
+  },
+  {
+   "n": 5,
+   "name": "Takeaway",
+   "cue": "into the lens",
+   "parts": [{"lines": ["So if your feet feel stuck in sparring, stop drilling more punches.", "Drill the step after the punch."]}]
+  },
+  {
+   "n": 6,
+   "name": "Reminder",
+   "cue": "into the lens",
+   "parts": [{"lines": ["Comment *PLAN* and it's yours."]}]
+  },
+  {
+   "n": 7,
+   "name": "Second opening",
+   "cue": "optional, one sentence, don't move",
+   "parts": [
+    {"tag": "End of the reel", "lines": ["Keep that up round after round, and this is what happens."]},
+    {"tag": "Start of the reel", "lines": ["Four opponents in a row quit on their stools against Lomachenko.", "Here's what he did to them."]}
+   ]
+  }
+ ]
+}

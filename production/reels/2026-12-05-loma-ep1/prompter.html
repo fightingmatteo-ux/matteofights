@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lomachenko EP 1 Take Sheet</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Geist:wght@400;500;600&display=swap">
+<style>
+/* Layout: one take per screen, big number on the left rail, lines stacked one sentence each.
+   A bottom bar steps take by take. Single dark look on purpose: the screen sits next to a lens in a dark room. */
+:root{
+  color-scheme:dark;
+  --bg:#0b0c0f; --panel:#15171c; --line:#282b33; --fg:#f4f1e8; --dim:#8d919d; --red:#E8112D;
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --fs:32px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);display:flex;flex-direction:column;-webkit-text-size-adjust:100%}
+main{flex:1;min-height:0;overflow-y:auto;scroll-snap-type:y proximity;container-type:size}
+button{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 16px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+
+.intro{padding:28px 20px 32px;display:flex;flex-direction:column;gap:20px;max-width:760px;scroll-snap-align:start}
+.intro h1{font-family:var(--display);font-weight:800;font-size:40px;line-height:1;margin:0;text-wrap:balance;letter-spacing:-0.01em}
+.intro .sub{color:var(--dim);margin:6px 0 0;font-size:16px}
+.rules{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:18px;line-height:1.35}
+.rules li{padding-left:16px;border-left:2px solid var(--red)}
+.index{display:flex;flex-wrap:wrap;gap:8px}
+.index a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--fg);text-decoration:none;font-size:16px}
+.index a b{font-family:var(--display);font-weight:800;color:var(--red);font-variant-numeric:tabular-nums}
+.index a.done{color:var(--dim)}
+.index a.done b{color:var(--dim)}
+.size{display:flex;align-items:center;gap:10px;color:var(--dim);font-size:15px}
+.size span{min-width:52px;text-align:center;font-variant-numeric:tabular-nums}
+
+.take{min-height:72vh;min-height:100cqh;padding:28px 20px;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:18px;align-content:center;border-top:1px solid var(--line);scroll-snap-align:start}
+.take .num{font-family:var(--display);font-weight:800;font-size:72px;line-height:.9;color:var(--red);font-variant-numeric:tabular-nums}
+.take .body{display:flex;flex-direction:column;gap:22px;min-width:0}
+.take .head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+.take .name{font-family:var(--display);font-weight:700;font-size:20px;letter-spacing:.06em;text-transform:uppercase}
+.take .cue{color:var(--dim);font-size:16px}
+.part{display:flex;flex-direction:column;gap:10px}
+.part .tag{color:var(--dim);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.lines{display:flex;flex-direction:column;gap:.5em;font-size:var(--fs);line-height:1.22;font-weight:500;max-width:21em}
+.lines p{margin:0;text-wrap:pretty;overflow-wrap:break-word}
+.kw{color:var(--red);font-weight:600}
+.join{color:var(--red);font-size:14px;letter-spacing:.08em;text-transform:uppercase;border-left:2px solid var(--red);padding:10px 0 10px 12px}
+.got{align-self:flex-start}
+.take.done .lines,.take.done .join{opacity:.38}
+.take.done .num{color:var(--dim)}
+.take.done .got{border-color:var(--red);color:var(--red)}
+
+.bar{flex:none;display:flex;align-items:center;gap:10px;padding:10px 16px;border-top:1px solid var(--line);background:var(--bg)}
+.bar .where{flex:1;min-width:0;text-align:center;font-size:15px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
+.bar .where b{color:var(--fg);font-weight:600}
+@media (min-width:700px){
+  .intro{padding:40px 40px 44px}
+  .take{padding:40px;column-gap:32px}
+  .take .num{font-size:104px}
+}
+@media (prefers-reduced-motion:no-preference){ main{scroll-behavior:smooth} }
+</style>
+</head>
+<body>
+<main id="main">
+  <section class="intro" id="top">
+    <div>
+      <h1>Lomachenko EP 1</h1>
+      <p class="sub">7 takes, about 10 minutes</p>
+    </div>
+    <ul class="rules"><li>Say the take number out loud, wait a second, then the line.</li><li>Two or three tries each. Say KEEP after the one you want.</li><li>Same spot, same settings, for all of it.</li></ul>
+    <nav class="index" aria-label="Takes"><a href="#take-1"><b>1</b>Loop</a><a href="#take-2"><b>2</b>Pivot</a><a href="#take-3"><b>3</b>Ask</a><a href="#take-4"><b>4</b>Setup</a><a href="#take-5"><b>5</b>Takeaway</a><a href="#take-6"><b>6</b>Reminder</a><a href="#take-7"><b>7</b>Second opening</a></nav>
+    <div class="size">Text size
+      <button type="button" id="fd" aria-label="Smaller text">A-</button>
+      <span id="fv"></span>
+      <button type="button" id="fu" aria-label="Bigger text">A+</button>
+    </div>
+  </section>
+  <section class="take" id="take-1" data-name="Loop">
+    <div class="num">1</div>
+    <div class="body">
+      <div class="head"><span class="name">Loop</span><span class="cue">one sentence, don&#x27;t move</span></div>
+      <div class="part"><div class="tag">End of the reel</div><div class="lines"><p>Four in a row quit on their stools against him.</p><p>And that begs the question:</p></div></div><div class="join">No pause, keep going</div><div class="part"><div class="tag">Start of the reel</div><div class="lines"><p>Why do good boxers look completely lost against Lomachenko?</p><p>Watch his front foot.</p></div></div>
+      <button type="button" class="got" aria-pressed="false">Got it</button>
+    </div>
+  </section>
+  <section class="take" id="take-2" data-name="Pivot">
+    <div class="num">2</div>
+    <div class="body">
+      <div class="head"><span class="name">Pivot</span></div>
+      <div class="part"><div class="lines"><p>He lands, then pivots around his front foot.</p><p>Now he's at your side, and you have to turn to find him.</p><p>While you're turning, he's already punching again.</p></div></div>
+      <button type="button" class="got" aria-pressed="false">Got it</button>
+    </div>
+  </section>
+  <section class="take" id="take-3" data-name="Ask">
+    <div class="num">3</div>
+    <div class="body">
+      <div class="head"><span class="name">Ask</span><span class="cue">into the lens</span></div>
+      <div class="part"><div class="lines"><p>Comment <b class="kw">PLAN</b> and I'll send you the five-day Lomachenko footwork plan, free.</p><p>Add the fighter you want for episode two.</p></div></div>
+      <button type="button" class="got" aria-pressed="false">Got it</button>
+    </div>
+  </section>
+  <section class="take" id="take-4" data-name="Setup">
+    <div class="num">4</div>
+    <div class="body">
+      <div class="head"><span class="name">Setup</span></div>
+      <div class="part"><div class="lines"><p>Here's what sets it up.</p><p>He never steps straight back.</p><p>He steps to the side.</p><p>And his feet never stop, so you can't plant yours to punch.</p></div></div>
+      <button type="button" class="got" aria-pressed="false">Got it</button>
+    </div>
+  </section>
+  <section class="take" id="take-5" data-name="Takeaway">
+    <div class="num">5</div>
+    <div class="body">
+      <div class="head"><span class="name">Takeaway</span><span class="cue">into the lens</span></div>
+      <div class="part"><div class="lines"><p>So if your feet feel stuck in sparring, stop drilling more punches.</p><p>Drill the step after the punch.</p></div></div>
+      <button type="button" class="got" aria-pressed="false">Got it</button>
+    </div>
+  </section>
+  <section class="take" id="take-6" data-name="Reminder">
+    <div class="num">6</div>
+    <div class="body">
+      <div class="head"><span class="name">Reminder</span><span class="cue">into the lens</span></div>
+      <div class="part"><div class="lines"><p>Comment <b class="kw">PLAN</b> and it's yours.</p></div></div>
+      <button type="button" class="got" aria-pressed="false">Got it</button>
+    </div>
+  </section>
+  <section class="take" id="take-7" data-name="Second opening">
+    <div class="num">7</div>
+    <div class="body">
+      <div class="head"><span class="name">Second opening</span><span class="cue">optional, one sentence, don&#x27;t move</span></div>
+      <div class="part"><div class="tag">End of the reel</div><div class="lines"><p>Keep that up round after round, and this is what happens.</p></div></div><div class="join">No pause, keep going</div><div class="part"><div class="tag">Start of the reel</div><div class="lines"><p>Four opponents in a row quit on their stools against Lomachenko.</p><p>Here's what he did to them.</p></div></div>
+      <button type="button" class="got" aria-pressed="false">Got it</button>
+    </div>
+  </section>
+</main>
+<div class="bar">
+  <button type="button" id="prev">Back</button>
+  <div class="where" id="where"></div>
+  <button type="button" id="next">Next take</button>
+</div>
+<script>
+(function(){
+  var main = document.getElementById("main");
+  var stops = [document.getElementById("top")].concat([].slice.call(document.querySelectorAll(".take")));
+  var store = {
+    get: function(k, d){ try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch(e){ return d; } },
+    set: function(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+  };
+  var size = store.get("ep1.size", window.innerWidth < 500 ? 28 : 36), done = store.get("ep1.done", {}), cur = 0, lock = null;
+
+  function paint(){
+    document.documentElement.style.setProperty("--fs", size + "px");
+    document.getElementById("fv").textContent = size + " px";
+    stops.forEach(function(el, i){
+      if (!i) return;
+      var on = !!done[el.id];
+      el.classList.toggle("done", on);
+      var b = el.querySelector(".got");
+      b.textContent = on ? "Got it. Tap to undo" : "Got it";
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      var a = document.querySelector('.index a[href="#' + el.id + '"]');
+      if (a) a.classList.toggle("done", on);
+    });
+    var w = document.getElementById("where");
+    w.textContent = "";
+    if (!cur) { w.textContent = "Start"; }
+    else {
+      var b2 = document.createElement("b");
+      b2.textContent = "Take " + cur + " of " + (stops.length - 1);
+      w.append(b2, " · " + stops[cur].dataset.name);
+    }
+    document.getElementById("prev").disabled = cur === 0;
+    document.getElementById("next").disabled = cur === stops.length - 1;
+  }
+  function go(i){
+    if (i < 0 || i >= stops.length) return;
+    cur = i; stops[i].scrollIntoView({block: "start"}); paint();
+  }
+  function wake(){
+    if (lock || !navigator.wakeLock) return;
+    try { navigator.wakeLock.request("screen").then(function(l){ lock = l; l.addEventListener("release", function(){ lock = null; }); }).catch(function(){}); } catch(e){}
+  }
+
+  document.getElementById("prev").onclick = function(){ wake(); go(cur - 1); };
+  document.getElementById("next").onclick = function(){ wake(); go(cur + 1); };
+  document.getElementById("fu").onclick = function(){ size = Math.min(64, size + 4); store.set("ep1.size", size); paint(); };
+  document.getElementById("fd").onclick = function(){ size = Math.max(20, size - 4); store.set("ep1.size", size); paint(); };
+  [].forEach.call(document.querySelectorAll(".got"), function(b){
+    b.onclick = function(){
+      var id = b.closest(".take").id;
+      if (done[id]) delete done[id]; else done[id] = 1;
+      store.set("ep1.done", done); wake(); paint();
+    };
+  });
+  [].forEach.call(document.querySelectorAll(".index a"), function(a){
+    a.onclick = function(e){ e.preventDefault(); wake(); go(stops.findIndex(function(s){ return "#" + s.id === a.getAttribute("href"); })); };
+  });
+  document.addEventListener("keydown", function(e){
+    if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); go(cur + 1); }
+    else if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); go(cur - 1); }
+  });
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) { cur = stops.indexOf(en.target); paint(); }
+      });
+    }, {root: main, rootMargin: "-45% 0px -45% 0px"});
+    stops.forEach(function(s){ io.observe(s); });
+  }
+  paint();
+})();
+</script>
+</body>
+</html>

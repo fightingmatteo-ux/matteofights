@@ -10,6 +10,7 @@ The template stacks: A-roll -> behind-text -> this WebM (data-start = --from). W
     https://github.com/PeterL1n/RobustVideoMatting/releases/download/v1.0.0/rvm_mobilenetv3_fp32.onnx
 ~0.2-0.4 s per 1080x1920 frame on 4 CPUs, so cut only the seconds that carry behind-text (--from/--to).
 """
+import os
 import argparse
 import json
 import subprocess
@@ -50,7 +51,7 @@ def main():
     rd = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{a.t0}", "-t", f"{dur}", "-i", a.src, "-an",
                            "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     wr = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}",
-                           "-r", fps, "-i", "-", "-c:v", "libvpx-vp9", "-pix_fmt", "yuva420p", "-b:v", "6M",
+                           "-r", fps, "-i", "-", "-c:v", "libvpx-vp9", "-pix_fmt", "yuva420p", "-b:v", os.environ.get("CUTOUT_BITRATE", "6M"),
                            "-deadline", "good", "-cpu-used", "4", "-auto-alt-ref", "0", a.out], stdin=subprocess.PIPE)
 
     so = ort.SessionOptions(); so.intra_op_num_threads = 4
