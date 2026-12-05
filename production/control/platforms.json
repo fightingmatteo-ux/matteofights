@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-04T20:57:36Z",
+  "updated": "2026-12-05T07:58:06Z",
   "platforms": {
     "instagram": {
-      "followers": 2177,
+      "followers": 2176,
       "last_post": "2026-12-03T21:02:27Z",
       "failed": [],
       "next_slot": null,
@@ -10,7 +10,7 @@
       "plan_mix": "3 trial reels",
       "posted_7d": 12,
       "token_expires": "2026-12-13",
-      "warn": "Login expires in 9 days"
+      "warn": "Login expires in 8 days"
     },
     "facebook": {
       "followers": 1291,
@@ -19,10 +19,10 @@
       "last_post": "2026-11-30T00:36:38Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-05T00:30:00Z",
+      "next_slot": "2026-12-06T00:30:00Z",
       "plan_per_day": 1,
       "plan_mix": "1 reel (best Instagram reel at 72 h)",
-      "posted_7d": 3,
+      "posted_7d": 2,
       "token_expires": null,
       "warn": null
     },
@@ -32,12 +32,12 @@
       "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-05T02:00:00Z",
+      "next_slot": "2026-12-05T15:00:00Z",
       "plan_per_day": 0,
       "plan_mix": "3 reels + 3 written posts",
-      "posted_7d": 4,
+      "posted_7d": 3,
       "token_expires": "2026-12-14",
-      "warn": "Login expires in 10 days"
+      "warn": "Login expires in 9 days"
     },
     "youtube": {
       "followers": 49,
@@ -45,11 +45,11 @@
       "last_post": "2026-11-29T00:06:06Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-04T21:00:00Z",
+      "next_slot": "2026-12-05T17:30:00Z",
       "privacy": "public",
       "plan_per_day": 3,
       "plan_mix": "3 Shorts",
-      "posted_7d": 5,
+      "posted_7d": 3,
       "token_expires": null,
       "warn": null
     }
@@ -117,7 +117,7 @@
     },
     "2026-11-02-plan-L1-B": {
       "instagram": {
-        "views": 2151,
+        "views": 2152,
         "likes": 64,
         "comments": 20,
         "shares": 6,
@@ -267,7 +267,7 @@
     },
     "2026-11-17-inoue-breakdown-C": {
       "instagram": {
-        "views": 1775,
+        "views": 1780,
         "likes": 60,
         "comments": 0,
         "shares": 5,
@@ -317,7 +317,7 @@
     },
     "2026-11-20-loma-3open-F": {
       "instagram": {
-        "views": 2221,
+        "views": 2223,
         "likes": 75,
         "comments": 2,
         "shares": 1,
@@ -337,11 +337,11 @@
     },
     "2026-11-20-loma-3open-H": {
       "instagram": {
-        "views": 14196,
-        "likes": 692,
+        "views": 14267,
+        "likes": 694,
         "comments": 1,
         "shares": 134,
-        "saves": 321,
+        "saves": 323,
         "url": "https://www.instagram.com/reel/DgYUoj6h9EP/"
       }
     },
@@ -353,16 +353,6 @@
         "shares": 6,
         "saves": 27,
         "url": "https://www.instagram.com/reel/DgIiMBdgiNQ/"
-      }
-    },
-    "lst-2026-10-30-southpaw": {
-      "instagram": {
-        "views": 2969,
-        "likes": 27,
-        "comments": 0,
-        "shares": 2,
-        "saves": 17,
-        "url": "https://www.instagram.com/reel/DfI-2rClQYy/"
       }
     },
     "lst-2026-10-31-bad-round-building": {
@@ -631,7 +621,7 @@
     },
     "lst-2026-11-06-breathe-hard-round": {
       "instagram": {
-        "views": 2664,
+        "views": 2665,
         "likes": 39,
         "comments": 0,
         "shares": 2,
@@ -806,12 +796,7 @@
       },
       "facebook": {
         "views": 304,
-        "url": "https://www.facebook.com/reel/1167744109234554",
-        "reach": null,
-        "plays": 249,
-        "replays": 55,
-        "follows": 0,
-        "avg_watch_s": 8.7
+        "url": "https://www.facebook.com/reel/1167744109234554"
       }
     },
     "lst-2026-11-10-best-were-worst": {
@@ -988,7 +973,7 @@
     },
     "lst-2026-11-14-counter-puncher": {
       "instagram": {
-        "views": 2573,
+        "views": 2574,
         "likes": 32,
         "comments": 0,
         "shares": 1,
@@ -1066,7 +1051,7 @@
     },
     "lst-2026-11-15-hands-feet": {
       "instagram": {
-        "views": 1993,
+        "views": 1994,
         "likes": 26,
         "comments": 2,
         "shares": 4,
@@ -1136,7 +1121,7 @@
     },
     "lst-2026-11-17-steal-from-loma": {
       "instagram": {
-        "views": 2363,
+        "views": 2365,
         "likes": 35,
         "comments": 2,
         "shares": 20,
@@ -1176,7 +1161,7 @@
     },
     "lst-2026-11-19-before-hard-sparring": {
       "instagram": {
-        "views": 3299,
+        "views": 3300,
         "likes": 19,
         "comments": 0,
         "shares": 7,
@@ -1186,7 +1171,7 @@
     },
     "lst-2026-11-19-hate-sparring-you": {
       "instagram": {
-        "views": 7176,
+        "views": 7189,
         "likes": 49,
         "comments": 0,
         "shares": 1,
@@ -1240,7 +1225,7 @@
     },
     "lst-2026-11-20-shorter-rusher": {
       "instagram": {
-        "views": 2650,
+        "views": 2651,
         "likes": 34,
         "comments": 0,
         "shares": 3,
@@ -1256,20 +1241,6 @@
         "shares": 1,
         "saves": 16,
         "url": "https://www.instagram.com/reel/DgBvN8ngekX/"
-      },
-      "threads": {
-        "views": 43,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "shares": 0,
-        "url": "https://www.threads.com/@matteofights/post/DgJavbQxyZG"
-      },
-      "youtube": {
-        "views": 20,
-        "likes": 0,
-        "comments": 0,
-        "url": "https://youtube.com/shorts/6nk3XsK3orc"
       }
     },
     "lst-2026-11-21-lazy-guard": {
@@ -1293,7 +1264,7 @@
     },
     "lst-2026-11-21-sparring-no-fear": {
       "instagram": {
-        "views": 4114,
+        "views": 4115,
         "likes": 50,
         "comments": 0,
         "shares": 0,
@@ -1385,12 +1356,6 @@
         "shares": 0,
         "saves": 1,
         "url": "https://www.instagram.com/reel/DgC-LfcgOU8/"
-      },
-      "youtube": {
-        "views": 2,
-        "likes": 0,
-        "comments": 0,
-        "url": "https://youtube.com/shorts/V_F5EMXjLmU"
       }
     },
     "lst-2026-11-22-same-jab-all-round": {
@@ -1471,7 +1436,7 @@
     },
     "lst-2026-11-23-scary-good-five-years": {
       "instagram": {
-        "views": 4853,
+        "views": 4858,
         "likes": 61,
         "comments": 0,
         "shares": 0,
@@ -1479,10 +1444,10 @@
         "url": "https://www.instagram.com/reel/DgGkOF5pb4P/"
       },
       "facebook": {
-        "views": 487,
+        "views": 488,
         "url": "https://www.facebook.com/reel/1620232376516624",
         "reach": null,
-        "plays": 435,
+        "plays": 436,
         "replays": 52,
         "follows": 0,
         "avg_watch_s": 6.1
@@ -1536,7 +1501,7 @@
         "url": "https://www.instagram.com/reel/DgIHyg9Ept9/"
       },
       "youtube": {
-        "views": 844,
+        "views": 846,
         "likes": 6,
         "comments": 0,
         "url": "https://youtube.com/shorts/mV0nmitTpmk"
@@ -1578,7 +1543,7 @@
         "url": "https://www.threads.com/@matteofights/post/DgQjYJpRwKs"
       },
       "youtube": {
-        "views": 55,
+        "views": 56,
         "likes": 0,
         "comments": 0,
         "url": "https://youtube.com/shorts/TJAbefV5p20"
@@ -1604,7 +1569,7 @@
     },
     "lst-2026-11-25-fighting-in-your-head": {
       "instagram": {
-        "views": 3950,
+        "views": 3952,
         "likes": 39,
         "comments": 0,
         "shares": 3,
@@ -1612,10 +1577,10 @@
         "url": "https://www.instagram.com/reel/DgKsqgKGgNc/"
       },
       "facebook": {
-        "views": 494,
+        "views": 495,
         "url": "https://www.facebook.com/reel/1519648933622278",
         "reach": null,
-        "plays": 418,
+        "plays": 419,
         "replays": 76,
         "follows": 0,
         "avg_watch_s": 6.7
@@ -1930,37 +1895,9 @@
       "on": "Why do good boxers look completely lost against Lomachenko?",
       "url": "https://www.instagram.com/reel/DgYUoj6h9EP/",
       "answered": false
-    },
-    {
-      "platform": "instagram",
-      "id": "17894727912457307",
-      "who": null,
-      "text": "Ggg",
-      "at": "2026-11-30T22:35:07+0000",
-      "on": "Four opponents in a row quit on their stools against Lomachenko. Here's what he did to them.",
-      "url": "https://www.instagram.com/reel/DgYNwtPBI0D/",
-      "answered": false
-    },
-    {
-      "platform": "instagram",
-      "id": "18101106515121338",
-      "who": null,
-      "text": "Errol Spence Jr.",
-      "at": "2026-11-30T21:43:09+0000",
-      "on": "Most people drill punches. Lomachenko drilled his feet.",
-      "url": "https://www.instagram.com/reel/DgYROcwuLpg/",
-      "answered": false
     }
   ],
   "threads_written": {
-    "th-1124-3": {
-      "views": 423,
-      "likes": 1,
-      "replies": 4,
-      "reposts": 0,
-      "shares": 0,
-      "url": "https://www.threads.com/@matteofights/post/DgJCthDIe9c"
-    },
     "th-1125-1": {
       "views": 204,
       "likes": 0,
