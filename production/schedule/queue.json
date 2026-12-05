@@ -6729,10 +6729,11 @@
       "caption_file": "production/reels/2026-12-05-loma-ep1/caption-J.txt",
       "hook": "Why do good boxers look completely lost against Lomachenko?",
       "opening": "question",
-      "approved": false,
+      "approved": true,
       "status": "queued",
       "not_before": "2026-12-05T20:00:00Z",
-      "slot_note": "hook test, same day: 2026-12-05 15:00 NY (trials.py schedule)"
+      "slot_note": "hook test, same day: 2026-12-05 15:00 NY (trials.py schedule)",
+      "approved_note": "Matteo: yes in chat 2026-12-05 evening: 'you can approve it and get them posted at optimal times' (after the regrade and a third variant he asked for) (recorded 2026-12-05T16:10Z)"
     },
     {
       "id": "2026-12-05-loma-ep1-K",
@@ -6749,10 +6750,11 @@
       "caption_file": "production/reels/2026-12-05-loma-ep1/caption-K.txt",
       "hook": "Four opponents in a row quit on their stools against Lomachenko. Here's what he did to them.",
       "opening": "result",
-      "approved": false,
+      "approved": true,
       "status": "queued",
       "not_before": "2026-12-05T20:15:00Z",
-      "slot_note": "hook test, same day: 2026-12-05 15:15 NY (trials.py schedule)"
+      "slot_note": "hook test, same day: 2026-12-05 15:15 NY (trials.py schedule)",
+      "approved_note": "Matteo: yes in chat 2026-12-05 evening: 'you can approve it and get them posted at optimal times' (after the regrade and a third variant he asked for) (recorded 2026-12-05T16:10Z)"
     },
     {
       "id": "2026-12-05-loma-ep1-M",
@@ -6769,10 +6771,11 @@
       "caption_file": "production/reels/2026-12-05-loma-ep1/caption-M.txt",
       "hook": "Why do good boxers look completely lost against Lomachenko?",
       "opening": "question",
-      "approved": false,
+      "approved": true,
       "status": "queued",
       "not_before": "2026-12-05T20:30:00Z",
-      "slot_note": "hook test, same day: 2026-12-05 15:30 NY (trials.py schedule)"
+      "slot_note": "hook test, same day: 2026-12-05 15:30 NY (trials.py schedule)",
+      "approved_note": "Matteo: yes in chat 2026-12-05 evening: 'you can approve it and get them posted at optimal times' (after the regrade and a third variant he asked for) (recorded 2026-12-05T16:10Z)"
     }
   ]
 }
