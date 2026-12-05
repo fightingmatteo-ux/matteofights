@@ -47,6 +47,31 @@ async function wants(text) {
   const plan = (await planList()).find((p) => (p.keywords || []).some((k) => new RegExp(`\\b${k}\\b`, "i").test(low)));
   return plan ? { keyword: plan.keywords[0], plan } : null;
 }
+// "Any comment" reels (Matteo 2026-12-05, Fighter Breakdown EP 1): there his spoken ask is "comment the fighter you
+// want", with no keyword. A plan in plans.json may carry `any_comment`, a phrase from those reels' captions. On a reel
+// whose caption has both the plan's `match` and its `any_comment` phrase, EVERY top-level comment gets that plan, and
+// it wins over a fighter keyword (so "Tyson" under the Lomachenko reel still gets the Lomachenko plan). One plan per
+// person per reel. Replies inside a thread stay keyword-only. No plan uses it -> no extra Instagram call.
+const CAPTIONS = new Map(); // media id -> lowercased caption, for the life of this isolate
+async function anyCommentPlan(env, media) {
+  if (!media) return null;
+  const plans = (await planList()).filter((p) => p.any_comment && p.match);
+  if (!plans.length) return null;
+  try {
+    if (!CAPTIONS.has(media)) CAPTIONS.set(media, ((await ig(env, "GET", media, { fields: "caption" })).caption || "").toLowerCase());
+  } catch {
+    return null; // caption unreadable: keywords still work
+  }
+  const cap = CAPTIONS.get(media);
+  return plans.find((p) => cap.includes(p.match.toLowerCase()) && cap.includes(p.any_comment.toLowerCase())) || null;
+}
+// What this comment gets: the reel's any-comment plan if it has one, else whatever wants() finds in the text.
+async function wantsOn(env, v) {
+  const want = await wants(v.text);
+  if (v.parent_id) return want;
+  const reel = await anyCommentPlan(env, v.media && v.media.id);
+  return reel ? { keyword: want ? want.keyword : "any", plan: reel, any: true } : want;
+}
 const reelPlanText = (p) => `Here's your ${p.title} 🥊 Full plan, free: https://matteofights.me/plans/?p=${p.slug}\n\n` +
   `Want one built around your own weak spot? 2 minute test: ${LINK}`;
 const PUBLIC_REPLIES = ["Sent it to your DMs 🥊", "Check your DMs 🥊", "In your DMs now 🥊"];
@@ -74,6 +99,12 @@ async function handled(env, id) {
   return !!(await env.DB.prepare("SELECT 1 FROM docs WHERE kind = 'protocol_dm' AND id = ?").bind(id).first());
 }
 
+async function alreadySent(env, media, user) {
+  return !!(await env.DB.prepare(
+    "SELECT 1 FROM docs WHERE kind = 'protocol_dm' AND json_extract(data, '$.media') = ? AND json_extract(data, '$.user') = ? LIMIT 1",
+  ).bind(media, user).first());
+}
+
 async function remember(env, id, data) {
   await env.DB.prepare(
     `INSERT INTO docs (kind, id, data) VALUES ('protocol_dm', ?, ?) ON CONFLICT (kind, id) DO UPDATE SET data = excluded.data, updated_at = ${NOW_SQL}`,
@@ -88,11 +119,12 @@ async function logHit(env, data) {
 
 async function handleComment(env, v) {
   const id = v.id;
-  if (!id || !(await wants(v.text)) || (v.from && v.from.username === OWN) || await handled(env, id)) return;
+  if (!id || (v.from && v.from.username === OWN) || await handled(env, id) || !(await wantsOn(env, v))) return;
   // Re-read the comment from Instagram: proves it is real, on our media and still says the keyword.
   const c = await ig(env, "GET", id, { fields: "id,text,username,timestamp,media{id}" });
-  const want = await wants(c.text);
+  const want = await wantsOn(env, { text: c.text, parent_id: v.parent_id, media: c.media });
   if (!want || c.username === OWN) return;
+  if (want.any && c.media && await alreadySent(env, c.media.id, c.username)) return;
   if (Date.now() - Date.parse(c.timestamp) > 7 * 864e5) return;
   const out = { comment: id, media: c.media && c.media.id, user: c.username, keyword: want.keyword, at: new Date().toISOString() };
   let plan = want.plan || null;
@@ -124,7 +156,7 @@ const DISPATCH_MAX_DAY = 48;
 
 async function kickReplies(env, v) {
   if (!env.GH_DISPATCH_TOKEN || String(env.AUTO_REPLY || "").toLowerCase() === "off") return;
-  if (!v || !v.id || (await wants(v.text)) || (v.from && v.from.username === OWN)) return;
+  if (!v || !v.id || (v.from && v.from.username === OWN) || (await wantsOn(env, v))) return;
   const day = new Date().toISOString().slice(0, 10);
   const row = await env.DB.prepare("SELECT data FROM docs WHERE kind = 'reply_dispatch' AND id = ?").bind(day).first();
   const d = row ? JSON.parse(row.data) : { n: 0, last: 0 };

@@ -161,6 +161,15 @@ checked: audio by ear. Renders in R2 `renders/`, the media release and the Drive
 Queue: trial set `loma-ep1`, same-hour batch 15:00 / 15:15 / 15:30 New York on 2026-12-05. Approved on Matteo's
 words in chat that evening: "you can approve it and get them posted at optimal times".
 
+## DM bot: every comment on these reels gets the plan (Matteo: "change the bot", 2026-12-05)
+
+`signup-site/functions/api/ig-webhook.js`: a plan may carry `any_comment`, a second caption phrase. On a reel whose
+caption has both the plan's `match` and `any_comment`, every top-level comment gets that plan (it wins over another
+fighter's keyword, so "Tyson" here still gets the Lomachenko plan), one per person per reel; replies inside a thread
+stay keyword-only, and the fast AI reply is not also started for those comments. `lomachenko-footwork` has
+`any_comment: "add the fighter you want for episode 2"`, which only these three captions contain. Checked offline
+with 10 fake comments against the real handler (EP 1 reel, an old Loma reel, an unrelated reel): all as intended.
+
 ## Open
 
 - Matteo: film the 7 takes, say KEEP after his picks, upload them with the sparring footage (Studio or Drive
