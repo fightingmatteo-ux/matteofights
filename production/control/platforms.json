@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:43:56Z",
+  "updated": "2026-12-06T20:38:52Z",
   "platforms": {
     "instagram": {
       "followers": 2177,
@@ -32,7 +32,7 @@
       "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-06T15:00:00Z",
+      "next_slot": "2026-12-07T02:00:00Z",
       "plan_per_day": 0,
       "plan_mix": "3 reels + 3 written posts",
       "posted_7d": 0,
@@ -45,7 +45,7 @@
       "last_post": "2026-11-29T00:06:06Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-06T17:30:00Z",
+      "next_slot": "2026-12-06T21:00:00Z",
       "privacy": "public",
       "plan_per_day": 3,
       "plan_mix": "3 Shorts",
@@ -85,26 +85,6 @@
         "url": "https://www.instagram.com/reel/DfNn0Z5FIti/"
       }
     },
-    "2026-11-01-first-fight-lesson-D": {
-      "instagram": {
-        "views": 504,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "url": "https://www.instagram.com/reel/DfNmISlH3mA/"
-      }
-    },
-    "2026-11-01-first-fight-lesson-E": {
-      "instagram": {
-        "views": 231,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "url": "https://www.instagram.com/reel/DfNkfg6ALbY/"
-      }
-    },
     "2026-11-02-plan-L1-A": {
       "instagram": {
         "views": 2474,
@@ -117,7 +97,7 @@
     },
     "2026-11-02-plan-L1-B": {
       "instagram": {
-        "views": 2154,
+        "views": 2156,
         "likes": 64,
         "comments": 20,
         "shares": 6,
@@ -267,7 +247,7 @@
     },
     "2026-11-17-inoue-breakdown-C": {
       "instagram": {
-        "views": 1785,
+        "views": 1786,
         "likes": 60,
         "comments": 0,
         "shares": 5,
@@ -277,7 +257,7 @@
     },
     "2026-11-17-saenchai-ep1-A": {
       "instagram": {
-        "views": 3585,
+        "views": 3586,
         "likes": 150,
         "comments": 10,
         "shares": 18,
@@ -337,17 +317,17 @@
     },
     "2026-11-20-loma-3open-H": {
       "instagram": {
-        "views": 14421,
-        "likes": 707,
+        "views": 14552,
+        "likes": 717,
         "comments": 3,
-        "shares": 135,
-        "saves": 324,
+        "shares": 138,
+        "saves": 329,
         "url": "https://www.instagram.com/reel/DgYUoj6h9EP/"
       }
     },
     "2026-11-24-spotting-danger-A": {
       "instagram": {
-        "views": 5984,
+        "views": 5988,
         "likes": 64,
         "comments": 0,
         "shares": 6,
@@ -357,52 +337,32 @@
     },
     "2026-12-05-loma-ep1-J": {
       "instagram": {
-        "views": 1878,
-        "likes": 41,
+        "views": 1985,
+        "likes": 46,
         "comments": 1,
         "shares": 5,
-        "saves": 16,
+        "saves": 19,
         "url": "https://www.instagram.com/reel/DglFuu8hHzw/"
       }
     },
     "2026-12-05-loma-ep1-K": {
       "instagram": {
-        "views": 1907,
-        "likes": 59,
+        "views": 1924,
+        "likes": 60,
         "comments": 0,
         "shares": 2,
-        "saves": 16,
+        "saves": 17,
         "url": "https://www.instagram.com/reel/DglHyq6gMCc/"
       }
     },
     "2026-12-05-loma-ep1-M": {
       "instagram": {
-        "views": 2093,
-        "likes": 27,
+        "views": 2142,
+        "likes": 29,
         "comments": 1,
         "shares": 0,
         "saves": 6,
         "url": "https://www.instagram.com/reel/DglJx6CBAuZ/"
-      }
-    },
-    "lst-2026-11-01-footwork-drills": {
-      "instagram": {
-        "views": 2508,
-        "likes": 35,
-        "comments": 0,
-        "shares": 7,
-        "saves": 33,
-        "url": "https://www.instagram.com/reel/DfM5eszisOz/"
-      }
-    },
-    "lst-2026-11-01-habits-when-tired": {
-      "instagram": {
-        "views": 1696,
-        "likes": 21,
-        "comments": 0,
-        "shares": 0,
-        "saves": 3,
-        "url": "https://www.instagram.com/reel/DfNRgj9krlJ/"
       }
     },
     "lst-2026-11-01-pressure-fighter": {
@@ -421,7 +381,7 @@
     },
     "lst-2026-11-01-ten-years": {
       "instagram": {
-        "views": 3105,
+        "views": 3106,
         "likes": 24,
         "comments": 0,
         "shares": 0,
@@ -699,7 +659,7 @@
     },
     "lst-2026-11-08-bag-doesnt-hit-back": {
       "instagram": {
-        "views": 2813,
+        "views": 2814,
         "likes": 31,
         "comments": 0,
         "shares": 1,
@@ -821,7 +781,7 @@
     },
     "lst-2026-11-10-stop-blinking": {
       "instagram": {
-        "views": 3317,
+        "views": 3319,
         "likes": 45,
         "comments": 0,
         "shares": 7,
@@ -835,7 +795,7 @@
     },
     "lst-2026-11-11-check-leg-kicks": {
       "instagram": {
-        "views": 2168,
+        "views": 2169,
         "likes": 22,
         "comments": 0,
         "shares": 0,
@@ -949,7 +909,7 @@
     },
     "lst-2026-11-13-walking-onto-punches": {
       "instagram": {
-        "views": 2948,
+        "views": 2949,
         "likes": 25,
         "comments": 0,
         "shares": 19,
@@ -1017,7 +977,7 @@
     },
     "lst-2026-11-15-combo-finally-lands": {
       "instagram": {
-        "views": 2732,
+        "views": 2735,
         "likes": 32,
         "comments": 0,
         "shares": 0,
@@ -1161,8 +1121,8 @@
     },
     "lst-2026-11-19-hate-sparring-you": {
       "instagram": {
-        "views": 7204,
-        "likes": 49,
+        "views": 7242,
+        "likes": 50,
         "comments": 0,
         "shares": 1,
         "saves": 9,
@@ -1367,19 +1327,11 @@
         "shares": 6,
         "saves": 15,
         "url": "https://www.instagram.com/reel/DgF7Bl-FRQ4/"
-      },
-      "threads": {
-        "views": 37,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "shares": 0,
-        "url": "https://www.threads.com/@matteofights/post/DgNYz5KlsUJ"
       }
     },
     "lst-2026-11-23-scary-good-five-years": {
       "instagram": {
-        "views": 4865,
+        "views": 4877,
         "likes": 61,
         "comments": 0,
         "shares": 0,
@@ -1394,20 +1346,6 @@
         "replays": 52,
         "follows": 0,
         "avg_watch_s": 6.1
-      },
-      "threads": {
-        "views": 25,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "shares": 0,
-        "url": "https://www.threads.com/@matteofights/post/DgN-kzEvccy"
-      },
-      "youtube": {
-        "views": 23,
-        "likes": 0,
-        "comments": 0,
-        "url": "https://youtube.com/shorts/igr20t7TgIM"
       }
     },
     "lst-2026-11-24-body-shots-hurt": {
@@ -1444,7 +1382,7 @@
         "url": "https://www.instagram.com/reel/DgIHyg9Ept9/"
       },
       "youtube": {
-        "views": 846,
+        "views": 849,
         "likes": 6,
         "comments": 0,
         "url": "https://youtube.com/shorts/mV0nmitTpmk"
@@ -1512,7 +1450,7 @@
     },
     "lst-2026-11-25-fighting-in-your-head": {
       "instagram": {
-        "views": 3960,
+        "views": 3970,
         "likes": 39,
         "comments": 0,
         "shares": 3,
@@ -1808,65 +1746,9 @@
       "on": "Why do good boxers look completely lost against Lomachenko?",
       "url": "https://www.instagram.com/reel/DglJx6CBAuZ/",
       "answered": false
-    },
-    {
-      "platform": "instagram",
-      "id": "18024319343943280",
-      "who": null,
-      "text": "Lomo",
-      "at": "2026-12-02T14:46:35+0000",
-      "on": "Lomachenko's footwork isn't talent. It's years of drills nobody films.",
-      "url": "https://www.instagram.com/reel/DfaCnUPjDCa/",
-      "answered": false
-    },
-    {
-      "platform": "instagram",
-      "id": "18082744082412333",
-      "who": null,
-      "text": "Matteofights",
-      "at": "2026-12-02T14:46:17+0000",
-      "on": "Lomachenko's footwork isn't talent. It's years of drills nobody films.",
-      "url": "https://www.instagram.com/reel/DfaCnUPjDCa/",
-      "answered": false
-    },
-    {
-      "platform": "instagram",
-      "id": "17934907107422031",
-      "who": null,
-      "text": "Loma",
-      "at": "2026-12-02T14:33:57+0000",
-      "on": "Lomachenko's footwork isn't talent. It's years of drills nobody films.",
-      "url": "https://www.instagram.com/reel/DfaCnUPjDCa/",
-      "answered": false
-    },
-    {
-      "platform": "instagram",
-      "id": "18120038855162427",
-      "who": null,
-      "text": "Hi bro any tips for a beginner boxer?. Followed you btw 🔥🙌❤️",
-      "at": "2026-12-02T11:15:51+0000",
-      "on": "Most boxers block punches. Floyd made them miss by an inch, then made them pay.",
-      "url": "https://www.instagram.com/reel/DgaykMlCGRw/",
-      "answered": false
     }
   ],
   "threads_written": {
-    "th-1126-1": {
-      "views": 40,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "shares": 0,
-      "url": "https://www.threads.com/@matteofights/post/DgNHn7zlfVE"
-    },
-    "th-1126-2": {
-      "views": 249,
-      "likes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "shares": 0,
-      "url": "https://www.threads.com/@matteofights/post/DgNql_UoHjF"
-    },
     "th-1126-3": {
       "views": 113,
       "likes": 0,
