@@ -2062,6 +2062,255 @@
       "from": "craft",
       "status": "queued",
       "approved": false
+    },
+    {
+      "id": "th-1204-1",
+      "at": "2026-12-04T12:30:00Z",
+      "kind": "take",
+      "topic": "Fight Psychology",
+      "text": "Your corner can't fight the round for you.\n\nThey can say one thing in 60 seconds. If you can't hear it, the minute is wasted.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1204-2",
+      "at": "2026-12-04T17:30:00Z",
+      "kind": "question",
+      "topic": "Combat Sports",
+      "text": "Choosing a first gym: closest to home, or the one with the best coach 40 minutes away?\n\nPick one and say why.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1204-3",
+      "at": "2026-12-04T22:30:00Z",
+      "kind": "tip",
+      "topic": "Combat Sports",
+      "text": "Gloves feel heavy by round three? Check your shoulders first.\n\nMost people shrug up when they tire. Drop them and the gloves weigh less.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1205-1",
+      "at": "2026-12-05T12:30:00Z",
+      "kind": "question",
+      "topic": "Fight Psychology",
+      "text": "Be honest: do you fight better angry or calm?",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1205-2",
+      "at": "2026-12-05T17:30:00Z",
+      "kind": "chain",
+      "topic": "Combat Sports",
+      "text": "Quiet habits that ruin sparring rounds, and nobody tells you.",
+      "chain": [
+        "1. Holding your breath.\nYou gas out by the second minute and blame cardio.",
+        "2. Staring at the gloves.\nWatch the chest and shoulders. Hands lie, shoulders go first.",
+        "3. Resetting your feet after every exchange.\nYou lose the one second you needed.",
+        "4. Going 100% every round.\nYour partner stops trading with you after two weeks.",
+        "5. Never asking for feedback.\nTen rounds of the same mistake is a very slow way to learn."
+      ],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1205-3",
+      "at": "2026-12-05T22:30:00Z",
+      "kind": "take",
+      "topic": "Combat Sports",
+      "text": "Most people shadowbox at the speed they want.\n\nSlow it down until every punch comes back to your chin.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1206-1",
+      "at": "2026-12-06T12:30:00Z",
+      "kind": "take",
+      "topic": "Fight Psychology",
+      "text": "Nerves before a spar mean you care about the round.\n\nThe ones who feel nothing usually switch off when it gets real.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1206-2",
+      "at": "2026-12-06T17:30:00Z",
+      "kind": "question",
+      "topic": "Combat Sports",
+      "text": "Heavy bag or pads for building your first real power?\n\nWhich one taught you more?",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1206-3",
+      "at": "2026-12-06T22:30:00Z",
+      "kind": "story",
+      "topic": "Combat Sports",
+      "text": "I started karate at 7.\n\nThe first thing I learned wasn't a kick. It was how to lose without crying in front of everyone.\n\nWhat was yours?",
+      "chain": [],
+      "from": "founder",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1207-1",
+      "at": "2026-12-07T12:30:00Z",
+      "kind": "tip",
+      "topic": "Combat Sports",
+      "text": "Stiff hips before training?\n\nDo 10 slow leg swings each side before you touch a bag. Warm hips kick higher and hurt less.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1207-2",
+      "at": "2026-12-07T17:30:00Z",
+      "kind": "chain",
+      "topic": "Fight Psychology",
+      "text": "What your head does in the last round, in order.",
+      "chain": [
+        "1. It starts counting the seconds.\nCounting makes them longer. Count punches instead.",
+        "2. It negotiates.\n\"Just one more shot and I'm done.\" It always wants a deal.",
+        "3. It makes the other person look fresh.\nHe's usually just as tired. Breathing hides it.",
+        "4. It wants to stop thinking.\nThat's when you get hit by the shot you saw coming.",
+        "5. It remembers the round after.\nHow you finish is what you'll replay in the car."
+      ],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1207-3",
+      "at": "2026-12-07T22:30:00Z",
+      "kind": "question",
+      "topic": "Combat Sports",
+      "text": "Muay Thai or boxing first, if you only had one year?\n\nTell me which and why.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1208-1",
+      "at": "2026-12-08T12:30:00Z",
+      "kind": "take",
+      "topic": "Combat Sports",
+      "text": "Clinch work is the most honest part of Muay Thai.\n\nYou can't hide, you can't talk your way out, and you find out fast how much you rely on strength.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1208-2",
+      "at": "2026-12-08T17:30:00Z",
+      "kind": "question",
+      "topic": "Fight Psychology",
+      "text": "Which habit from your first month do you still have, even though you know it's wrong?",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1208-3",
+      "at": "2026-12-08T22:30:00Z",
+      "kind": "tip",
+      "topic": "Combat Sports",
+      "text": "Sprawling or defending takedowns? Hips back first, then hands.\n\nPeople reach with their arms and get dragged down anyway.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1209-1",
+      "at": "2026-12-09T12:30:00Z",
+      "kind": "story",
+      "topic": "Fight Psychology",
+      "text": "My first fight went to a draw.\n\nI'd knocked him out with a right hand while the ref was pulling us apart. Not clean at all.\n\nWho would you have given it to?",
+      "chain": [],
+      "from": "founder",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1209-2",
+      "at": "2026-12-09T17:30:00Z",
+      "kind": "take",
+      "topic": "Fight Psychology",
+      "text": "Being the best in your gym is easy to confuse with being good.\n\nTravel and spar someone new. It fixes the confusion fast.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1209-3",
+      "at": "2026-12-09T22:30:00Z",
+      "kind": "chain",
+      "topic": "Combat Sports",
+      "text": "Five things to check when your kicks feel slow.",
+      "chain": [
+        "1. Your standing foot.\nIf it's flat, your hips can't turn and the kick arrives late.",
+        "2. Your guard hand.\nDropping it to \"help\" balance telegraphs everything.",
+        "3. Your breathing.\nExhale as the shin comes through, not after.",
+        "4. Your stance width.\nToo wide and the hip can't rotate. Narrow it by a foot.",
+        "5. Your last meal.\nA heavy lunch is slow legs at 6pm."
+      ],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1210-1",
+      "at": "2026-12-10T12:30:00Z",
+      "kind": "question",
+      "topic": "Combat Sports",
+      "text": "Same warm-up every time, or by feel?\n\nWhat's in yours?",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1210-2",
+      "at": "2026-12-10T17:30:00Z",
+      "kind": "take",
+      "topic": "Combat Sports",
+      "text": "Good gyms can explain every warm-up drill.\n\nIf nobody can tell you why you do it, ask. A good coach will enjoy the question.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1210-3",
+      "at": "2026-12-10T22:30:00Z",
+      "kind": "tip",
+      "topic": "Fight Psychology",
+      "text": "Can't switch off after a hard session?\n\nWrite one thing you did well before you shower. Your head stops replaying the mistakes.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
     }
   ]
 }
