@@ -838,5 +838,10 @@
     "at": "2026-12-06T10:59:33Z",
     "who": "claude",
     "text": "Daily check: Gane set is past 72 h but Hook tests can't call it: gane-breakdown-B (DgdXWTBh8PZ) has no Instagram numbers in platforms.json, so no verdict or LEDGER rows yet (A 274, C 312 views). Loma Ep. 1 J/K/M posted 5 Dec. Metrics refreshed."
+  },
+  {
+    "at": "2026-12-06T12:36:05Z",
+    "who": "system",
+    "text": "Sent 14 Threads posts to Telegram"
   }
 ]
