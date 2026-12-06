@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T10:59:03Z",
+  "updated": "2026-12-06T10:59:33Z",
   "median_views": 2616.5,
   "median_basis": "median views of the last 20 listicles posted more than 48 h ago (platforms.json)",
   "audience": {
@@ -657,7 +657,7 @@
       "vs_median_x": 0.36
     },
     "18084518942379726": {
-      "views": 2506,
+      "views": 2508,
       "reach": 1875,
       "shares": 7,
       "saves": 33,
@@ -783,7 +783,7 @@
       "vs_median_x": 0.24
     },
     "18125217079939225": {
-      "views": 3106,
+      "views": 3107,
       "reach": 2090,
       "shares": 3,
       "saves": 11,
@@ -909,7 +909,7 @@
       "vs_median_x": 0.94
     },
     "18041900690844548": {
-      "views": 2152,
+      "views": 2154,
       "reach": 1716,
       "shares": 6,
       "saves": 19,
@@ -999,13 +999,13 @@
       "vs_median_x": 0.64
     },
     "18039385595834940": {
-      "views": 2812,
+      "views": 2813,
       "reach": 2165,
       "shares": 1,
       "saves": 3,
       "follows": null,
       "skip_rate": 35.2,
-      "vs_median_x": 1.07
+      "vs_median_x": 1.08
     },
     "18098651975445438": {
       "views": 2191,
@@ -1044,7 +1044,7 @@
       "vs_median_x": 1.27
     },
     "18085314938438397": {
-      "views": 1538,
+      "views": 1539,
       "reach": 1016,
       "shares": 19,
       "saves": 16,
@@ -1098,12 +1098,12 @@
       "follows": null
     },
     "18382057828210224": {
-      "views": 2550,
+      "views": 2552,
       "reach": 1819,
       "shares": 2,
       "saves": 10,
       "skip_rate": 46.8,
-      "vs_median_x": 0.97,
+      "vs_median_x": 0.98,
       "follows": null
     },
     "18415530715080463": {
@@ -1188,7 +1188,7 @@
       "follows": null
     },
     "17981608091918229": {
-      "views": 2167,
+      "views": 2168,
       "reach": 1558,
       "shares": 0,
       "saves": 6,
@@ -1224,7 +1224,7 @@
       "follows": null
     },
     "18122689454081326": {
-      "views": 2730,
+      "views": 2732,
       "reach": 1813,
       "shares": 0,
       "saves": 2,
@@ -1278,7 +1278,7 @@
       "follows": null
     },
     "18343909621256479": {
-      "views": 2365,
+      "views": 2366,
       "reach": 1791,
       "shares": 20,
       "saves": 33,
@@ -1296,7 +1296,7 @@
       "follows": null
     },
     "18122632750969847": {
-      "views": 2351,
+      "views": 2352,
       "reach": 1778,
       "shares": 0,
       "saves": 12,
@@ -1359,7 +1359,7 @@
       "follows": null
     },
     "18184096297441249": {
-      "views": 7189,
+      "views": 7204,
       "reach": 3660,
       "shares": 1,
       "saves": 9,
@@ -1386,7 +1386,7 @@
       "follows": null
     },
     "17985123180128747": {
-      "views": 2651,
+      "views": 2653,
       "reach": 1784,
       "shares": 3,
       "saves": 21,
@@ -1395,12 +1395,12 @@
       "follows": null
     },
     "17869100220679508": {
-      "views": 3073,
+      "views": 3075,
       "reach": 2213,
       "shares": 1,
       "saves": 32,
       "skip_rate": 51.6,
-      "vs_median_x": 1.17,
+      "vs_median_x": 1.18,
       "follows": null
     },
     "18099859208396838": {
@@ -1458,9 +1458,9 @@
       "skip_rate": null
     },
     "18119066573106371": {
-      "views": 4858,
+      "views": 4865,
       "shares": 0,
-      "saves": 14,
+      "saves": 15,
       "vs_median_x": 1.86,
       "reach": null,
       "follows": null,
@@ -1485,7 +1485,7 @@
       "skip_rate": null
     },
     "18084559073651401": {
-      "views": 2032,
+      "views": 2036,
       "shares": 0,
       "saves": 7,
       "vs_median_x": 0.78,
@@ -1557,7 +1557,7 @@
       "skip_rate": null
     },
     "18111332477210945": {
-      "views": 203,
+      "views": 204,
       "shares": 0,
       "saves": 1,
       "vs_median_x": 0.08,
@@ -1584,7 +1584,7 @@
       "skip_rate": null
     },
     "18079880432725099": {
-      "views": 3584,
+      "views": 3585,
       "shares": 18,
       "saves": 91,
       "vs_median_x": 1.37,
@@ -1602,9 +1602,9 @@
       "skip_rate": null
     },
     "18120859006794561": {
-      "views": 304,
+      "views": 306,
       "shares": 0,
-      "saves": 2,
+      "saves": 1,
       "vs_median_x": 0.12,
       "reach": null,
       "follows": null,
@@ -1620,7 +1620,7 @@
       "skip_rate": null
     },
     "17980027923077118": {
-      "views": 5983,
+      "views": 5984,
       "shares": 6,
       "saves": 27,
       "vs_median_x": 2.29,
@@ -1659,7 +1659,7 @@
       "reach": null,
       "follows": null,
       "skip_rate": null,
-      "views": 3952,
+      "views": 3960,
       "shares": 3,
       "saves": 12,
       "vs_median_x": 1.51
@@ -1674,7 +1674,7 @@
       "vs_median_x": 0.88
     },
     "18376359835246621": {
-      "views": 2055,
+      "views": 2057,
       "reach": null,
       "shares": 8,
       "saves": 22,
@@ -1737,13 +1737,13 @@
       "vs_median_x": 0.84
     },
     "18181331395449917": {
-      "views": 14267,
+      "views": 14421,
       "reach": null,
-      "shares": 134,
-      "saves": 323,
+      "shares": 135,
+      "saves": 324,
       "follows": null,
       "skip_rate": null,
-      "vs_median_x": 5.45
+      "vs_median_x": 5.51
     },
     "18091257773305632": {
       "views": 49,
@@ -1764,13 +1764,40 @@
       "vs_median_x": 0.12
     },
     "18135723997766228": {
-      "views": 1780,
+      "views": 1785,
       "reach": null,
       "shares": 5,
       "saves": 19,
       "follows": null,
       "skip_rate": null,
       "vs_median_x": 0.68
+    },
+    "18124041931966543": {
+      "views": 1878,
+      "reach": null,
+      "shares": 5,
+      "saves": 16,
+      "follows": null,
+      "skip_rate": null,
+      "vs_median_x": 0.72
+    },
+    "18222360310359377": {
+      "views": 1907,
+      "reach": null,
+      "shares": 2,
+      "saves": 16,
+      "follows": null,
+      "skip_rate": null,
+      "vs_median_x": 0.73
+    },
+    "18173816008471056": {
+      "views": 2093,
+      "reach": null,
+      "shares": 0,
+      "saves": 6,
+      "follows": null,
+      "skip_rate": null,
+      "vs_median_x": 0.8
     }
   },
   "source": "platforms.json (Meta app Graph API); Buzzfy retired 2026-11-24, Windsor paused (free plan, 2 accounts)"
