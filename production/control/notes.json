@@ -798,5 +798,9 @@
   {
     "id": "health-job:2026-11-20-origin-pin-C-20261120T171912:stuck-2026120620",
     "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T171912 has had no result for over 2 h."
+  },
+  {
+    "id": "trial-loma-ep1",
+    "text": "🏆 Hook test done: loma-ep1 (24 h, 3 variants)\n\nWinner: J, question opening\n\"Why do good boxers look completely lost against Lomachenko?\"\n64% stayed past 3 s, 9.1 s avg watch, 1,985 views (0.76x normal), 12 saves+shares per 1k\n\nThe others: K 62% stayed past 3 s, 10.2 s avg watch, 1,924 views, 10 saves+shares per 1k; M 67% stayed past 3 s, 8.5 s avg watch, 2,143 views, 3 saves+shares per 1k\n\nToo close to call, so the views decide. Round 2 next: I re-cut J 5 ways, aimed at where people drop off, and queue them unapproved for your yes. Want the cuts to follow the exact drop-offs? In the next 4 h open the reel's Insights, look at the retention graph and send where it drops (a Studio revision note on 2026-12-05-loma-ep1-J, e.g. \"drops at 3 s and 12 s\", or a screenshot upload with the note \"retention 2026-12-05-loma-ep1-J\"). Don't share it to the grid yet. https://www.instagram.com/reel/DglFuu8hHzw/\n\nAcross all tests so far: question openings place best (60% avg placing, 3 clear wins in 10 variants)."
   }
 ]

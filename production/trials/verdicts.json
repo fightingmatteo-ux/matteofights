@@ -685,5 +685,76 @@
         "follows": null
       }
     ]
+  },
+  "loma-ep1": {
+    "decided_at": "2026-12-06T20:54:56Z",
+    "winner": "2026-12-05-loma-ep1-J",
+    "too_close": true,
+    "metrics_used": [
+      "hold",
+      "watch",
+      "reach",
+      "keep"
+    ],
+    "round": 1,
+    "variants": [
+      {
+        "id": "2026-12-05-loma-ep1-J",
+        "variant": "J",
+        "hook": "Why do good boxers look completely lost against Lomachenko?",
+        "opening": "question",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18124041931966543",
+        "permalink": "https://www.instagram.com/reel/DglFuu8hHzw/",
+        "score": 0.938,
+        "views": 1985,
+        "reach": 1751,
+        "shares": 5,
+        "saves": 19,
+        "avg_watch_s": 9.1,
+        "skip_rate": 36.2,
+        "follows": null
+      },
+      {
+        "id": "2026-12-05-loma-ep1-K",
+        "variant": "K",
+        "hook": "Four opponents in a row quit on their stools against Lomachenko. Here's what he did to them.",
+        "opening": "result",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18222360310359377",
+        "permalink": "https://www.instagram.com/reel/DglHyq6gMCc/",
+        "score": 0.924,
+        "views": 1924,
+        "reach": 1692,
+        "shares": 2,
+        "saves": 17,
+        "avg_watch_s": 10.2,
+        "skip_rate": 37.5,
+        "follows": null
+      },
+      {
+        "id": "2026-12-05-loma-ep1-M",
+        "variant": "M",
+        "hook": "Why do good boxers look completely lost against Lomachenko?",
+        "opening": "question",
+        "length": "short",
+        "edit": null,
+        "parent": null,
+        "media_id": "18173816008471056",
+        "permalink": "https://www.instagram.com/reel/DglJx6CBAuZ/",
+        "score": 0.826,
+        "views": 2143,
+        "reach": 1948,
+        "shares": 0,
+        "saves": 6,
+        "avg_watch_s": 8.5,
+        "skip_rate": 33,
+        "follows": null
+      }
+    ]
   }
 }
