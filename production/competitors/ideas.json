@@ -1,7 +1,138 @@
 {
  "_how": "Idea cards from competitor outliers (production/competitors/outliers.json), written by the competitor-ideas skill. Shown in the control center under Results > Rivals; 'Use this' sends the idea to production/control/ideas.json. 'skip' lists off-topic outlier ids hidden from the list (not combat sports or not makeable by Matteo).",
- "updated": "2026-11-23",
+ "updated": "2026-12-07",
  "ideas": [
+  {
+   "id": "spot-it-in-a-minute",
+   "title": "What I notice in the first minute of a gym",
+   "status": "new",
+   "evidence": [
+    {
+     "id": "DgFcCwrqZ57",
+     "platform": "instagram",
+     "handle": "brezojr",
+     "name": "Brezo Jr",
+     "views": 46132,
+     "x": 4.2,
+     "url": "https://www.instagram.com/reel/DgFcCwrqZ57/",
+     "hook": "I’m a pro MMA fighter, and here’s how I can tell in 5 minutes who probably won’t make it."
+    },
+    {
+     "id": "xXVBGuPl9OE",
+     "platform": "youtube",
+     "handle": "FightTips",
+     "name": "fightTIPS (Shane Fazen)",
+     "views": 73000,
+     "x": 3.7,
+     "url": "https://www.youtube.com/shorts/xXVBGuPl9OE",
+     "hook": "99% of people have a lazy boxing guard"
+    }
+   ],
+   "pattern": "An insider says they can spot a specific flaw or fate quickly (who won't make it, a lazy guard), so the viewer stays to check themselves against it.",
+   "why": "Likely why: it promises a verdict on the viewer, so people watch to the end to see whether they are the example. Two outliers from two creators: Brezo Jr 4.2x his 10.9k median (46k views, 3 comments, so views came from reach, not talk) and FightTips 3.7x his 19.5k median (73k views). Caveat: the '99%' in the second hook is an unsourced stat, copy the call-out shape, not the number.",
+   "version": {
+    "format": "talking head, 25-35 s, 3 openings (trial set)",
+    "hook": "I'VE TRAINED IN 5 COUNTRIES. THIS IS WHAT I SPOT IN THE FIRST MINUTE OF ANY GYM.",
+    "beats": [
+     "The first thing you notice walking in (Matteo's own, one concrete thing)",
+     "What the person who lasts does differently in the first round of drilling",
+     "What the person who quits early does, said without mocking anyone",
+     "Close on the one habit he would copy from the first group"
+    ],
+    "needs": "Matteo's real tells from his own gyms (Zurich, Rome, Koh Samui, Bangkok). I wrote the frame, not the opinions. No pro-fighter claim: he has not fought in years."
+   },
+   "platforms": {
+    "instagram": "Talking head, 3 trial openings, caption opens with the observation not a claim of rank",
+    "facebook": "Same reel",
+    "tiktok": "Same reel",
+    "youtube": "What I Notice In The First Minute Of Any Gym (Muay Thai) #shorts",
+    "threads": "Take: 'After training in a few different countries, you can tell who will still be there in a year by how they act in round one of drilling. Not talent. How they handle being bad at it.'"
+   }
+  },
+  {
+   "id": "reality-of-training-here",
+   "title": "The reality of training in a Brazilian gym in Thailand",
+   "status": "new",
+   "evidence": [
+    {
+     "id": "Df28hFyNy2y",
+     "platform": "instagram",
+     "handle": "chewjitsu",
+     "name": "Chewjitsu (Nick Albin)",
+     "views": 123340,
+     "x": 5.0,
+     "url": "https://www.instagram.com/reel/Df28hFyNy2y/",
+     "hook": "The reality of being a skilled 40+ year old black belt. 🤣"
+    },
+    {
+     "id": "DcjMummNmYK",
+     "platform": "instagram",
+     "handle": "chewjitsu",
+     "name": "Chewjitsu (Nick Albin)",
+     "views": 202370,
+     "x": 8.2,
+     "url": "https://www.instagram.com/reel/DcjMummNmYK/",
+     "hook": "At some point in your BJJ you’ll find a position or technique that just “feels” rights."
+    }
+   ],
+   "pattern": "A deadpan 'the reality of being X' or 'at some point you'll find Y' that names a shared, slightly funny truth about the sport, no lesson attached.",
+   "why": "Likely why: recognition. Insiders send it to a partner with 'this is us'. Chewjitsu's 'The reality of being a skilled 40+ year old black belt' did 5.0x his 24.8k median (123k views, 73 comments) and 'At some point in your BJJ you'll find a position that just feels right' did 8.2x (202k, 102 comments). One creator for both, so treat as a test of the shape, not proven.",
+   "version": {
+    "format": "statement or iykyk factory reel, 8-12 s, one clip from Matteo's own folder",
+    "hook": "THE REALITY OF BEING THE SWISS-BRAZILIAN KID IN A THAI MUAY THAI GYM",
+    "beats": [
+     "One clip of him in a Thai or Brazilian gym session",
+     "3 short cards, each a real small thing about that mix of cultures in one gym",
+     "Last card is the dry one",
+     "No CTA beyond a tag-a-partner caption"
+    ],
+    "needs": "The 3 real details from Matteo (what the gym is like, food, language, jokes). I invented none. Clip from his own footage."
+   },
+   "platforms": {
+    "instagram": "iykyk trial reel, caption is the hook line",
+    "facebook": "Same reel",
+    "tiktok": "Same reel",
+    "youtube": "Training Muay Thai In A Brazilian Gym In Thailand #shorts",
+    "threads": "Story: 'Swiss passport, Brazilian family, Thai gym. Every session is three languages and one joke nobody finishes.' (check it is true before posting)"
+   }
+  },
+  {
+   "id": "go-to-shot-question",
+   "title": "The one shot I trust when I need to land",
+   "status": "new",
+   "evidence": [
+    {
+     "id": "DeKJV-UJ77V",
+     "platform": "instagram",
+     "handle": "themuaythaiguy",
+     "name": "The Muay Thai Guy",
+     "views": 401374,
+     "x": 7.5,
+     "url": "https://www.instagram.com/reel/DeKJV-UJ77V/",
+     "hook": "What’s your go to technique when you’re looking to land?"
+    }
+   ],
+   "pattern": "One open question about a personal go-to technique, no answer given, so the comments become the content.",
+   "why": "Likely why: every fighter has an answer and wants to say it. The Muay Thai Guy's 'What's your go to technique when you're looking to land?' did 7.5x his 53k median (401k views) with only 12 comments, so the reach came from sends and watch time, not replies. Single outlier, and similar in mechanic to the pick-one-round-three card, so test one of them first.",
+   "version": {
+    "format": "talking head, 15-20 s, or Threads text",
+    "hook": "WHAT'S THE ONE SHOT YOU TRUST WHEN YOU NEED TO LAND?",
+    "beats": [
+     "Ask the question straight to camera",
+     "Give his own answer in one sentence and one reason",
+     "Say what he used to throw instead and why he stopped",
+     "End on the question again"
+    ],
+    "needs": "Matteo's real answer and reason. Not invented."
+   },
+   "platforms": {
+    "instagram": "Short talking head, caption restates the question",
+    "facebook": "Same reel",
+    "tiktok": "Same reel",
+    "youtube": "My Go-To Shot When I Need To Land #shorts",
+    "threads": "Question: 'Round three, you need to land and nothing is working. What's the one shot you trust? And why that one?'"
+   }
+  },
   {
    "id": "where-i-started",
    "title": "Look back at where I started",
@@ -1236,6 +1367,52 @@
   "Dfa5qhaC9wD",
   "Dfj3T0MKugU",
   "Dfmxx71q-8Z",
-  "DfzPwS8KQ8R"
+  "DfzPwS8KQ8R",
+  "Df_lpHihHgS",
+  "DgK16vGSFPf",
+  "Df_YDmsBAbp",
+  "DgFfwUzvXJx",
+  "DgCIRcSNyMT",
+  "DgPi_JLKIJ-",
+  "DgIQB_8hc7D",
+  "DgHaSy8MnDD",
+  "DgCMGyLNIke",
+  "DgNclwHKFDD",
+  "Df-HYsEKrBc",
+  "DPWfDVTjn7j",
+  "DgP8c_kM13o",
+  "DgP5qAqKZTc",
+  "DgIXTAsjATA",
+  "DgAo_dYlCKZ",
+  "DgF5WEMitQc",
+  "DgK8He9uVkl",
+  "DgFyep_D-iP",
+  "DgSt34PBUwY",
+  "DgQMjI1TtHo",
+  "DTiRzTJjml7",
+  "Df9EfSeCgPg",
+  "DO_QxFVjvu2",
+  "tUoDSqPyk2Y",
+  "DgIFCnjKIaw",
+  "DgFrn96KagI",
+  "DQULQT_jqqj",
+  "U-b4GkYX3Sg",
+  "DZpZcsSR5Pz",
+  "SOBQKj7Cn-c",
+  "KH-IB2TIPP4",
+  "DgIKNM8qMWd",
+  "Df13YkjqFHc",
+  "DfzlbhaKo0E",
+  "DgNZKyhswd0",
+  "Df7oH6rqvCt",
+  "hVb8CV8ZyYk",
+  "DgKXoyyKvz6",
+  "DgKgYwrKYxp",
+  "Df-Hwr2K-tb",
+  "DgKo3B4qh9b",
+  "Df7fTP7j2qB",
+  "cw03xbkUROI",
+  "S4wpkxjRD7g",
+  "DgX3jQdhlDp"
  ]
 }
