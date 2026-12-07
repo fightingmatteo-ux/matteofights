@@ -1,6 +1,6 @@
 {
   "note": "Proven hooks for carousels. Every carousel in posts.json needs hook_ref = a 'read' entry's code (other creators' outlier carousels, found weekly by tools/carousel/scout.py) or an 'own' id (our own reels that proved the hook on our audience). Adapt the pattern to Matteo's topic; never copy another creator's slides word for word.",
-  "updated": "2026-11-30T19:32Z",
+  "updated": "2026-12-07T19:58Z",
   "own": [
     {
       "id": "own-born-fighter",
@@ -2441,7 +2441,212 @@
       "hook": null,
       "pattern": null,
       "found": "2026-11-30"
+    },
+    {
+      "code": "DglMkNtEydq",
+      "user": "espnmma",
+      "followers": 5181187,
+      "permalink": "https://www.instagram.com/p/DglMkNtEydq/",
+      "posted": "2026-12-05T21:01:01+0000",
+      "likes": 576954,
+      "comments": 1134,
+      "x_median": 4.4,
+      "caption_first_line": "Ian Machado Garry made sure to find Cristiano Ronaldo after his TKO victory at #UFCSaudiArabia 🔥",
+      "slides": [
+        "production/carousels/proven/DglMkNtEydq/01.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-07"
+    },
+    {
+      "code": "DgnxMI3k-N2",
+      "user": "ringmagazine",
+      "followers": 1327208,
+      "permalink": "https://www.instagram.com/p/DgnxMI3k-N2/",
+      "posted": "2026-12-06T20:59:31+0000",
+      "likes": 16504,
+      "comments": 207,
+      "x_median": 2.56,
+      "caption_first_line": "Prospect of the year? 👀",
+      "slides": [],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-07"
+    },
+    {
+      "code": "DgmCjmLkzQF",
+      "user": "ringmagazine",
+      "followers": 1327208,
+      "permalink": "https://www.instagram.com/p/DgmCjmLkzQF/",
+      "posted": "2026-12-06T04:52:47+0000",
+      "likes": 32260,
+      "comments": 715,
+      "x_median": 5.14,
+      "caption_first_line": "ONLY ONE FIGHT LEFT TO MAKE 😤",
+      "slides": [
+        "production/carousels/proven/DgmCjmLkzQF/01.jpg",
+        "production/carousels/proven/DgmCjmLkzQF/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-07"
+    },
+    {
+      "code": "DghpXFFCKca",
+      "user": "ringmagazine",
+      "followers": 1327208,
+      "permalink": "https://www.instagram.com/p/DghpXFFCKca/",
+      "posted": "2026-12-04T11:55:40+0000",
+      "likes": 16910,
+      "comments": 100,
+      "x_median": 2.57,
+      "caption_first_line": "ONE WEEK TO GO ‼️",
+      "slides": [
+        "production/carousels/proven/DghpXFFCKca/01.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-07"
+    },
+    {
+      "code": "Dgc7c11CEiQ",
+      "user": "ringmagazine",
+      "followers": 1327208,
+      "permalink": "https://www.instagram.com/p/Dgc7c11CEiQ/",
+      "posted": "2026-12-02T15:57:32+0000",
+      "likes": 19057,
+      "comments": 153,
+      "x_median": 2.92,
+      "caption_first_line": "Ryan Garcia’s power proved too much for Oscar Duarte, as ‘King Ry’ got the victory with a stoppage in round eight on this day in 2023 👑",
+      "slides": [
+        "production/carousels/proven/Dgc7c11CEiQ/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-07"
+    },
+    {
+      "code": "DgakuMPCFUm",
+      "user": "ringmagazine",
+      "followers": 1327208,
+      "permalink": "https://www.instagram.com/p/DgakuMPCFUm/",
+      "posted": "2026-12-01T18:00:26+0000",
+      "likes": 14649,
+      "comments": 416,
+      "x_median": 2.38,
+      "caption_first_line": "Tyson Fury, Anthony Joshua and Deontay Wilder will all appear on the same show on December 11th 🤩",
+      "slides": [
+        "production/carousels/proven/DgakuMPCFUm/01.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-07"
+    },
+    {
+      "code": "DgYUgcpm8iK",
+      "user": "ringmagazine",
+      "followers": 1327208,
+      "permalink": "https://www.instagram.com/p/DgYUgcpm8iK/",
+      "posted": "2026-11-30T21:00:16+0000",
+      "likes": 23776,
+      "comments": 693,
+      "x_median": 3.86,
+      "caption_first_line": "David Benavidez has confirmed talks are progressing well for a future title defense against heavyweight king Oleksandr Usyk 👀 💰 ",
+      "slides": [
+        "production/carousels/proven/DgYUgcpm8iK/01.jpg",
+        "production/carousels/proven/DgYUgcpm8iK/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-07"
+    },
+    {
+      "code": "DgfXk8ckarH",
+      "user": "mmajunkie",
+      "followers": 1411248,
+      "permalink": "https://www.instagram.com/p/DgfXk8ckarH/",
+      "posted": "2026-12-03T14:41:47+0000",
+      "likes": 69237,
+      "comments": 322,
+      "x_median": 14.11,
+      "caption_first_line": "UFC Hall of Famer Demetrious Johnson will see competition for the first time since May 2023 when he hits the wrestlings mats vs. Merab Dvalishvili at RAF 18 🤼‍♂",
+      "slides": [
+        "production/carousels/proven/DgfXk8ckarH/01.jpg",
+        "production/carousels/proven/DgfXk8ckarH/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-07"
+    },
+    {
+      "code": "DgdInGOIKpJ",
+      "user": "mmajunkie",
+      "followers": 1411248,
+      "permalink": "https://www.instagram.com/p/DgdInGOIKpJ/",
+      "posted": "2026-12-02T17:52:31+0000",
+      "likes": 12506,
+      "comments": 400,
+      "x_median": 2.75,
+      "caption_first_line": "Israel Adesanya says Eugene Bareman’s push for him to retire led to his exit from City Kickboxing #UFCSaudiArabia",
+      "slides": [
+        "production/carousels/proven/DgdInGOIKpJ/01.jpg",
+        "production/carousels/proven/DgdInGOIKpJ/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-07"
+    },
+    {
+      "code": "DgaMPAToHLr",
+      "user": "mmajunkie",
+      "followers": 1411248,
+      "permalink": "https://www.instagram.com/p/DgaMPAToHLr/",
+      "posted": "2026-12-01T14:26:28+0000",
+      "likes": 10359,
+      "comments": 258,
+      "x_median": 2.24,
+      "caption_first_line": "Heavyweight legend Mirko Cro Crop will return to MMA at FNC 37 on Feb. 6",
+      "slides": [
+        "production/carousels/proven/DgaMPAToHLr/01.jpg",
+        "production/carousels/proven/DgaMPAToHLr/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-07"
+    },
+    {
+      "code": "DgccxFVn53h",
+      "user": "brezojr",
+      "followers": 110210,
+      "permalink": "https://www.instagram.com/p/DgccxFVn53h/",
+      "posted": "2026-12-02T11:29:25+0000",
+      "likes": 2642,
+      "comments": 49,
+      "x_median": 2.31,
+      "caption_first_line": "December is another chance to get better, stronger and closer to the person you want to become.",
+      "slides": [
+        "production/carousels/proven/DgccxFVn53h/01.jpg",
+        "production/carousels/proven/DgccxFVn53h/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-07"
     }
   ],
-  "errors": []
+  "errors": [
+    "@ufc: Please reduce the amount of data you're asking for, then retry your request",
+    "@onechampionship: Please reduce the amount of data you're asking for, then retry your request"
+  ]
 }
