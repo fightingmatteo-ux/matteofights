@@ -868,5 +868,10 @@
     "at": "2026-12-07T22:36:07Z",
     "who": "system",
     "text": "Sent 9 Threads posts to Telegram"
+  },
+  {
+    "at": "2026-12-08T10:58:43Z",
+    "who": "claude",
+    "text": "Daily check: no new LEDGER rows due (Gane still blocked on B's missing numbers). Listicle reminder sent (5 left, unapproved). Metrics refreshed."
   }
 ]
