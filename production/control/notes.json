@@ -1,41 +1,5 @@
 [
   {
-    "id": "health-queue:lst-2026-10-30-not-a-beginner:failed-2026111820",
-    "text": "⚠️ lst-2026-10-30-not-a-beginner failed to post: GET https://graph.facebook.com/v23.0/530317382955170 -> 404: {\"title\":\"Not Found\",\"detail\":\"No audio asset found for the given ID\",\"status\":404}"
-  },
-  {
-    "id": "xp-6d678190",
-    "text": "📤 YouTube Shorts: 6 WAYS TO CATCH A KICK AND MAKE THEM REGRET IT\nhttps://youtube.com/shorts/Q56O2myjvhQ"
-  },
-  {
-    "id": "xp-bd5a2222",
-    "text": "📤 YouTube Shorts: WHEN YOU FORGET YOUR MOUTHGUARD ON SPARRING DAY\nhttps://youtube.com/shorts/kZVHvtmVLmA"
-  },
-  {
-    "id": "xp-48fe612b",
-    "text": "📤 Facebook Reels: 6 SIGNS YOU'RE MORE DISCIPLINED THAN YOU GIVE YOURSELF CREDIT FOR\nhttps://www.facebook.com/reel/2717074672081161"
-  },
-  {
-    "id": "xp-e2894a72",
-    "text": "📤 Threads: 6 WAYS TO CATCH A KICK AND MAKE THEM REGRET IT\nhttps://www.threads.com/@matteofights/post/Df5989ThBur"
-  },
-  {
-    "id": "xp-d0791f4b",
-    "text": "📤 Threads: 6 MORNING HABITS OF PEOPLE WHO TRAIN BEFORE WORK\nhttps://www.threads.com/@matteofights/post/Df7XPMhhjXl"
-  },
-  {
-    "id": "xp-c431d13e",
-    "text": "📤 YouTube Shorts: 6 SIGNS THE NEW PEOPLE IN YOUR GYM LOOK UP TO YOU\nhttps://youtube.com/shorts/MP8d6HnVqsM"
-  },
-  {
-    "id": "xp-1ccac8f6",
-    "text": "📤 Threads: 6 SIGNS THE NEW PEOPLE IN YOUR GYM LOOK UP TO YOU\nhttps://www.threads.com/@matteofights/post/Df79AGOKybg"
-  },
-  {
-    "id": "health-queue:lst-2026-10-30-not-a-beginner:failed-2026111920",
-    "text": "⚠️ lst-2026-10-30-not-a-beginner failed to post: GET https://graph.facebook.com/v23.0/530317382955170 -> 404: {\"title\":\"Not Found\",\"detail\":\"No audio asset found for the given ID\",\"status\":404}"
-  },
-  {
     "id": "health-job:2026-11-20-loma-3open-F-20261119T151455:failed-2026111920",
     "text": "⚠️ Cloud render 2026-11-20-loma-3open-F-20261119T151455 failed: ne 26, in head_top\n    a = np.frombuffer(raw, np.uint8).reshape(-1, w)[:, x0:x1]\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: cannot reshape array of size 5308416 into shape (1080)\n"
   },
@@ -802,5 +766,37 @@
   {
     "id": "trial-loma-ep1",
     "text": "🏆 Hook test done: loma-ep1 (24 h, 3 variants)\n\nWinner: J, question opening\n\"Why do good boxers look completely lost against Lomachenko?\"\n64% stayed past 3 s, 9.1 s avg watch, 1,985 views (0.76x normal), 12 saves+shares per 1k\n\nThe others: K 62% stayed past 3 s, 10.2 s avg watch, 1,924 views, 10 saves+shares per 1k; M 67% stayed past 3 s, 8.5 s avg watch, 2,143 views, 3 saves+shares per 1k\n\nToo close to call, so the views decide. Round 2 next: I re-cut J 5 ways, aimed at where people drop off, and queue them unapproved for your yes. Want the cuts to follow the exact drop-offs? In the next 4 h open the reel's Insights, look at the retention graph and send where it drops (a Studio revision note on 2026-12-05-loma-ep1-J, e.g. \"drops at 3 s and 12 s\", or a screenshot upload with the note \"retention 2026-12-05-loma-ep1-J\"). Don't share it to the grid yet. https://www.instagram.com/reel/DglFuu8hHzw/\n\nAcross all tests so far: question openings place best (60% avg placing, 3 clear wins in 10 variants)."
+  },
+  {
+    "id": "health-queue:lst-2026-10-30-not-a-beginner:failed-2026120802",
+    "text": "⚠️ lst-2026-10-30-not-a-beginner failed to post: GET https://graph.facebook.com/v23.0/530317382955170 -> 404: {\"title\":\"Not Found\",\"detail\":\"No audio asset found for the given ID\",\"status\":404}"
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-A-20261120T152131:stuck-2026120802",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-A-20261120T152131 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-A-20261120T171805:stuck-2026120802",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-A-20261120T171805 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-B-20261120T152232:stuck-2026120802",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-B-20261120T152232 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-B-20261120T171718:stuck-2026120802",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-B-20261120T171718 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-C-20261120T154222:stuck-2026120802",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T154222 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-C-20261120T170840:stuck-2026120802",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T170840 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-C-20261120T171912:stuck-2026120802",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T171912 has had no result for over 2 h."
   }
 ]
