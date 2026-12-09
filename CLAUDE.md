@@ -17,8 +17,8 @@ task needs it. Open items: [STATUS.md](STATUS.md) (read at session start, update
 - **Renders run in the cloud, never on the laptop. Default: free on a public GitHub repo** (Matteo 2026-12-09: "if
   possible and not sensitive, render on github for free on a public repo"). Public repos get unlimited Actions
   minutes; shard long renders across parallel jobs. The public repo carries a neutral name with no link to
-  @matteofights (the automation never shows) and holds only code and derived data (motion, scenes): never
-  secrets, raw footage, copyrighted audio or anything private. Client renders may go there too when nothing in
+  @matteofights (the automation never shows) and holds code, data and Matteo's own footage (fine there unless he
+  marks a clip private, Matteo 2026-12-09): never secrets, copyrighted audio or anything private. Client renders may go there too when nothing in
   them is sensitive (Matteo 2026-12-09); client names and assets stay out. Sensitive work, or work a CPU runner
   can't do, falls back to Modal ([tools/render/README.md](tools/render/README.md)).
 - **Concurrent writers:** other sessions and bots push to master all day. `git pull --rebase --autostash` before
