@@ -14,15 +14,20 @@ task needs it. Open items: [STATUS.md](STATUS.md) (read at session start, update
   `C:\Users\matte\Documents\Claude\Projects\Stance`, never here.
 - **Live state only through `tools/state.py`** (queue, cross-posts, jobs). Never edit
   `production/schedule/*.json` by hand in code; see [tools/cloud/README.md](tools/cloud/README.md).
-- **Renders run in the cloud** ([tools/render/README.md](tools/render/README.md)), not on the laptop and never on
-  GitHub runners.
+- **Renders run in the cloud, never on the laptop. Default: free on a public GitHub repo** (Matteo 2026-12-09: "if
+  possible and not sensitive, render on github for free on a public repo"). Public repos get unlimited Actions
+  minutes; shard long renders across parallel jobs. The public repo carries a neutral name with no link to
+  @matteofights (the automation never shows) and holds only code and derived data (motion, scenes): never
+  secrets, raw footage, copyrighted audio or anything private. Client renders may go there too when nothing in
+  them is sensitive (Matteo 2026-12-09); client names and assets stay out. Sensitive work, or work a CPU runner
+  can't do, falls back to Modal ([tools/render/README.md](tools/render/README.md)).
 - **Concurrent writers:** other sessions and bots push to master all day. `git pull --rebase --autostash` before
   push; `git add <your paths>`, never `-a`. Never commit `secrets/`, `media/`, `data.json`, `covers/`, renders.
 - Python: `python -P` (scripts) on this PC, `python3 -P` in workflows. Modal CLI on Windows: `PYTHONUTF8=1`.
 - Copy: no em dashes in user-facing text. Voice: [context/voice.md](context/voice.md).
 - **Free-tier Actions budget (2026-10-25):** private repos get 2,000 min/month (3,000 with GitHub Pro / Student
   Pack). Never add a workflow that runs on every push or more often than every 3 h; timed work goes through the
-  Cloudflare ticker (free), heavy work (renders) through Modal. Exception (Matteo 2026-11-01): "Comment replies" may be started per comment by the webhook while the repo
+  Cloudflare ticker (free), heavy work (renders) through a public render repo or Modal (rule above). Exception (Matteo 2026-11-01): "Comment replies" may be started per comment by the webhook while the repo
   is public (capped 1 per 90 s, 48 per day). Each job bills at least 1 minute. Every job has a
   free backup (Modal, same workflow file; [tools/ops/README.md](tools/ops/README.md)); keep new workflows runnable
   there (`python3 -P tools/ops/runner.py check`) and new limits in `tools/ops/limits.json`.
