@@ -888,5 +888,10 @@
     "at": "2026-12-08T22:36:09Z",
     "who": "system",
     "text": "Sent 6 Threads posts to Telegram"
+  },
+  {
+    "at": "2026-12-09T10:59:15Z",
+    "who": "claude",
+    "text": "Daily check: 4 listicles left (below 5), but none of the 12 queued since 30 Nov were approved, so I held the new factory batch and asked Matteo first. No LEDGER rows due. Metrics refreshed."
   }
 ]

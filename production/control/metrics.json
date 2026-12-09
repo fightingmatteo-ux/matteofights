@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T10:58:43Z",
+  "updated": "2026-12-09T10:59:15Z",
   "median_views": 2616.5,
   "median_basis": "median views of the last 20 listicles posted more than 48 h ago (platforms.json)",
   "audience": {
@@ -792,7 +792,7 @@
       "vs_median_x": 1.19
     },
     "18125141699297137": {
-      "views": 2835,
+      "views": 2836,
       "reach": 2068,
       "shares": 3,
       "saves": 18,
@@ -801,7 +801,7 @@
       "vs_median_x": 1.08
     },
     "18086812361520554": {
-      "views": 2646,
+      "views": 2647,
       "reach": 1794,
       "shares": 0,
       "saves": 31,
@@ -981,7 +981,7 @@
       "vs_median_x": 1.02
     },
     "18156274933535864": {
-      "views": 3562,
+      "views": 3564,
       "reach": 2411,
       "shares": 44,
       "saves": 27,
@@ -1278,7 +1278,7 @@
       "follows": null
     },
     "18343909621256479": {
-      "views": 2366,
+      "views": 2367,
       "reach": 1791,
       "shares": 20,
       "saves": 33,
@@ -1359,12 +1359,12 @@
       "follows": null
     },
     "18184096297441249": {
-      "views": 7299,
+      "views": 7333,
       "reach": 3660,
       "shares": 1,
       "saves": 9,
       "skip_rate": 40.2,
-      "vs_median_x": 2.79,
+      "vs_median_x": 2.8,
       "follows": null
     },
     "17958803853297269": {
@@ -1377,7 +1377,7 @@
       "follows": null
     },
     "18172161646475002": {
-      "views": 3300,
+      "views": 3302,
       "reach": 2152,
       "shares": 7,
       "saves": 9,
@@ -1386,12 +1386,12 @@
       "follows": null
     },
     "17985123180128747": {
-      "views": 2655,
+      "views": 2660,
       "reach": 1784,
       "shares": 3,
       "saves": 21,
       "skip_rate": 45.3,
-      "vs_median_x": 1.01,
+      "vs_median_x": 1.02,
       "follows": null
     },
     "17869100220679508": {
@@ -1458,16 +1458,16 @@
       "skip_rate": null
     },
     "18119066573106371": {
-      "views": 4903,
+      "views": 4911,
       "shares": 0,
       "saves": 15,
-      "vs_median_x": 1.87,
+      "vs_median_x": 1.88,
       "reach": null,
       "follows": null,
       "skip_rate": null
     },
     "18403997686201659": {
-      "views": 2911,
+      "views": 2912,
       "shares": 3,
       "saves": 12,
       "vs_median_x": 1.11,
@@ -1485,7 +1485,7 @@
       "skip_rate": null
     },
     "18084559073651401": {
-      "views": 2042,
+      "views": 2044,
       "shares": 0,
       "saves": 7,
       "vs_median_x": 0.78,
@@ -1503,7 +1503,7 @@
       "skip_rate": null
     },
     "18390528502232053": {
-      "views": 2764,
+      "views": 2765,
       "shares": 0,
       "saves": 18,
       "vs_median_x": 1.06,
@@ -1584,7 +1584,7 @@
       "skip_rate": null
     },
     "18079880432725099": {
-      "views": 3593,
+      "views": 3596,
       "shares": 18,
       "saves": 92,
       "vs_median_x": 1.37,
@@ -1659,7 +1659,7 @@
       "reach": null,
       "follows": null,
       "skip_rate": null,
-      "views": 3983,
+      "views": 3990,
       "shares": 3,
       "saves": 12,
       "vs_median_x": 1.52
@@ -1674,7 +1674,7 @@
       "vs_median_x": 0.88
     },
     "18376359835246621": {
-      "views": 2057,
+      "views": 2058,
       "reach": null,
       "shares": 8,
       "saves": 22,
@@ -1737,13 +1737,13 @@
       "vs_median_x": 0.84
     },
     "18181331395449917": {
-      "views": 14671,
+      "views": 14724,
       "reach": null,
       "shares": 139,
       "saves": 333,
       "follows": null,
       "skip_rate": null,
-      "vs_median_x": 5.61
+      "vs_median_x": 5.63
     },
     "18091257773305632": {
       "views": 49,
@@ -1764,16 +1764,16 @@
       "vs_median_x": 0.12
     },
     "18135723997766228": {
-      "views": 1791,
+      "views": 1799,
       "reach": null,
       "shares": 5,
       "saves": 19,
       "follows": null,
       "skip_rate": null,
-      "vs_median_x": 0.68
+      "vs_median_x": 0.69
     },
     "18124041931966543": {
-      "views": 1998,
+      "views": 2001,
       "reach": null,
       "shares": 5,
       "saves": 19,
@@ -1782,7 +1782,7 @@
       "vs_median_x": 0.76
     },
     "18222360310359377": {
-      "views": 1935,
+      "views": 1941,
       "reach": null,
       "shares": 2,
       "saves": 18,
