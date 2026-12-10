@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Editor | Matteo Fights control</title>
+<meta name="theme-color" content="#0B0B0D">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="editor.css">
+</head>
+<body class="ed">
+<header class="ed-top">
+  <a class="ed-mark" href="./">MATTEO FIGHTS<small>CONTROL</small></a>
+  <h1>EDITOR</h1>
+  <span class="ed-clip" id="clipName">no clip loaded</span>
+  <div class="ed-top-actions">
+    <button class="btn" id="btnExport" disabled>Export edit.json</button>
+    <button class="btn ghost" id="btnCopy" disabled>Copy</button>
+  </div>
+</header>
+
+<section class="ed-load" id="loadBox">
+  <p class="ed-load-title">Drop the preview here</p>
+  <p class="ed-load-sub">From <code>python -P tools/editor/prep.py "your original.mp4"</code> on this PC: <b>proxy.mp4</b> and <b>words.json</b> (and <b>meta.json</b>). The big file never leaves your computer.</p>
+  <label class="btn">Choose files<input type="file" id="pick" multiple accept=".mp4,.json,video/mp4,application/json" hidden></label>
+  <p class="ed-load-state" id="loadState"></p>
+</section>
+
+<main class="ed-main" id="edMain" hidden>
+  <div class="ed-edit">
+  <section class="ed-stage">
+    <div class="ed-video"><video id="vid" playsinline preload="auto"></video><div class="ed-keyflash" id="keyflash"></div></div>
+    <div class="ed-transport">
+      <button class="btn" id="btnPlay">Play</button>
+      <span class="ed-time" id="timeNow">0:00.0</span>
+      <input type="range" id="scrub" min="0" max="1000" value="0" aria-label="Position">
+      <select id="rate" aria-label="Speed"><option value="0.75">0.75x</option><option value="1" selected>1x</option><option value="1.5">1.5x</option><option value="2">2x</option></select>
+    </div>
+    <div class="ed-previewbar">
+      <span>Play the cut:</span>
+      <button class="btn small" data-pv="A">A</button><button class="btn small" data-pv="B">B</button><button class="btn small" data-pv="C">C</button>
+      <button class="btn small ghost" id="pvStop">Stop</button>
+      <span class="ed-pvstate" id="pvState"></span>
+    </div>
+  </section>
+
+  <section class="ed-text">
+    <div class="ed-tools" id="selTools">
+      <span class="ed-seltxt" id="selText">Click a word to jump there. Drag or shift-click to select a line.</span>
+      <button class="btn small" id="btnTake" disabled>Keep as take <kbd>Enter</kbd></button>
+      <button class="btn small" id="btnAddTo" disabled>Add to take…</button>
+      <button class="btn small" id="btnKey" disabled>Keyword <kbd>K</kbd></button>
+      <button class="btn small ghost" id="btnCut" disabled>Cut out <kbd>Del</kbd></button>
+    </div>
+    <div class="ed-transcript" id="transcript" tabindex="0" aria-label="Transcript"></div>
+  </section>
+  </div>
+
+  <section class="ed-timeline">
+    <div class="ed-tl-head"><h2>TIMELINE</h2><label class="ed-zoom">Zoom <input type="range" id="zoom" min="6" max="80" value="22"></label></div>
+    <div class="ed-tl-scroll" id="tlScroll"><div class="ed-tl" id="tl"></div></div>
+  </section>
+
+  <section class="ed-cuts">
+    <div class="ed-col">
+      <h2>TAKES</h2>
+      <p class="ed-hint">Each take is one beat of the reel. A take can have a gap cut out of its middle.</p>
+      <div id="takeList"></div>
+    </div>
+    <div class="ed-col">
+      <h2>VARIANTS</h2>
+      <p class="ed-hint">Order each cut. To make a loop, end a variant on a short take of its lead-in words.</p>
+      <div id="variantList"></div>
+    </div>
+    <div class="ed-col">
+      <h2>ON SCREEN</h2>
+      <div id="hookList"></div>
+      <label class="ed-field">Card on the CTA<span class="ed-hint2">word it lands on, and the word it starts at</span>
+        <span class="ed-row"><input id="cardWord" placeholder="FOLLOW" spellcheck="false"><input id="cardFrom" placeholder="DROP" spellcheck="false"></span></label>
+      <p class="ed-hint">Keywords: select a word and press K. They show big and red over your face.</p>
+    </div>
+  </section>
+</main>
+
+<div class="ed-pop" id="pop" hidden></div>
+<script src="editor.js"></script>
+</body>
+</html>

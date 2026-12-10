@@ -52,6 +52,10 @@ function studio() {
     h += `<section class="section alert" aria-labelledby="hp-h"><div class="head"><h2 class="h2" id="hp-h">Needs a look</h2></div>
       <ul class="cmts">${probs.map((p) => `<li><p class="t">${esc(p.text)}</p></li>`).join("")}</ul></section>`;
   }
+  // editor (2026-12-10): cut it yourself on a small preview, never upload the raw
+  h += `<section class="section" aria-labelledby="ed-h"><div class="head"><h2 class="h2" id="ed-h">Cut it yourself</h2></div>
+    <p class="lede">Pick the lines and keywords on a transcript and timeline. It works on a small preview made on your PC (<code>tools/editor/prep.py</code>), so the big original is never uploaded.</p>
+    <div class="row-actions"><a class="btn" href="editor.html">Open the editor</a></div></section>`;
   // upload
   h += `<section class="section" aria-labelledby="up-h"><div class="head"><h2 class="h2" id="up-h">Upload footage</h2></div>
     ${tp ? `<p class="lede">For: <b>${esc(tp.title)}</b> <button class="link" data-tppick="">change</button></p>` : `<p class="lede">Talking head, B-roll, anything. Pick a talking point below if you filmed one.</p>`}
