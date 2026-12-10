@@ -1,0 +1,156 @@
+{
+ "_how": "Built by build_library.py (librosa). peak_at = where the hit is: align it to the picture.",
+ "sr": 48000,
+ "sounds": [
+  {
+   "name": "riser_01",
+   "file": "risers/riser_01.wav",
+   "category": "risers",
+   "dur": 1.035,
+   "peak_at": 0.805,
+   "centroid": 6701,
+   "low": 0.567,
+   "source": "raw/sfx_01.wav"
+  },
+  {
+   "name": "click_01",
+   "file": "clicks/click_01.wav",
+   "category": "clicks",
+   "dur": 0.16,
+   "peak_at": 0.075,
+   "centroid": 5763,
+   "low": 0.0,
+   "source": "raw/sfx_02.wav"
+  },
+  {
+   "name": "click_02",
+   "file": "clicks/click_02.wav",
+   "category": "clicks",
+   "dur": 0.085,
+   "peak_at": 0.027,
+   "centroid": 1750,
+   "low": 0.0,
+   "source": "raw/sfx_03.wav"
+  },
+  {
+   "name": "ambience_01",
+   "file": "ambience/ambience_01.wav",
+   "category": "ambience",
+   "dur": 4.619,
+   "peak_at": 2.213,
+   "centroid": 3547,
+   "low": 0.404,
+   "source": "raw/sfx_04.wav"
+  },
+  {
+   "name": "whoosh_01",
+   "file": "whooshes/whoosh_01.wav",
+   "category": "whooshes",
+   "dur": 1.061,
+   "peak_at": 0.496,
+   "centroid": 2459,
+   "low": 0.0,
+   "source": "raw/sfx_05.wav"
+  },
+  {
+   "name": "whoosh_02",
+   "file": "whooshes/whoosh_02.wav",
+   "category": "whooshes",
+   "dur": 0.811,
+   "peak_at": 0.213,
+   "centroid": 4312,
+   "low": 0.017,
+   "source": "raw/sfx_06.wav"
+  },
+  {
+   "name": "drop_01",
+   "file": "drops/drop_01.wav",
+   "category": "drops",
+   "dur": 2.459,
+   "peak_at": 0.443,
+   "centroid": 1592,
+   "low": 0.715,
+   "source": "raw/sfx_07.wav"
+  },
+  {
+   "name": "hit_01",
+   "file": "impacts/hit_01.wav",
+   "category": "impacts",
+   "dur": 0.345,
+   "peak_at": 0.037,
+   "centroid": 2816,
+   "low": 0.258,
+   "source": "pads chaiya.MOV@45.47s (own footage)"
+  },
+  {
+   "name": "hit_02",
+   "file": "impacts/hit_02.wav",
+   "category": "impacts",
+   "dur": 0.345,
+   "peak_at": 0.011,
+   "centroid": 2251,
+   "low": 0.11,
+   "source": "pads chaiya.MOV@46.14s (own footage)"
+  },
+  {
+   "name": "hit_03",
+   "file": "impacts/hit_03.wav",
+   "category": "impacts",
+   "dur": 0.345,
+   "peak_at": 0.032,
+   "centroid": 2523,
+   "low": 0.237,
+   "source": "pads chaiya.MOV@47.39s (own footage)"
+  },
+  {
+   "name": "hit_04",
+   "file": "impacts/hit_04.wav",
+   "category": "impacts",
+   "dur": 0.345,
+   "peak_at": 0.011,
+   "centroid": 2051,
+   "low": 0.135,
+   "source": "pads chaiya.MOV@48.61s (own footage)"
+  },
+  {
+   "name": "hit_05",
+   "file": "impacts/hit_05.wav",
+   "category": "impacts",
+   "dur": 0.345,
+   "peak_at": 0.032,
+   "centroid": 2279,
+   "low": 0.378,
+   "source": "pads chaiya.MOV@49.25s (own footage)"
+  },
+  {
+   "name": "hit_06",
+   "file": "impacts/hit_06.wav",
+   "category": "impacts",
+   "dur": 0.345,
+   "peak_at": 0.016,
+   "centroid": 2822,
+   "low": 0.165,
+   "source": "pads chaiya.MOV@49.93s (own footage)"
+  },
+  {
+   "name": "hit_07",
+   "file": "impacts/hit_07.wav",
+   "category": "impacts",
+   "dur": 0.345,
+   "peak_at": 0.016,
+   "centroid": 2636,
+   "low": 0.265,
+   "source": "pads chaiya.MOV@50.58s (own footage)"
+  },
+  {
+   "name": "hit_08",
+   "file": "impacts/hit_08.wav",
+   "category": "impacts",
+   "dur": 0.345,
+   "peak_at": 0.021,
+   "centroid": 1766,
+   "low": 0.547,
+   "source": "pads chaiya.MOV@51.22s (own footage)"
+  }
+ ]
+}

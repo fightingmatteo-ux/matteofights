@@ -3,6 +3,8 @@
 Run by the "Post queue" workflow every 30 min (or by hand). An item posts only when:
   approved == true  (set by Matteo, or by Claude after Matteo's explicit yes to that exact preview)
   status == "queued", now >= not_before, and the account's latest post is >= min_gap_hours old.
+Items with hold_if_hot: true wait (not_before pushed later) while a trial_set sibling posted in the last 36 h is
+taking off; see tools/trials/hold.py.
 Items with app_audio get that Instagram library sound attached through the Audio API (audio.py, FB_USER_TOKEN).
 Guard against double posts: if a post from the last 24 h already starts with the item's caption, it is
 marked posted instead of posting again. An item is set to "posting" before the API call, and "posting" items are
@@ -48,6 +50,8 @@ def main():
            and dt.datetime.fromisoformat(i["not_before"].replace("Z", "+00:00")) <= now()]
     item = None
     for cand in sorted(due, key=lambda i: i["not_before"]):
+        if hold_if_hot(cand, items):  # HOLD-IF-HOT hook (tools/trials/hold.py): a sibling took off, cand moved later
+            continue
         if not cand.get("app_audio") or cand.get("audio_id"):
             item = cand; break
         ok = resolve_audio(cand)
@@ -95,6 +99,28 @@ def main():
         result = dict(status="failed", error=out.strip().splitlines()[-1][:500] if out.strip() else f"exit {r.returncode}")
     state.patch("queue", item["id"], result)
     sys.exit(0 if result["status"] == "posted" else 1)
+
+
+def hold_if_hot(item, items):
+    """HOLD-IF-HOT hook. Only items with hold_if_hot: true. True = held (not_before pushed), skip it this run.
+    Fails open: if the guard can't even load, the item posts and a note goes to Telegram."""
+    if not item.get("hold_if_hot"):
+        return False
+    try:
+        sys.path.insert(0, str(ROOT / "tools" / "trials"))
+        import hold
+    except Exception as e:
+        print(f"{item['id']}: hold-if-hot guard failed to load ({e}), posting as normal")
+        try:
+            p = ROOT / "production" / "control" / "notes.json"
+            notes = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+            notes.append({"id": f"hold-load-{item['id']}", "text": f"Hot-sibling check could not load, so {item['id']} "
+                          f"posts as normal. {type(e).__name__}: {str(e)[:300]}"})
+            p.write_text(json.dumps(notes, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        except Exception as e2:
+            print(f"could not write the note either: {e2}")
+        return False
+    return hold.check(item, items)
 
 
 def resolve_audio(item):

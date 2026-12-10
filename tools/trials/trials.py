@@ -22,6 +22,8 @@ Buzzfy's production/control/metrics.json (skip rate, follows) filling gaps. Verd
 score = weighted share of the best value per metric (past 3 s, avg watch, views, saves+shares per 1k, follows per 1k);
 metrics missing for any variant drop out. Writes production/trials/verdicts.json, LEDGER.md rows, a Telegram note
 (production/control/notes.json, sent by control.py notify) and production/trials/learnings.md.
+
+Hold-if-hot (tools/trials/hold.py): a variant with `hold_if_hot: true` waits while a posted sibling is taking off.
 """
 import argparse, datetime as dt, json, os, re, statistics, sys, urllib.parse, urllib.request, zlib
 from pathlib import Path

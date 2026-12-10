@@ -41,10 +41,10 @@ jobs:
       - name: Save queue status
         if: always() && steps.lock.outputs.go == 'yes'
         run: |
-          git diff --quiet production/schedule/queue.json && exit 0
+          git diff --quiet production/schedule/queue.json production/control/notes.json && exit 0   # notes: hold-if-hot (tools/trials/hold.py)
           git config user.name "post-queue[bot]"
           git config user.email "post-queue@users.noreply.github.com"
-          git add production/schedule/queue.json
+          git add production/schedule/queue.json production/control/notes.json
           git commit -m "queue: $(python3 -c "import json;q=json.load(open('production/schedule/queue.json'));print(', '.join(i['id']+' '+i['status'] for i in q['items'] if i['status']!='queued'))")"
           for n in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
       - name: Telegram (anything new for Matteo)
