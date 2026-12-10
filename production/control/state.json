@@ -1801,9 +1801,13 @@
       "th-1210-1",
       "th-1210-2",
       "th-1210-3"
+    ],
+    "63a94653": [
+      "th-1210-2",
+      "th-1210-3"
     ]
   },
-  "announced_threads": "th-1210-1,th-1210-2,th-1210-3",
+  "announced_threads": "th-1210-2,th-1210-3",
   "sent_questions": [
     "q-12d88f",
     "q-stadium",
