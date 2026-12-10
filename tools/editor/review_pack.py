@@ -14,16 +14,18 @@ from PIL import Image, ImageDraw
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def frame(vid, t, w=270):
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{max(0, t):.3f}", "-i", str(vid), "-frames:v", "1", "-vf", f"scale={w}:-2,format=rgb24", "-f", "rawvideo", "-"], capture_output=True).stdout
-    im = Image.frombytes("RGB", (w, len(raw) // (w * 3)), raw); d = ImageDraw.Draw(im)
-    d.rectangle([0, 0, 62, 13], fill=(0, 0, 0)); d.text((3, 1), f"{t:.2f}s", fill=(255, 255, 0)); return im
-
-
-def sheet(vid, times, cols, out):
-    ims = [frame(vid, t) for t in times]; w, h = ims[0].size; rows = (len(ims) + cols - 1) // cols
+def sheet(vid, times, cols, out, w=270):
+    """One decode pass: pick the frames nearest the wanted times, burn the time in, tile."""
+    sel = "+".join(f"eq(n,{max(0, int(round(t * 30)))})" for t in times)
+    h = int(w * 1920 / 1080 / 2) * 2
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(vid), "-vf", f"select='{sel}',scale={w}:{h},format=rgb24", "-vsync", "0", "-f", "rawvideo", "-"],
+                         capture_output=True).stdout
+    n = len(raw) // (w * h * 3); rows = (n + cols - 1) // cols
     sh = Image.new("RGB", (w * cols, h * rows))
-    for i, im in enumerate(ims): sh.paste(im, ((i % cols) * w, (i // cols) * h))
+    for i in range(n):
+        im = Image.frombytes("RGB", (w, h), raw[i * w * h * 3: (i + 1) * w * h * 3]); d = ImageDraw.Draw(im)
+        d.rectangle([0, 0, 62, 13], fill=(0, 0, 0)); d.text((3, 1), f"{sorted(times)[i]:.2f}s", fill=(255, 255, 0))
+        sh.paste(im, ((i % cols) * w, (i // cols) * h))
     sh.save(out, quality=86)
 
 

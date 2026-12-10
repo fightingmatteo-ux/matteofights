@@ -110,14 +110,14 @@ def main():
 
         # ---- opening
         if ev["open"] == "zoom":
-            place(mix, "drop_01", 0.06, -9, lead_max=0.05)
+            place(mix, "drop_01", 0.06, -13, lead_max=0.05)
         elif ev["open"] == "card":
-            place(mix, "drop_01", 0.06, -11, lead_max=0.05); place(mix, "whoosh_01", 1.08, -12)
-        elif ev["open"] == "ring":
+            place(mix, "drop_01", 0.06, -13, lead_max=0.05); place(mix, "whoosh_01", 1.08, -13)
+        elif ev["open"] in ("ring", "clip"):
             place(mix, "whoosh_02", 1.0, -12)
         # ---- hook word punches through him: a real pad hit
         if ev["hook_punch"] > 0.2:
-            place(mix, "whoosh_02", ev["hook_punch"] - 0.03, -16); place(mix, hits[0], ev["hook_punch"], -7)
+            place(mix, "whoosh_02", ev["hook_punch"] - 0.03, -17); place(mix, hits[0], ev["hook_punch"], -10)
         # ---- cutaways: whoosh in, and their own sound underneath
         for i, (name, b) in enumerate(sorted(broll.items(), key=lambda kv: kv[1]["start"])):
             if b["start"] > 0.3: place(mix, "whoosh_01" if i % 2 == 0 else "whoosh_02", b["start"] + 0.03, -13)
@@ -125,16 +125,16 @@ def main():
             if wav.exists():
                 y = sf.read(wav)[0]; y = y if y.ndim == 1 else y.mean(1)
                 y = y[: int(b["dur"] * SR)] * (v_rms / (np.sqrt((y ** 2).mean()) + 1e-9))
-                mix.add(y, b["start"], -8 if name in ("coach", "kick", "pads") else -14, f"cutaway sound: {name}", fade=0.04)
+                mix.add(y, b["start"], -12 if name in ("coach", "kick", "pads") else -16, f"cutaway sound: {name}", fade=0.04)
         # ---- cards
         for c in cards:
             last = abs(c["t1"] - dur) < 0.05
             if c["slam"] and c["key_t"]:
-                place(mix, "whoosh_02", c["t0"] + 0.02, -13); place(mix, "drop_01", c["key_t"] + 0.02, -8, lead_max=0.08); place(mix, hits[2 % len(hits)], c["key_t"], -9)
+                place(mix, "whoosh_02", c["t0"] + 0.02, -15); place(mix, "drop_01", c["key_t"] + 0.02, -13, lead_max=0.08); place(mix, hits[2 % len(hits)], c["key_t"], -14)   # under the words, never over them
             elif last and c["key_t"]:
-                place(mix, "riser_01", c["key_t"] + 0.02, -10)          # the riser's hit lands on FOLLOW
+                place(mix, "riser_01", c["key_t"] + 0.02, -15)          # the riser's hit lands on FOLLOW
             else:
-                place(mix, "whoosh_01", c["t0"] + 0.02, -13)
+                place(mix, "whoosh_01", c["t0"] + 0.02, -15)
         # ---- keywords that mean a hit get a soft real one; nothing else makes a sound
         hk = 3
         for kx in ev["keys"]:

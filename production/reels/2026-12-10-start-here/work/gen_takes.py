@@ -28,10 +28,19 @@ T["L6"] = [[s(41.58, .18), e(43.46, .14)], [s(43.86, .14), e(46.66, .4)]]
 T["L7"] = [[s(47.28, .15), e(47.50, .05)], [s(48.02, .05), e(49.38, .12)], [s(49.78, .12), e(53.68, .12)], [s(54.44, .14), e(57.82, .55)]]
 T["L8"] = [s(58.80, .16), e(63.30, .3)]
 T["CTA"] = [s(64.12, .16), e(66.62, .2)]
+# ---- v3 (2026-12-11, after the reviewer team): shorter body, stronger B and C openings
+bB2 = lowest(7.94, 8.03, 7.99)                        # B opens on "why would you want to get punched in the face every week?"
+T["hookB2"] = [bB2, e(11.34, .16)]
+T["hookC2"] = [s(39.28, .12), e(40.98, .40)]          # C opens on the coach's line: "don't be scared of letting it burn"
+T["leadC2"] = [s(36.64, .10), e(37.40, .08)]          # ...and ends on "he would say," so the replay finishes his sentence
+say = [s(36.64, .10), e(37.40, .08)]                  # "he would say," (the filler "and while he was hitting me" is cut)
+T["L45"] = [[s(28.48, .16), e(34.36, .12)], say, [s(38.06, .12), e(38.88, .1)], [s(39.28, .12), e(40.98, .45)]]
+T["L45c"] = [[s(28.48, .16), e(34.36, .12)], say, [s(38.06, .12), e(38.88, .45)]]   # C already opened on the second half of the quote
 cfg = {"src": "assets/raw.mp4", "audio_src": "assets/voice.wav", "words": "work/words.json", "speed": 1.0, "takes": T,
-       "variants": {"A": ["hookA", "L12", "L3", "L45", "L6", "L7", "L8", "CTA", "leadA"],
-                    "B": ["hookB", "L3", "L45", "L6", "L7", "L8", "CTA", "leadB"],
-                    "C": ["hookC", "L12", "L3", "L45", "L6", "L7", "L8", "CTA", "leadC"]},
-       "fix": {"ANYWAYS": "ANYWAYS"}}
+       # L6 (second anecdote, same point) and L8 ("so that's what I post", a banned mantra line) are out: 49 s -> ~37 s
+       "variants": {"A": ["hookA", "L12", "L3", "L45", "L7", "CTA", "leadA"],
+                    "B": ["hookB2", "L3", "L45", "L7", "CTA", "leadB"],
+                    "C": ["hookC2", "L12", "L3", "L45c", "L7", "CTA", "leadC2"]},
+       "fix": {}}
 json.dump(cfg, open("work/takes.json", "w"), indent=1)
 for k, v in T.items(): print(k, v)
