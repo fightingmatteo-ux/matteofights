@@ -105,6 +105,7 @@ function studio() {
 async function uploadFile() {
   const f = $("#file")?.files?.[0];
   if (!f) return toast("Pick a video first.");
+  if (f.size > 400 * 1024 * 1024) return toast(`That file is ${(f.size / 1024 ** 3).toFixed(1)} GB. The cockpit takes up to 0.4 GB: cut it in the editor above instead (original stays on your PC).`);
   const note = $("#note").value.trim();
   up = { name: f.name, done: 0, total: f.size || 1 };
   render();
