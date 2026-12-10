@@ -80,6 +80,10 @@ task needs it. Open items: [STATUS.md](STATUS.md) (read at session start, update
   - **Story structure:** open on the stakes or the punchline, never the chronology (story openings place last in our hook tests). One specific moment, what was at stake, the turn, one line people repeat. References: content-bank/references/videos/personal-story-ref, th-santino-27-years, th-brandonsoohoo-why-fights, th-jamesharris-find-this-man, psych-ref-DeiS9s1P2al.
   - **Every reel loops.** Write each hook as <lead-in> + <hook> said in one take, e.g. "Here's why | most people train for years and look the same." The edit opens on the hook and puts the lead-in as the last words, after the CTA.
   - **Hooks:** check niche proof first (production/competitors/outliers.json, ideas.json), then production/trials/learnings.md (question and contrast win here). Kallaway shape: topic + viewer in line 1, a "but", the contrarian snapback. Under 12 words, strongest word first, frame 0 moving, on-screen text 3 to 5 words that adds to the spoken line. Never "Hi, I'm". 3 hooks that look different in frame 0.
+- **Trial spacing (Matteo 2026-12-11, replaces "15 min apart" for talking heads):** a reel's three variants post the same
+  day hours apart, 11:00 / 14:30 / 16:00 New York, each with `hold_if_hot: true`: `tools/trials/hold.py` holds a later variant
+  while a sibling posted in the last 36 h is taking off (at or above 1.25x the median of the last 30 variants), re-checks, and
+  lets it go after 72 h. Set the three `not_before` times by hand; `trials.py schedule` still writes 15-minute slots.
 - **What wins:** identity and contrast beat instruction. Best ever: `6 SIGNS YOU WERE BORN TO BE A FIGHTER`
   (331k, caption opens `Some people train for fun.`); #2 `8 WAYS TO FIGHT LIKE A KILLER WITHOUT SPARRING 5X/WEEK`
   (161k). Barrier-removal (`You don't need X`) is spent. Reels win; carousels are unproven, retested only with
@@ -106,6 +110,7 @@ task needs it. Open items: [STATUS.md](STATUS.md) (read at session start, update
 
 | Task | Read |
 |---|---|
+| **A new talking-head clip from Matteo, start to queue (pick takes, rough-cut OK, grade, edit, sound, 2 review rounds, spaced trial reels)** | skill `talking-head-reel`, tools in [tools/editor/](tools/editor/README.md) |
 | **Make or edit a reel (watch, plan, edit, test). Read first.** | [production/editing/reel-kit/PIPELINE.md](production/editing/reel-kit/PIPELINE.md) |
 | How Matteo wants his reels to look (rules learned from his frame notes) | [production/editing/taste.md](production/editing/taste.md) |
 | Render a reel | [tools/render/README.md](tools/render/README.md) |
