@@ -90,7 +90,8 @@ OPEN_CSS = '#title .lead { color: #0B0B0D; text-shadow: 0 0 16px rgba(255,255,25
 sfx = lambda f, t, v: f'<audio id="open-sfx" src="assets/sfx/ed/{f}.wav" data-start="{t}" data-duration="1.4" data-track-index="27" data-volume="{v}"></audio>'
 if op["type"] == "zoom":
     OPEN_HTML = sfx("sub", 0, 0.5)
-    OPEN_JS = 'tl.fromTo("#cam", { scale: 1.55, transformOrigin: "50% 38%" }, { scale: 1, duration: 0.95, ease: "expo.out" }, 0); tl.set("#cam", { transformOrigin: "50% 50%" }, 1.0);'
+    # gentle punch-in, and the big word stays hidden until it punches: zoomed, it ran into the lead line and off the frame edge
+    OPEN_JS = 'tl.fromTo("#cam", { scale: 1.3, transformOrigin: "50% 40%" }, { scale: 1, duration: 0.9, ease: "expo.out" }, 0); tl.set("#cam", { transformOrigin: "50% 50%" }, 1.0); tl.set("#behind", { opacity: 0 }, 0);'
 elif op["type"] in ("ring", "clip"):
     broll["ring" if op["type"] == "ring" else "open_" + op["name"]] = {"start": 0.0, "dur": 1.05}
     OPEN_HTML = f'<div id="open-b" class="clip" data-start="0" data-duration="1.05" data-track-index="9">{word}</div>' + sfx("whoom", 0.85, 0.4)
@@ -113,7 +114,7 @@ css, js = plan.install(".", bed_seconds=d["duration"] + 1)
 if REEL.get("caption_ink") == "dark":   # white captions disappear on a light wall: ink with a soft light halo, white again over b-roll
     css += """
 .ed-ph .ed-lead, .ed-ph .ed-tail { color: #0B0B0D; text-shadow: 0 0 16px rgba(255,255,255,.7), 0 0 3px rgba(255,255,255,.6); }
-.ed-ph.ed-onbr .ed-lead, .ed-ph.ed-onbr .ed-tail { color: #fff; text-shadow: 0 2px 14px rgba(0,0,0,.6); }
+.ed-ph.ed-onbr .ed-lead, .ed-ph.ed-onbr .ed-tail { color: #fff; text-shadow: 0 2px 6px rgba(0,0,0,.9), 0 0 24px rgba(0,0,0,.75); }
 """
 
 fill = {"ED_CSS": css, "ED_JS": js, "ED_HTML_CAPS": ed["caps"], "ED_HTML_CAPS_BACK": ed["caps_back"],

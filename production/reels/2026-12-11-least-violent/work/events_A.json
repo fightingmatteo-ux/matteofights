@@ -1,0 +1,147 @@
+{
+ "variant": "A",
+ "duration": 44.51,
+ "open": "zoom",
+ "hook_punch": 1.39,
+ "title_end": 3.46,
+ "cards": [
+  {
+   "t0": 10.56,
+   "t1": 12.92,
+   "word": "FIGHT",
+   "slam": true,
+   "key_t": 11.78
+  },
+  {
+   "t0": 21.09,
+   "t1": 23.65,
+   "word": "GYM",
+   "slam": false,
+   "key_t": 23.13
+  },
+  {
+   "t0": 28.86,
+   "t1": 31.14,
+   "word": "NEVER",
+   "slam": false,
+   "key_t": 30.22
+  },
+  {
+   "t0": 42.84,
+   "t1": 44.51,
+   "word": "FOLLOW",
+   "slam": false,
+   "key_t": 43.24
+  }
+ ],
+ "broll": {
+  "kick": {
+   "start": 25.04,
+   "dur": 1.3
+  },
+  "coach": {
+   "start": 32.5,
+   "dur": 1.8
+  }
+ },
+ "keys": [
+  {
+   "t": 5.78,
+   "fx": "focus"
+  },
+  {
+   "t": 9.76,
+   "fx": "focus"
+  },
+  {
+   "t": 19.29,
+   "fx": "freeze"
+  },
+  {
+   "t": 25.16,
+   "fx": "jab"
+  },
+  {
+   "t": 34.86,
+   "fx": "impact"
+  },
+  {
+   "t": 37.24,
+   "fx": "focus"
+  }
+ ],
+ "segments": [
+  {
+   "i": 0,
+   "name": "hookA",
+   "start": 0.0,
+   "end": 3.45
+  },
+  {
+   "i": 1,
+   "name": "age12",
+   "start": 3.45,
+   "end": 6.77
+  },
+  {
+   "i": 2,
+   "name": "friend",
+   "start": 6.77,
+   "end": 10.53
+  },
+  {
+   "i": 3,
+   "name": "fightme",
+   "start": 10.53,
+   "end": 13.0
+  },
+  {
+   "i": 4,
+   "name": "tackle",
+   "start": 13.0,
+   "end": 15.64
+  },
+  {
+   "i": 5,
+   "name": "chain",
+   "start": 15.64,
+   "end": 23.73
+  },
+  {
+   "i": 6,
+   "name": "striking",
+   "start": 23.73,
+   "end": 27.13
+  },
+  {
+   "i": 7,
+   "name": "distance",
+   "start": 27.13,
+   "end": 31.22
+  },
+  {
+   "i": 8,
+   "name": "same",
+   "start": 31.22,
+   "end": 35.71
+  },
+  {
+   "i": 9,
+   "name": "love",
+   "start": 35.71,
+   "end": 39.14
+  },
+  {
+   "i": 10,
+   "name": "cta",
+   "start": 39.14,
+   "end": 43.56
+  },
+  {
+   "i": 11,
+   "name": "leadA",
+   "start": 43.56,
+   "end": 44.51
+  }
+ ]
+}

@@ -145,7 +145,8 @@ def main():
             first = take_tokens(names[0])
             on = hw if hw in first else (first[0] if first else hw)
             second = next((i for i, (nm, _) in enumerate(seq) if nm != names[0]), None)
-            info["hook"] = {"lead": h.get("lead", []), "word": h["word"], "on": [on, 1], "until": [seq[second][1], kth_in_variant(second)] if second is not None else None}
+            until = (E.get("hook_until") or {}).get(v) or ([seq[second][1], kth_in_variant(second)] if second is not None else None)
+            info["hook"] = {"lead": h.get("lead", []), "word": h["word"], "on": [on, 1], "until": until}
         c = E.get("card")
         if c and c.get("word"):
             pos = max((i for i, (_, t) in enumerate(seq) if t == c["from"]), default=None) if c.get("from") else None

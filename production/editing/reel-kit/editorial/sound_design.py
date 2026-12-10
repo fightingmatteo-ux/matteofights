@@ -90,19 +90,27 @@ def main():
         cards, broll = ev["cards"], ev["broll"]
 
         # ---- music bed: lift lands on the end of the hook; level follows the picture; ducks on words
-        start = max(0.0, lift - ev["title_end"])
+        start = max(0.0, lift - 0.02)        # in at full from frame 0 (round 2: the pre-lift bars left a 2-3 s hole under the hook)
         m = music[int(start * SR): int(start * SR) + mix.n]
         if len(m) < mix.n: m = np.concatenate([m, np.zeros((mix.n - len(m), 2))])
         m_rms = float(np.sqrt((m ** 2).mean())) + 1e-9
         t = np.arange(mix.n) / SR
         lvl = np.full(mix.n, a.music_db)
         lvl[t < ev["title_end"]] = a.music_db + 3
-        for c in cards: lvl[(t >= c["t0"]) & (t < c["t1"])] = a.music_db + 6
+        for c in cards: lvl[(t >= c["t0"]) & (t < c["t1"] - 0.3)] = a.music_db + 3      # was +6 to the card's last frame: it landed on the SFX and the next word
         for b in broll.values(): lvl[(t >= b["start"]) & (t < b["start"] + b["dur"])] = a.music_db + 4
         k = int(0.12 * SR); lvl = np.convolve(np.pad(lvl, k, mode="edge"), np.ones(2 * k + 1) / (2 * k + 1), "valid")[: mix.n]   # no zipper steps
         env = np.sqrt(np.convolve(voice ** 2, np.ones(int(0.05 * SR)) / int(0.05 * SR), "same")); env = np.clip(env / (v_rms + 1e-9), 0, 1)
         if len(env) < mix.n: env = np.pad(env, (0, mix.n - len(env)))
         duck = 1 - 0.3 * np.convolve(env[: mix.n], np.ones(int(0.15 * SR)) / int(0.15 * SR), "same")
+        talk = np.convolve((env[: mix.n] > 0.25).astype(float), np.ones(int(0.06 * SR)) / int(0.06 * SR), "same") > 0.5
+        def speaking(t0, t1):                # share of [t0, t1] in which he is talking
+            i, j = max(0, int(t0 * SR)), min(mix.n, int(t1 * SR)); return float(talk[i:j].mean()) if j > i else 0.0
+        def whoosh(t, gain):                 # a whoosh's run-up must not sit on the word before the cut: take the short one, or none
+            for name, g_ in (("whoosh_01", gain - 2), ("whoosh_02", gain)):
+                if speaking(t - idx[name]["peak_at"], t - 0.08) < 0.35:
+                    place(mix, name, t, g_); return name
+            return None
         g = db(lvl) * (v_rms / m_rms) * duck
         g[: int(0.03 * SR)] *= np.linspace(0, 1, int(0.03 * SR)); tail = int(0.35 * SR); g[-tail:] *= np.linspace(1, 0, tail) ** 1.5
         mix.bus += m * g[:, None]
@@ -110,36 +118,41 @@ def main():
 
         # ---- opening
         if ev["open"] == "zoom":
-            place(mix, "drop_01", 0.06, -13, lead_max=0.05)
+            place(mix, "drop_01", 0.06, -20, lead_max=0.05)       # barely there: it is also what the loop lands on
         elif ev["open"] == "card":
             place(mix, "drop_01", 0.06, -13, lead_max=0.05); place(mix, "whoosh_01", 1.08, -13)
         elif ev["open"] in ("ring", "clip"):
             place(mix, "whoosh_02", 1.0, -12)
         # ---- hook word punches through him: a real pad hit
         if ev["hook_punch"] > 0.2:
-            place(mix, "whoosh_02", ev["hook_punch"] - 0.03, -17); place(mix, hits[0], ev["hook_punch"], -10)
+            if not (ev["open"] in ("ring", "clip", "card") and abs(ev["hook_punch"] - 1.0) < 0.5):   # the opening cut already has its whoosh
+                place(mix, "whoosh_02", ev["hook_punch"] - 0.03, -17)
+            place(mix, hits[0], ev["hook_punch"], -10)
         # ---- cutaways: whoosh in, and their own sound underneath
+        CUT_DB = {"kick": -17, "pads": -15, "coach": -14}        # impulsive hits peak far above speech: kick was the masker everywhere
         for i, (name, b) in enumerate(sorted(broll.items(), key=lambda kv: kv[1]["start"])):
-            if b["start"] > 0.3: place(mix, "whoosh_01" if i % 2 == 0 else "whoosh_02", b["start"] + 0.03, -13)
+            if b["start"] > 0.3: whoosh(b["start"] + 0.03, -17)
             wav = reel / f"assets/b_{name}.wav"
             if wav.exists():
                 y = sf.read(wav)[0]; y = y if y.ndim == 1 else y.mean(1)
                 y = y[: int(b["dur"] * SR)] * (v_rms / (np.sqrt((y ** 2).mean()) + 1e-9))
-                mix.add(y, b["start"], -12 if name in ("coach", "kick", "pads") else -16, f"cutaway sound: {name}", fade=0.04)
+                i0 = int(b["start"] * SR); y = y[: max(0, mix.n - i0)]
+                y = y * (1 - 0.5 * np.clip(env[i0: i0 + len(y)] * 2, 0, 1))        # ducks ~6 dB under his words
+                mix.add(y, b["start"], CUT_DB.get(name.replace("open_", ""), -16), f"cutaway sound: {name}", fade=0.04)
         # ---- cards
         for c in cards:
             last = abs(c["t1"] - dur) < 0.05
             if c["slam"] and c["key_t"]:
-                place(mix, "whoosh_02", c["t0"] + 0.02, -15); place(mix, "drop_01", c["key_t"] + 0.02, -13, lead_max=0.08); place(mix, hits[2 % len(hits)], c["key_t"], -14)   # under the words, never over them
+                whoosh(c["t0"] + 0.02, -19); place(mix, "drop_01", c["key_t"] + 0.02, -13, lead_max=0.08); place(mix, hits[2 % len(hits)], c["key_t"], -14)   # under the words, never over them
             elif last and c["key_t"]:
-                place(mix, "riser_01", c["key_t"] + 0.02, -15)          # the riser's hit lands on FOLLOW
+                place(mix, "riser_01", c["key_t"] + 0.02, -17)          # the riser's hit lands on FOLLOW
             else:
-                place(mix, "whoosh_01", c["t0"] + 0.02, -15)
+                whoosh(c["t0"] + 0.02, -21)                              # dropped by itself when its run-up would sit on a word
         # ---- keywords that mean a hit get a soft real one; nothing else makes a sound
         hk = 3
         for kx in ev["keys"]:
             if kx.get("fx") in ("impact", "jab"):
-                place(mix, hits[hk % len(hits)], kx["t"], -15); hk += 1
+                place(mix, hits[hk % len(hits)], kx["t"], -18); hk += 1
 
         # ---- master: voice stays where assemble.py put it; catch peaks softly
         y = mix.bus; pk = np.abs(y).max()

@@ -1,0 +1,147 @@
+{
+ "variant": "C",
+ "duration": 42.66,
+ "open": "clip",
+ "hook_punch": 0.91,
+ "title_end": 4.94,
+ "cards": [
+  {
+   "t0": 8.78,
+   "t1": 11.16,
+   "word": "FIGHT",
+   "slam": true,
+   "key_t": 10.16
+  },
+  {
+   "t0": 19.33,
+   "t1": 21.89,
+   "word": "GYM",
+   "slam": false,
+   "key_t": 21.37
+  },
+  {
+   "t0": 27.1,
+   "t1": 29.38,
+   "word": "NEVER",
+   "slam": false,
+   "key_t": 28.46
+  },
+  {
+   "t0": 41.08,
+   "t1": 42.66,
+   "word": "FOLLOW",
+   "slam": false,
+   "key_t": 41.48
+  }
+ ],
+ "broll": {
+  "kick": {
+   "start": 23.28,
+   "dur": 1.3
+  },
+  "pads": {
+   "start": 30.74,
+   "dur": 1.2
+  },
+  "open_coach": {
+   "start": 0.0,
+   "dur": 1.05
+  }
+ },
+ "keys": [
+  {
+   "t": 7.94,
+   "fx": "focus"
+  },
+  {
+   "t": 17.53,
+   "fx": "freeze"
+  },
+  {
+   "t": 23.4,
+   "fx": "jab"
+  },
+  {
+   "t": 33.1,
+   "fx": "impact"
+  },
+  {
+   "t": 35.48,
+   "fx": "focus"
+  }
+ ],
+ "segments": [
+  {
+   "i": 0,
+   "name": "hookC",
+   "start": 0.0,
+   "end": 1.63
+  },
+  {
+   "i": 1,
+   "name": "age12",
+   "start": 1.63,
+   "end": 4.95
+  },
+  {
+   "i": 2,
+   "name": "friend",
+   "start": 4.95,
+   "end": 8.71
+  },
+  {
+   "i": 3,
+   "name": "fightme1",
+   "start": 8.71,
+   "end": 11.24
+  },
+  {
+   "i": 4,
+   "name": "tackle",
+   "start": 11.24,
+   "end": 13.88
+  },
+  {
+   "i": 5,
+   "name": "chain",
+   "start": 13.88,
+   "end": 21.97
+  },
+  {
+   "i": 6,
+   "name": "striking",
+   "start": 21.97,
+   "end": 25.37
+  },
+  {
+   "i": 7,
+   "name": "distance",
+   "start": 25.37,
+   "end": 29.46
+  },
+  {
+   "i": 8,
+   "name": "same",
+   "start": 29.46,
+   "end": 33.95
+  },
+  {
+   "i": 9,
+   "name": "love",
+   "start": 33.95,
+   "end": 37.38
+  },
+  {
+   "i": 10,
+   "name": "cta",
+   "start": 37.38,
+   "end": 41.8
+  },
+  {
+   "i": 11,
+   "name": "leadC",
+   "start": 41.8,
+   "end": 42.66
+  }
+ ]
+}

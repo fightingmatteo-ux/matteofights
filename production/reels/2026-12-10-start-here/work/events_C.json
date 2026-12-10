@@ -1,0 +1,86 @@
+{
+ "variant": "C",
+ "duration": 20.1,
+ "open": "clip",
+ "hook_punch": 1.49,
+ "title_end": 2.06,
+ "cards": [
+  {
+   "t0": 8.03,
+   "t1": 9.98,
+   "word": "BURN",
+   "slam": true,
+   "key_t": 9.5
+  },
+  {
+   "t0": 14.48,
+   "t1": 16.43,
+   "word": "ANYWAYS",
+   "slam": false,
+   "key_t": 15.46
+  },
+  {
+   "t0": 18.53,
+   "t1": 20.1,
+   "word": "FOLLOW",
+   "slam": false,
+   "key_t": 18.89
+  }
+ ],
+ "broll": {
+  "pads": {
+   "start": 2.0,
+   "dur": 1.2
+  },
+  "kick": {
+   "start": 11.77,
+   "dur": 1.3
+  },
+  "open_coach": {
+   "start": 0.0,
+   "dur": 1.05
+  }
+ },
+ "keys": [
+  {
+   "t": 5.22,
+   "fx": "focus"
+  },
+  {
+   "t": 10.82,
+   "fx": "impact"
+  }
+ ],
+ "segments": [
+  {
+   "i": 0,
+   "name": "hookC2",
+   "start": 0.0,
+   "end": 2.03
+  },
+  {
+   "i": 1,
+   "name": "L45c",
+   "start": 2.03,
+   "end": 10.06
+  },
+  {
+   "i": 2,
+   "name": "L7",
+   "start": 10.06,
+   "end": 16.51
+  },
+  {
+   "i": 3,
+   "name": "CTA",
+   "start": 16.51,
+   "end": 19.23
+  },
+  {
+   "i": 4,
+   "name": "leadC2",
+   "start": 19.23,
+   "end": 20.1
+  }
+ ]
+}

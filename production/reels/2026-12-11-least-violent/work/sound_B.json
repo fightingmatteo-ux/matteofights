@@ -1,0 +1,92 @@
+[
+ {
+  "t": 0.0,
+  "sound": "voice",
+  "gain_db": 0.0,
+  "len": 47.44
+ },
+ {
+  "t": 0,
+  "sound": "music epic-bold-drums-alex-morgan.mp3 from 22.32s",
+  "gain_db": -19.0,
+  "len": 47.44
+ },
+ {
+  "t": 0.0,
+  "sound": "cutaway sound: open_kick",
+  "gain_db": -17,
+  "len": 1.05
+ },
+ {
+  "t": 0.787,
+  "sound": "whoosh_02",
+  "gain_db": -12,
+  "len": 0.81
+ },
+ {
+  "t": 2.787,
+  "sound": "whoosh_02",
+  "gain_db": -17,
+  "len": 0.81
+ },
+ {
+  "t": 2.993,
+  "sound": "hit_01",
+  "gain_db": -10,
+  "len": 0.34
+ },
+ {
+  "t": 5.659,
+  "sound": "hit_04",
+  "gain_db": -18,
+  "len": 0.34
+ },
+ {
+  "t": 13.487,
+  "sound": "whoosh_02",
+  "gain_db": -19,
+  "len": 0.81
+ },
+ {
+  "t": 14.84,
+  "sound": "drop_01",
+  "gain_db": -13,
+  "len": 2.1
+ },
+ {
+  "t": 14.868,
+  "sound": "hit_03",
+  "gain_db": -14,
+  "len": 0.34
+ },
+ {
+  "t": 28.16,
+  "sound": "cutaway sound: pads",
+  "gain_db": -15,
+  "len": 1.2
+ },
+ {
+  "t": 28.248,
+  "sound": "hit_05",
+  "gain_db": -18,
+  "len": 0.34
+ },
+ {
+  "t": 35.62,
+  "sound": "cutaway sound: coach",
+  "gain_db": -14,
+  "len": 1.8
+ },
+ {
+  "t": 37.964,
+  "sound": "hit_06",
+  "gain_db": -18,
+  "len": 0.34
+ },
+ {
+  "t": 45.575,
+  "sound": "riser_01",
+  "gain_db": -17,
+  "len": 1.03
+ }
+]

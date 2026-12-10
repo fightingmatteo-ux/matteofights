@@ -1,0 +1,80 @@
+[
+ {
+  "t": 0.0,
+  "sound": "voice",
+  "gain_db": 0.0,
+  "len": 33.45
+ },
+ {
+  "t": 0,
+  "sound": "music epic-bold-drums-alex-morgan.mp3 from 22.32s",
+  "gain_db": -17.0,
+  "len": 33.45
+ },
+ {
+  "t": 0.01,
+  "sound": "drop_01",
+  "gain_db": -20,
+  "len": 2.07
+ },
+ {
+  "t": 0.927,
+  "sound": "whoosh_02",
+  "gain_db": -17,
+  "len": 0.81
+ },
+ {
+  "t": 1.133,
+  "sound": "hit_01",
+  "gain_db": -10,
+  "len": 0.34
+ },
+ {
+  "t": 4.529,
+  "sound": "hit_04",
+  "gain_db": -18,
+  "len": 0.34
+ },
+ {
+  "t": 5.488,
+  "sound": "hit_05",
+  "gain_db": -18,
+  "len": 0.34
+ },
+ {
+  "t": 13.83,
+  "sound": "cutaway sound: coach",
+  "gain_db": -14,
+  "len": 1.8
+ },
+ {
+  "t": 21.27,
+  "sound": "drop_01",
+  "gain_db": -13,
+  "len": 2.1
+ },
+ {
+  "t": 21.298,
+  "sound": "hit_03",
+  "gain_db": -14,
+  "len": 0.34
+ },
+ {
+  "t": 24.434,
+  "sound": "hit_06",
+  "gain_db": -18,
+  "len": 0.34
+ },
+ {
+  "t": 25.4,
+  "sound": "cutaway sound: kick",
+  "gain_db": -17,
+  "len": 1.3
+ },
+ {
+  "t": 31.735,
+  "sound": "riser_01",
+  "gain_db": -17,
+  "len": 1.03
+ }
+]

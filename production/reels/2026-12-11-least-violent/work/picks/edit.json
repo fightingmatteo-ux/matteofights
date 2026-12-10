@@ -106,6 +106,16 @@
    ]
   },
   {
+   "name": "fightme1",
+   "ranges": [
+    {
+     "start": 106.51,
+     "end": 109.04,
+     "exact": true
+    }
+   ]
+  },
+  {
    "name": "tackle",
    "ranges": [
     {
@@ -179,7 +189,6 @@
  "variants": {
   "A": [
    "hookA",
-   "claim",
    "age12",
    "friend",
    "fightme",
@@ -211,6 +220,7 @@
    "hookC",
    "age12",
    "friend",
+   "fightme1",
    "tackle",
    "chain",
    "striking",
@@ -261,13 +271,14 @@
  "hooks": {
   "A": {
    "lead": [
-    "PEOPLE THINK FIGHTERS ARE"
+    "PEOPLE THINK",
+    "FIGHTERS ARE"
    ],
    "word": "VIOLENT."
   },
   "B": {
    "lead": [
-    "TOLD SOMEONE YOU TRAIN?"
+    "WHY DO PEOPLE GET"
    ],
    "word": "WEIRD."
   },
@@ -304,12 +315,18 @@
    "slam": true
   },
   {
+   "take": "fightme1",
+   "word": "FIGHT",
+   "slam": true
+  },
+  {
    "take": "chain",
-   "from": "LESSON",
+   "from": "DON'T",
    "word": "GYM"
   },
   {
    "take": "distance",
+   "from": "MOST",
    "word": "NEVER"
   }
  ],
@@ -370,5 +387,11 @@
     "C"
    ]
   }
- ]
+ ],
+ "hook_until": {
+  "C": [
+   "SOME",
+   1
+  ]
+ }
 }

@@ -1,0 +1,161 @@
+{
+ "variant": "B",
+ "duration": 47.44,
+ "open": "clip",
+ "hook_punch": 3.03,
+ "title_end": 4.43,
+ "cards": [
+  {
+   "t0": 13.68,
+   "t1": 16.04,
+   "word": "FIGHT",
+   "slam": true,
+   "key_t": 14.9
+  },
+  {
+   "t0": 24.21,
+   "t1": 26.77,
+   "word": "GYM",
+   "slam": false,
+   "key_t": 26.25
+  },
+  {
+   "t0": 31.98,
+   "t1": 34.26,
+   "word": "NEVER",
+   "slam": false,
+   "key_t": 33.34
+  },
+  {
+   "t0": 45.96,
+   "t1": 47.44,
+   "word": "FOLLOW",
+   "slam": false,
+   "key_t": 46.36
+  }
+ ],
+ "broll": {
+  "pads": {
+   "start": 28.16,
+   "dur": 1.2
+  },
+  "coach": {
+   "start": 35.62,
+   "dur": 1.8
+  },
+  "open_kick": {
+   "start": 0.0,
+   "dur": 1.05
+  }
+ },
+ "keys": [
+  {
+   "t": 5.67,
+   "fx": "impact"
+  },
+  {
+   "t": 8.9,
+   "fx": "focus"
+  },
+  {
+   "t": 12.88,
+   "fx": "focus"
+  },
+  {
+   "t": 22.41,
+   "fx": "freeze"
+  },
+  {
+   "t": 28.28,
+   "fx": "jab"
+  },
+  {
+   "t": 37.98,
+   "fx": "impact"
+  },
+  {
+   "t": 40.36,
+   "fx": "focus"
+  }
+ ],
+ "segments": [
+  {
+   "i": 0,
+   "name": "hookB",
+   "start": 0.0,
+   "end": 4.39
+  },
+  {
+   "i": 1,
+   "name": "claim",
+   "start": 4.39,
+   "end": 6.57
+  },
+  {
+   "i": 2,
+   "name": "age12",
+   "start": 6.57,
+   "end": 9.89
+  },
+  {
+   "i": 3,
+   "name": "friend",
+   "start": 9.89,
+   "end": 13.65
+  },
+  {
+   "i": 4,
+   "name": "fightme",
+   "start": 13.65,
+   "end": 16.12
+  },
+  {
+   "i": 5,
+   "name": "tackle",
+   "start": 16.12,
+   "end": 18.76
+  },
+  {
+   "i": 6,
+   "name": "chain",
+   "start": 18.76,
+   "end": 26.85
+  },
+  {
+   "i": 7,
+   "name": "striking",
+   "start": 26.85,
+   "end": 30.25
+  },
+  {
+   "i": 8,
+   "name": "distance",
+   "start": 30.25,
+   "end": 34.34
+  },
+  {
+   "i": 9,
+   "name": "same",
+   "start": 34.34,
+   "end": 38.83
+  },
+  {
+   "i": 10,
+   "name": "love",
+   "start": 38.83,
+   "end": 42.26
+  },
+  {
+   "i": 11,
+   "name": "cta",
+   "start": 42.26,
+   "end": 46.68
+  },
+  {
+   "i": 12,
+   "name": "leadB",
+   "start": 46.68,
+   "end": 47.44
+  }
+ ]
+}
