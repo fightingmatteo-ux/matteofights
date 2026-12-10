@@ -72,6 +72,14 @@ task needs it. Open items: [STATUS.md](STATUS.md) (read at session start, update
   goes to the grid. Logs [production/reels/LEDGER.md](production/reels/LEDGER.md), tallies which openings and edits win ([tools/trials/trials.py](tools/trials/trials.py),
   `production/trials/learnings.md`). Look: **editorial**,
   start from `production/reels/_TEMPLATE/editorial/`.
+- **Writing talking heads (Matteo 2026-12-10, read before any script):**
+  - **Deliver only what he films:** hooks, talking points or script, CTA, loop line. No essays unless asked.
+  - **Never self-sell.** No lines saying he's real, honest, different or trustworthy, no promises about himself, no mantras ("that's what this page is about", "I can't give up"). He calls these cringe.
+  - **Never a bio-dump.** A list of facts about him is "all about me, no one's gonna watch". Every reel is about the viewer or a stance; his facts only appear as proof inside a story.
+  - **Every line must follow from the one before** (but / so / because). No line that comes out of nowhere.
+  - **Story structure:** open on the stakes or the punchline, never the chronology (story openings place last in our hook tests). One specific moment, what was at stake, the turn, one line people repeat. References: content-bank/references/videos/personal-story-ref, th-santino-27-years, th-brandonsoohoo-why-fights, th-jamesharris-find-this-man, psych-ref-DeiS9s1P2al.
+  - **Every reel loops.** Write each hook as <lead-in> + <hook> said in one take, e.g. "Here's why | most people train for years and look the same." The edit opens on the hook and puts the lead-in as the last words, after the CTA.
+  - **Hooks:** check niche proof first (production/competitors/outliers.json, ideas.json), then production/trials/learnings.md (question and contrast win here). Kallaway shape: topic + viewer in line 1, a "but", the contrarian snapback. Under 12 words, strongest word first, frame 0 moving, on-screen text 3 to 5 words that adds to the spoken line. Never "Hi, I'm". 3 hooks that look different in frame 0.
 - **What wins:** identity and contrast beat instruction. Best ever: `6 SIGNS YOU WERE BORN TO BE A FIGHTER`
   (331k, caption opens `Some people train for fun.`); #2 `8 WAYS TO FIGHT LIKE A KILLER WITHOUT SPARRING 5X/WEEK`
   (161k). Barrier-removal (`You don't need X`) is spent. Reels win; carousels are unproven, retested only with

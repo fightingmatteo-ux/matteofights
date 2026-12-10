@@ -22,3 +22,4 @@ charts the revisions they came from.
 - [broll] Longer b-roll holds are fine when they cover a look-away or show a full move, as long as the cut in and out is clean (Matteo, 2026-11-16)
 - [broll] A cutaway opens on the move the words name, with no lead-in action: at "Three. The sweep" the clip opened on the opponent's punch and read as an elbow (Matteo, Saenchai Ep. 1, 2026-11-17)
 - [broll] Matteo asked for "a better hook clip" and "better b-roll footage" on Saenchai Ep. 1 (2026-11-17). Read as: sharp broadcast footage over handheld crowd video, and a hook clip where something happens in its first second (the reading is Claude's, he did not spell it out)
+- [loop] Every talking head loops: the hook is filmed with a lead-in ("Here's why | most people train for years and look the same"); the reel opens on the hook and ends on the lead-in, cut so the replay continues the sentence (Matteo, 2026-12-10)
