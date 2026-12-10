@@ -56,11 +56,19 @@ def main():
     nextstart = lambda i: words[i + 1]["start"] if i + 1 < len(words) else DUR
 
     # ---- takes -> ranges in source seconds, every boundary snapped to the quietest 10 ms of its gap
+    for t in E["takes"]:   # exact ranges (from match_cut.py: the cuts Matteo made in CapCut): word indices from the times
+        for r in t["ranges"]:
+            if r.get("exact"):
+                inside = [w["i"] for w in words if w["start"] >= r["start"] - .05 and w["end"] <= r["end"] + .05]
+                r["a"], r["b"] = (inside[0], inside[-1]) if inside else (0, 0)
     takes = {t["name"]: [(r["a"], r["b"]) for r in t["ranges"]] for t in E["takes"]}
+    exact = {t["name"]: [(r["start"], r["end"]) if r.get("exact") else None for r in t["ranges"]] for t in E["takes"]}
     cut = {}
     for nm, rs in takes.items():
         rr = []
         for k, (ia, ib) in enumerate(rs):
+            if exact[nm][k]:      # his own cut: keep it as he made it
+                rr.append([max(0.0, exact[nm][k][0]), min(DUR - .02, exact[nm][k][1])]); continue
             tail = TAIL_END if k == len(rs) - 1 else TAIL_IN
             s_ = lowest(max(words[ia]["start"] - LEAD, prevend(ia) + .02), words[ia]["start"] - .03, words[ia]["start"] - .55 * LEAD)
             e_ = min(DUR - .02, lowest(words[ib]["end"] + .03, min(words[ib]["end"] + tail, nextstart(ib) - .03), words[ib]["end"] + .6 * tail))

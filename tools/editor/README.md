@@ -21,6 +21,15 @@ Only a ~2 MB preview and a small `edit.json` ever leave the PC. Nothing here pos
    `render.yml`, one job per variant (cutout + render, ~12 min). Inputs ride on a release (`aroll_<V>.mp4`; git caps files at
    100 MB). Footage there is public: only footage Matteo has not marked private.
 
+## Or: no editor, just your CapCut cut (built 2026-12-10)
+Matteo can cut in CapCut and hand over only the export (under 0.4 GB, or just give the path). `match_cut.py export.mp4
+original.mp4` finds, from the audio alone, the exact second of the original each stretch was cut from (tested against a
+known cut: 15 of 17 pieces within 0.1 s, most within 0.04 s; a loudness-changed, re-encoded copy does not matter). It writes
+`<export>.segments.json` and `<export>.edit.json` (each piece a take with `exact: true`, variant A = the export order) and
+warns about any speech it could not place (pieces under ~0.3 s). Then `apply_edit.py` cuts the ORIGINAL (10-bit, 4 GB, read in
+place, never uploaded) at exactly his cuts and grades only those. Claude then sorts the takes into variants/hooks from the
+transcript. The 4 GB original is read twice on the PC (audio, then the cut) and nothing leaves the machine.
+
 ## Grade (D-Log 2)
 `grade/solve_grade.py` + `apply_grade.py` are what graded the START HERE clip: DJI's official D-Log 2 to Rec.709 LUT
 (Drive id in the `osmo-pocket-grading` skill), then only exposure, white balance (wall neutral) and contrast 1.06. They need

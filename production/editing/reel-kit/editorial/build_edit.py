@@ -57,7 +57,7 @@ if VI.get("card") and VI["card"].get("from"):
     cards = [(W(tuple(VI["card"]["from"])) - 0.06, lead_s - 0.05, VI["card"]["word"])]
 head = lambda t: cutout.head_top(FG, t) or 660  # noqa: E731
 word = hook["word"]
-hook_size = min(360, int(960 / (0.45 * max(1, len(word)))))
+hook_size = min(360, int(825 / ((0.62 if word.isupper() else 0.45) * max(1, len(word)))))  # capitals are wider; 825 px so the 1.26x punch stays in frame
 behind_top = min(head(t) for t in (0.0, swap / 2, swap)) - int(127 * hook_size / 360)
 
 broll = {}
@@ -67,6 +67,13 @@ broll_html, broll_spans = plan.broll_html(broll)
 ed = plan.build(d, keys=KEYSET, cards=cards, slam=set(), fx={}, fix=SHOW,
                 hide=[(0, title_end)] if title_end else [], title_end=title_end, back_top=lambda t: head(t) - 235, broll=broll_spans)
 css, js = plan.install(".", bed_seconds=d["duration"] + 1)
+
+# light wall: white captions disappear on it, so captions are ink with a soft light halo (white again over b-roll)
+if REEL.get("caption_ink", "light") == "dark":
+    css += """
+.ed-ph .ed-lead, .ed-ph .ed-tail { color: #0B0B0D; text-shadow: 0 0 16px rgba(255,255,255,.7), 0 0 3px rgba(255,255,255,.6); }
+.ed-ph.ed-onbr .ed-lead, .ed-ph.ed-onbr .ed-tail { color: #fff; text-shadow: 0 2px 14px rgba(0,0,0,.6); }
+"""
 
 fill = {"ED_CSS": css, "ED_JS": js, "ED_HTML_CAPS": ed["caps"], "ED_HTML_CAPS_BACK": ed["caps_back"],
         "ED_HTML_CARDS": ed["cards"], "ED_AUDIO": ed["audio"], "ED_PLAN": ed["plan"], "ED_BROLL": broll_html,
