@@ -1,0 +1,308 @@
+{
+ "version": 1,
+ "tool": "picks",
+ "source": {
+  "name": "DJI_20261210222114_0084_D.MP4"
+ },
+ "takes": [
+  {
+   "name": "leadA",
+   "ranges": [
+    {
+     "start": 43.23,
+     "end": 43.84,
+     "exact": true
+    }
+   ]
+  },
+  {
+   "name": "hookA",
+   "ranges": [
+    {
+     "start": 43.84,
+     "end": 48.86,
+     "exact": true
+    }
+   ]
+  },
+  {
+   "name": "leadB",
+   "ranges": [
+    {
+     "start": 35.01,
+     "end": 35.77,
+     "exact": true
+    }
+   ]
+  },
+  {
+   "name": "hookB",
+   "ranges": [
+    {
+     "start": 35.77,
+     "end": 40.22,
+     "exact": true
+    }
+   ]
+  },
+  {
+   "name": "claim",
+   "ranges": [
+    {
+     "start": 67.64,
+     "end": 69.93,
+     "exact": true
+    }
+   ]
+  },
+  {
+   "name": "age12",
+   "ranges": [
+    {
+     "start": 88.43,
+     "end": 91.75,
+     "exact": true
+    }
+   ]
+  },
+  {
+   "name": "friend",
+   "ranges": [
+    {
+     "start": 101.05,
+     "end": 104.81,
+     "exact": true
+    }
+   ]
+  },
+  {
+   "name": "fightme",
+   "ranges": [
+    {
+     "start": 109.83,
+     "end": 112.3,
+     "exact": true
+    }
+   ]
+  },
+  {
+   "name": "tackle",
+   "ranges": [
+    {
+     "start": 131.28,
+     "end": 137.4,
+     "exact": true
+    }
+   ]
+  },
+  {
+   "name": "chain",
+   "ranges": [
+    {
+     "start": 162.87,
+     "end": 170.96,
+     "exact": true
+    }
+   ]
+  },
+  {
+   "name": "striking",
+   "ranges": [
+    {
+     "start": 196.27,
+     "end": 199.67,
+     "exact": true
+    }
+   ]
+  },
+  {
+   "name": "distance",
+   "ranges": [
+    {
+     "start": 203.53,
+     "end": 207.88,
+     "exact": true
+    }
+   ]
+  },
+  {
+   "name": "same",
+   "ranges": [
+    {
+     "start": 237.54,
+     "end": 242.03,
+     "exact": true
+    }
+   ]
+  },
+  {
+   "name": "love",
+   "ranges": [
+    {
+     "start": 252.49,
+     "end": 255.92,
+     "exact": true
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "ranges": [
+    {
+     "start": 268.16,
+     "end": 272.58,
+     "exact": true
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "A": [
+   "hookA",
+   "claim",
+   "age12",
+   "friend",
+   "fightme",
+   "tackle",
+   "chain",
+   "striking",
+   "distance",
+   "same",
+   "love",
+   "cta",
+   "leadA"
+  ],
+  "B": [
+   "hookB",
+   "claim",
+   "age12",
+   "friend",
+   "fightme",
+   "tackle",
+   "chain",
+   "striking",
+   "distance",
+   "same",
+   "love",
+   "cta",
+   "leadB"
+  ],
+  "C": [
+   "claim",
+   "age12",
+   "friend",
+   "fightme",
+   "tackle",
+   "chain",
+   "striking",
+   "distance",
+   "same",
+   "love",
+   "cta"
+  ]
+ },
+ "keys": [
+  {
+   "i": 77,
+   "w": "HURTING",
+   "t": 68.92
+  },
+  {
+   "i": 121,
+   "w": "12",
+   "t": 90.76
+  },
+  {
+   "i": 149,
+   "w": "SMALLER",
+   "t": 104.04
+  },
+  {
+   "i": 211,
+   "w": "KNEE",
+   "t": 136.72
+  },
+  {
+   "i": 275,
+   "w": "STUPID",
+   "t": 166.52
+  },
+  {
+   "i": 276,
+   "w": "LESSON",
+   "t": 167.16
+  },
+  {
+   "i": 319,
+   "w": "STRIKING",
+   "t": 197.7
+  },
+  {
+   "i": 328,
+   "w": "DISTANCE",
+   "t": 204.76
+  },
+  {
+   "i": 402,
+   "w": "HURT",
+   "t": 241.18
+  },
+  {
+   "i": 435,
+   "w": "PROTECT",
+   "t": 254.02
+  }
+ ],
+ "hooks": {
+  "A": {
+   "lead": [
+    "FIGHTERS ARE THE LEAST"
+   ],
+   "word": "VIOLENT."
+  },
+  "B": {
+   "lead": [],
+   "word": "WEIRD."
+  },
+  "C": {
+   "lead": [
+    "PEOPLE THINK FIGHTERS",
+    "LIKE"
+   ],
+   "word": "HURTING."
+  }
+ },
+ "card": {
+  "word": "FOLLOW",
+  "from": "DROP"
+ },
+ "caption_ink": "dark",
+ "open": {
+  "A": {
+   "type": "zoom"
+  },
+  "B": {
+   "type": "card",
+   "lines": [
+    {
+     "t": "TOLD SOMEONE",
+     "c": "ink",
+     "px": 120
+    },
+    {
+     "t": "YOU TRAIN?",
+     "c": "ink",
+     "px": 120
+    },
+    {
+     "t": "WEIRD.",
+     "c": "red",
+     "px": 290
+    }
+   ]
+  },
+  "C": {
+   "type": "ring"
+  }
+ }
+}

@@ -114,8 +114,12 @@ def main():
     with wave.open(str(reel / "assets/voice.wav"), "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(out.astype("<i2").tobytes())
     shutil.rmtree(tmp, ignore_errors=True)
 
-    sw = [{"text": w["text"], "start": remap(w["start"]), "end": remap(w["end"])} for w in words
-          if any(s - 1e-3 <= w["start"] and w["end"] <= e + 1e-3 for s, e, _ in mp)]
+    # a word belongs to a kept stretch when it STARTS inside it (Whisper stretches a line's last word far past its sound)
+    sw = []
+    for w in words:
+        for s, e, _ in mp:
+            if s - 1e-3 <= w["start"] < e - .05:
+                sw.append({"text": w["text"], "start": remap(w["start"]), "end": remap(min(w["end"], e))}); break
     (reel / "work").mkdir(exist_ok=True); json.dump(sw, open(reel / "work/words.json", "w", encoding="utf-8"), indent=1)
     T = {nm: ([[remap(r[0]), remap(r[1])] for r in rr] if len(rr) > 1 else [remap(rr[0][0]), remap(rr[0][1])]) for nm, rr in cut.items()}
     json.dump({"src": "assets/raw.mp4", "audio_src": "assets/voice.wav", "words": "work/words.json", "speed": 1.0, "takes": T, "variants": E["variants"]},
@@ -147,11 +151,12 @@ def main():
             pos = max((i for i, (_, t) in enumerate(seq) if t == c["from"]), default=None) if c.get("from") else None
             info["card"] = {"word": c["word"], "from": [c["from"], kth_in_variant(pos)] if pos is not None else None}
         variants[v] = info
-    json.dump({"key_at": key_at, "show": {}, "variants": variants, "loop_lead_max": 1.0}, open(reel / "work/reel.json", "w", encoding="utf-8"), indent=1)
+    json.dump({"key_at": key_at, "show": {}, "variants": variants, "loop_lead_max": 1.0, "open": E.get("open") or {}, "caption_ink": E.get("caption_ink", "light"), "broll": E.get("broll") or []}, open(reel / "work/reel.json", "w", encoding="utf-8"), indent=1)
 
-    for src, dst in [(KIT / "build_edit.py", reel / "build.py"), (TEMPLATE / "make.sh", reel / "make.sh"), (TEMPLATE / "work/template.html", reel / "work/template.html"),
+    for src, dst in [(KIT / "build_edit.py", reel / "build.py"), (TEMPLATE / "make.sh", reel / "make.sh"), (KIT / "template_open.html", reel / "work/template.html"),
                      (ROOT / "production/reels/2026-12-10-start-here/package.json", reel / "package.json"), (ROOT / "production/reels/2026-12-10-start-here/hyperframes.json", reel / "hyperframes.json"),
-                     (ROOT / "production/reels/2026-12-10-start-here/assets/lib/gsap.min.js", reel / "assets/lib/gsap.min.js")]:
+                     (ROOT / "production/reels/2026-12-10-start-here/assets/lib/gsap.min.js", reel / "assets/lib/gsap.min.js"),
+                     (ROOT / "production/reels/2026-12-10-start-here/assets/media/b_ring.mp4", reel / "assets/media/b_ring.mp4")]:
         dst.parent.mkdir(parents=True, exist_ok=True)
         if src.exists(): shutil.copy(src, dst)
     mb = (reel / "assets/raw.mp4").stat().st_size / 1e6

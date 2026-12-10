@@ -1,0 +1,113 @@
+{
+ "src": "assets/raw.mp4",
+ "audio_src": "assets/voice.wav",
+ "words": "work/words.json",
+ "speed": 1.0,
+ "takes": {
+  "leadA": [
+   5.96,
+   6.57
+  ],
+  "hookA": [
+   6.57,
+   11.59
+  ],
+  "leadB": [
+   0.25,
+   1.01
+  ],
+  "hookB": [
+   1.01,
+   5.46
+  ],
+  "claim": [
+   12.09,
+   14.38
+  ],
+  "age12": [
+   14.88,
+   18.2
+  ],
+  "friend": [
+   18.7,
+   22.46
+  ],
+  "fightme": [
+   22.96,
+   25.43
+  ],
+  "tackle": [
+   25.93,
+   32.05
+  ],
+  "chain": [
+   32.55,
+   40.64
+  ],
+  "striking": [
+   41.14,
+   44.54
+  ],
+  "distance": [
+   45.04,
+   49.39
+  ],
+  "same": [
+   49.89,
+   54.38
+  ],
+  "love": [
+   54.88,
+   58.31
+  ],
+  "cta": [
+   58.81,
+   63.23
+  ]
+ },
+ "variants": {
+  "A": [
+   "hookA",
+   "claim",
+   "age12",
+   "friend",
+   "fightme",
+   "tackle",
+   "chain",
+   "striking",
+   "distance",
+   "same",
+   "love",
+   "cta",
+   "leadA"
+  ],
+  "B": [
+   "hookB",
+   "claim",
+   "age12",
+   "friend",
+   "fightme",
+   "tackle",
+   "chain",
+   "striking",
+   "distance",
+   "same",
+   "love",
+   "cta",
+   "leadB"
+  ],
+  "C": [
+   "claim",
+   "age12",
+   "friend",
+   "fightme",
+   "tackle",
+   "chain",
+   "striking",
+   "distance",
+   "same",
+   "love",
+   "cta"
+  ]
+ }
+}
