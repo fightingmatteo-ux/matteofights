@@ -6832,10 +6832,14 @@
       "opening": "reframe",
       "hold_if_hot": true,
       "approved": true,
-      "status": "queued",
+      "status": "posted",
       "not_before": "2026-12-11T19:30:00Z",
       "slot_note": "trial variants hours apart, same day: 2026-12-11 14:30 NY (Matteo 2026-12-11); hold_if_hot holds it while a sibling is taking off",
-      "approved_note": "Matteo: yes in chat 2026-12-11 (night of 10 Dec NY): 're-edit them based on what he said after you get the final output. And then you can start posting them', then 'post on his trial reels on Mateo fights' after a second reviewer round; both rounds done, he has not watched the final v4 renders (recorded 2026-12-10T21:02Z)"
+      "approved_note": "Matteo: yes in chat 2026-12-11 (night of 10 Dec NY): 're-edit them based on what he said after you get the final output. And then you can start posting them', then 'post on his trial reels on Mateo fights' after a second reviewer round; both rounds done, he has not watched the final v4 renders (recorded 2026-12-10T21:02Z)",
+      "posting_since": "2026-12-11T19:31:24Z",
+      "media_id": "18104844974542870",
+      "permalink": "https://www.instagram.com/reel/Dg0fKuugVPQ/",
+      "posted_at": "2026-12-11T19:32:48Z"
     },
     {
       "id": "2026-12-10-start-here-C",
