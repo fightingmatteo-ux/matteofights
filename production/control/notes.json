@@ -798,5 +798,9 @@
   {
     "id": "health-job:2026-11-20-origin-pin-C-20261120T171912:stuck-2026121321",
     "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T171912 has had no result for over 2 h."
+  },
+  {
+    "id": "trial-least-violent",
+    "text": "🏆 Hook test done: least-violent (24 h, 3 variants)\n\nWinner: A, reframe opening\n\"Fighters are some of the least violent people you'll ever meet.\"\n56% stayed past 3 s, 11.1 s avg watch, 1,764 views (0.67x normal), 3 saves+shares per 1k\n\nThe others: B 100% stayed past 3 s, 0.0 s avg watch, 0 views; C 0% stayed past 3 s, 2.6 s avg watch, 1 views, 0 saves+shares per 1k\n\nRound 2 next: I re-cut A 5 ways, aimed at where people drop off, and queue them unapproved for your yes. Want the cuts to follow the exact drop-offs? In the next 4 h open the reel's Insights, look at the retention graph and send where it drops (a Studio revision note on 2026-12-11-least-violent-A, e.g. \"drops at 3 s and 12 s\", or a screenshot upload with the note \"retention 2026-12-11-least-violent-A\"). Don't share it to the grid yet. https://www.instagram.com/reel/Dg2r1SzTqA-/\n\nAcross all tests so far: contrast openings place best (57% avg placing, 4 clear wins in 10 variants)."
   }
 ]

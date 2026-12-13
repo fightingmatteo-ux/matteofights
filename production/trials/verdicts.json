@@ -827,5 +827,75 @@
         "follows": null
       }
     ]
+  },
+  "least-violent": {
+    "decided_at": "2026-12-13T22:14:07Z",
+    "winner": "2026-12-11-least-violent-A",
+    "too_close": false,
+    "metrics_used": [
+      "hold",
+      "watch",
+      "reach"
+    ],
+    "round": 1,
+    "variants": [
+      {
+        "id": "2026-12-11-least-violent-A",
+        "variant": "A",
+        "hook": "Fighters are some of the least violent people you'll ever meet.",
+        "opening": "reframe",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18418593115091618",
+        "permalink": "https://www.instagram.com/reel/Dg2r1SzTqA-/",
+        "score": 0.824,
+        "views": 1764,
+        "reach": 1515,
+        "shares": 2,
+        "saves": 4,
+        "avg_watch_s": 11.1,
+        "skip_rate": 44.1,
+        "follows": null
+      },
+      {
+        "id": "2026-12-11-least-violent-B",
+        "variant": "B",
+        "hook": "Ever told someone you train and watched them get weird about it?",
+        "opening": "question",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18027761435719520",
+        "permalink": "https://www.instagram.com/reel/Dg3EPaZh3Dj/",
+        "score": 0.4,
+        "views": 0,
+        "reach": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 0.0,
+        "skip_rate": 0,
+        "follows": null
+      },
+      {
+        "id": "2026-12-11-least-violent-C",
+        "variant": "C",
+        "hook": "\"Fight me instead.\" I was 12.",
+        "opening": "story",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18463753624192046",
+        "permalink": "https://www.instagram.com/reel/Dg3OM9vBzH6/",
+        "score": 0.078,
+        "views": 1,
+        "reach": 2,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 2.6,
+        "skip_rate": 100,
+        "follows": null
+      }
+    ]
   }
 }

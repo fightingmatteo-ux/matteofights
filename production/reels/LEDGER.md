@@ -202,6 +202,9 @@ Sort by follows per 1k views when looking for what grows the account.
 | 2026-12-13 | start-here | C | 18137541919757672 | "Don't be scared of letting it burn." | talking head, story opening, full | own experience | trial | 1710 (0.65x) | ? | 1 | 4 | | **WINNER** | 62% past 3 s, 17.7 s watch, score 0.966 (auto verdict) |
 | 2026-12-13 | start-here | A | 18104844974542870 | You'll probably never have a real fight. | talking head, reframe opening, full | own experience | trial | 1649 (0.63x) | ? | 1 | 5 | | no | 57% past 3 s, 8.8 s watch, score 0.825 (auto verdict) |
 | 2026-12-13 | start-here | B | 18122051546039458 | Never going to fight? Then why get punched in the face every week? | talking head, question opening, full | own experience | trial | 1721 (0.66x) | ? | 1 | 3 | | no | 59% past 3 s, 8.6 s watch, score 0.783 (auto verdict) |
+| 2026-12-13 | least-violent | A | 18418593115091618 | Fighters are some of the least violent people you'll ever meet. | talking head, reframe opening, full | own experience | trial | 1764 (0.67x) | ? | 2 | 4 | | **WINNER** | 56% past 3 s, 11.1 s watch, score 0.824 (auto verdict) |
+| 2026-12-13 | least-violent | B | 18027761435719520 | Ever told someone you train and watched them get weird about it? | talking head, question opening, full | own experience | trial | 0 (0.00x) | ? | 0 | 0 | | no | 100% past 3 s, 0.0 s watch, score 0.4 (auto verdict) |
+| 2026-12-13 | least-violent | C | 18463753624192046 | "Fight me instead." I was 12. | talking head, story opening, full | own experience | trial | 1 (0.00x) | ? | 0 | 0 | | no | 0% past 3 s, 2.6 s watch, score 0.078 (auto verdict) |
 
 ## Patterns so far
 - _Add a line whenever a test is decided. Keep it to what the numbers showed._
@@ -235,3 +238,4 @@ Sort by follows per 1k views when looking for what grows the account.
 - 2026-12-04 (auto, inoue-breakdown): result opening won over question, contrast.
 - 2026-12-06 (auto, loma-ep1): question opening won (too close to call) over result, question.
 - 2026-12-13 (auto, start-here): story opening won over reframe, question.
+- 2026-12-13 (auto, least-violent): reframe opening won over question, story.
