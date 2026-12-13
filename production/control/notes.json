@@ -802,5 +802,9 @@
   {
     "id": "trial-start-here",
     "text": "🏆 Hook test done: start-here (24 h, 3 variants)\n\nWinner: C, story opening\n\"\"Don't be scared of letting it burn.\"\"\n62% stayed past 3 s, 17.7 s avg watch, 1,710 views (0.65x normal), 3 saves+shares per 1k\n\nThe others: A 57% stayed past 3 s, 8.8 s avg watch, 1,649 views, 4 saves+shares per 1k; B 59% stayed past 3 s, 8.6 s avg watch, 1,721 views, 2 saves+shares per 1k\n\nRound 2 next: I re-cut C 5 ways, aimed at where people drop off, and queue them unapproved for your yes. Want the cuts to follow the exact drop-offs? In the next 4 h open the reel's Insights, look at the retention graph and send where it drops (a Studio revision note on 2026-12-10-start-here-C, e.g. \"drops at 3 s and 12 s\", or a screenshot upload with the note \"retention 2026-12-10-start-here-C\"). Don't share it to the grid yet. https://www.instagram.com/reel/Dg0pZeKCayB/\n\nAcross all tests so far: contrast openings place best (57% avg placing, 4 clear wins in 10 variants)."
+  },
+  {
+    "id": "n-1213-ig-token-today",
+    "text": "URGENT: the Instagram login token expires TODAY (13 Dec). Once it lapses, posting and stats stop, and a lapsed token can't be refreshed (it needs a full new login). On your PC, in the repo: python -P tools/instagram/ig.py refresh, then bash tools/ops/sync-secrets.sh --github. Takes 2 minutes."
   }
 ]
