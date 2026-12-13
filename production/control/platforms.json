@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-12T09:42:39Z",
+  "updated": "2026-12-13T04:35:43Z",
   "platforms": {
     "instagram": {
-      "followers": 2168,
-      "last_post": "2026-12-11T21:02:09Z",
+      "followers": 2167,
+      "last_post": "2026-12-12T21:02:16Z",
       "failed": [],
-      "next_slot": "2026-12-12T16:00:00Z",
+      "next_slot": null,
       "plan_per_day": 3,
       "plan_mix": "3 trial reels",
       "posted_7d": 6,
       "token_expires": "2026-12-13",
-      "warn": "Login expires in 1 days"
+      "warn": "Login expires in 0 days"
     },
     "facebook": {
       "followers": 1290,
@@ -19,7 +19,7 @@
       "last_post": "2026-11-30T00:36:38Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-13T00:30:00Z",
+      "next_slot": "2026-12-14T00:30:00Z",
       "plan_per_day": 1,
       "plan_mix": "1 reel (best Instagram reel at 72 h)",
       "posted_7d": 0,
@@ -27,17 +27,17 @@
       "warn": null
     },
     "threads": {
-      "followers": 46,
+      "followers": 47,
       "enabled": false,
       "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-12T15:00:00Z",
+      "next_slot": "2026-12-13T15:00:00Z",
       "plan_per_day": 0,
       "plan_mix": "3 reels + 3 written posts",
       "posted_7d": 0,
       "token_expires": "2026-12-14",
-      "warn": "Login expires in 2 days"
+      "warn": "Login expires in 1 days"
     },
     "youtube": {
       "followers": null,
@@ -45,7 +45,7 @@
       "last_post": "2026-11-29T00:06:06Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-12T17:30:00Z",
+      "next_slot": "2026-12-13T17:30:00Z",
       "privacy": "public",
       "plan_per_day": 3,
       "plan_mix": "3 Shorts",
@@ -137,7 +137,7 @@
     },
     "2026-11-17-inoue-breakdown-C": {
       "instagram": {
-        "views": 1809,
+        "views": 1810,
         "likes": 61,
         "comments": 0,
         "shares": 5,
@@ -147,11 +147,11 @@
     },
     "2026-11-17-saenchai-ep1-A": {
       "instagram": {
-        "views": 3601,
-        "likes": 151,
+        "views": 3603,
+        "likes": 152,
         "comments": 10,
         "shares": 18,
-        "saves": 92,
+        "saves": 93,
         "url": "https://www.instagram.com/reel/Df2T70KitnK/"
       }
     },
@@ -197,7 +197,7 @@
     },
     "2026-11-20-loma-3open-G": {
       "instagram": {
-        "views": 2204,
+        "views": 2207,
         "likes": 56,
         "comments": 1,
         "shares": 1,
@@ -207,17 +207,17 @@
     },
     "2026-11-20-loma-3open-H": {
       "instagram": {
-        "views": 14969,
-        "likes": 744,
+        "views": 15006,
+        "likes": 747,
         "comments": 3,
-        "shares": 143,
-        "saves": 341,
+        "shares": 144,
+        "saves": 342,
         "url": "https://www.instagram.com/reel/DgYUoj6h9EP/"
       }
     },
     "2026-11-24-spotting-danger-A": {
       "instagram": {
-        "views": 6001,
+        "views": 6002,
         "likes": 65,
         "comments": 0,
         "shares": 6,
@@ -237,7 +237,7 @@
     },
     "2026-12-05-loma-ep1-K": {
       "instagram": {
-        "views": 1948,
+        "views": 1950,
         "likes": 61,
         "comments": 0,
         "shares": 2,
@@ -247,7 +247,7 @@
     },
     "2026-12-05-loma-ep1-M": {
       "instagram": {
-        "views": 2154,
+        "views": 2155,
         "likes": 30,
         "comments": 1,
         "shares": 0,
@@ -257,17 +257,17 @@
     },
     "2026-12-10-start-here-A": {
       "instagram": {
-        "views": 707,
-        "likes": 16,
+        "views": 1649,
+        "likes": 28,
         "comments": 0,
-        "shares": 0,
-        "saves": 0,
+        "shares": 1,
+        "saves": 5,
         "url": "https://www.instagram.com/reel/Dg0fKuugVPQ/"
       }
     },
     "2026-12-10-start-here-B": {
       "instagram": {
-        "views": 1711,
+        "views": 1721,
         "likes": 39,
         "comments": 0,
         "shares": 1,
@@ -277,7 +277,7 @@
     },
     "2026-12-10-start-here-C": {
       "instagram": {
-        "views": 1707,
+        "views": 1710,
         "likes": 25,
         "comments": 0,
         "shares": 1,
@@ -285,48 +285,34 @@
         "url": "https://www.instagram.com/reel/Dg0pZeKCayB/"
       }
     },
-    "lst-2026-11-07-bodyweight-carryover": {
+    "2026-12-11-least-violent-A": {
       "instagram": {
-        "views": 2690,
-        "likes": 38,
+        "views": 1737,
+        "likes": 43,
         "comments": 0,
-        "shares": 1,
-        "saves": 22,
-        "url": "https://www.instagram.com/reel/DfcuW7knPxw/"
+        "shares": 2,
+        "saves": 4,
+        "url": "https://www.instagram.com/reel/Dg2r1SzTqA-/"
       }
     },
-    "lst-2026-11-07-hands-when-kicking": {
+    "2026-12-11-least-violent-B": {
       "instagram": {
-        "views": 1514,
-        "likes": 14,
+        "views": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saves": 3,
-        "url": "https://www.instagram.com/reel/DfdsE8zDqC-/"
+        "saves": 0,
+        "url": "https://www.instagram.com/reel/Dg3EPaZh3Dj/"
       }
     },
-    "lst-2026-11-07-partners-respect": {
+    "2026-12-11-least-violent-C": {
       "instagram": {
-        "views": 4747,
-        "likes": 47,
+        "views": 1,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saves": 6,
-        "url": "https://www.instagram.com/reel/DfdXe_4nTXG/"
-      },
-      "facebook": {
-        "views": 1164,
-        "url": "https://www.facebook.com/reel/1120941474264537"
-      }
-    },
-    "lst-2026-11-07-training-vs-school": {
-      "instagram": {
-        "views": 2332,
-        "likes": 28,
-        "comments": 0,
-        "shares": 0,
-        "saves": 12,
-        "url": "https://www.instagram.com/reel/DfcWQNsCf9N/"
+        "saves": 0,
+        "url": "https://www.instagram.com/reel/Dg3OM9vBzH6/"
       }
     },
     "lst-2026-11-08-bag-doesnt-hit-back": {
@@ -339,7 +325,7 @@
         "url": "https://www.instagram.com/reel/Dfe7EwZgsm1/"
       },
       "facebook": {
-        "views": 2427,
+        "views": 2428,
         "url": "https://www.facebook.com/reel/2058275348209803"
       }
     },
@@ -453,7 +439,7 @@
     },
     "lst-2026-11-10-stop-blinking": {
       "instagram": {
-        "views": 3321,
+        "views": 3322,
         "likes": 45,
         "comments": 0,
         "shares": 7,
@@ -467,7 +453,7 @@
     },
     "lst-2026-11-11-check-leg-kicks": {
       "instagram": {
-        "views": 2171,
+        "views": 2172,
         "likes": 22,
         "comments": 0,
         "shares": 0,
@@ -581,7 +567,7 @@
     },
     "lst-2026-11-13-walking-onto-punches": {
       "instagram": {
-        "views": 2952,
+        "views": 2953,
         "likes": 25,
         "comments": 0,
         "shares": 19,
@@ -743,7 +729,7 @@
     },
     "lst-2026-11-17-steal-from-loma": {
       "instagram": {
-        "views": 2386,
+        "views": 2395,
         "likes": 36,
         "comments": 2,
         "shares": 20,
@@ -783,7 +769,7 @@
     },
     "lst-2026-11-19-before-hard-sparring": {
       "instagram": {
-        "views": 3307,
+        "views": 3309,
         "likes": 19,
         "comments": 0,
         "shares": 7,
@@ -793,7 +779,7 @@
     },
     "lst-2026-11-19-hate-sparring-you": {
       "instagram": {
-        "views": 7727,
+        "views": 7788,
         "likes": 51,
         "comments": 0,
         "shares": 1,
@@ -847,7 +833,7 @@
     },
     "lst-2026-11-20-shorter-rusher": {
       "instagram": {
-        "views": 2669,
+        "views": 2677,
         "likes": 34,
         "comments": 0,
         "shares": 3,
@@ -882,7 +868,7 @@
     "lst-2026-11-21-sparring-no-fear": {
       "instagram": {
         "views": 4115,
-        "likes": 50,
+        "likes": 49,
         "comments": 0,
         "shares": 0,
         "saves": 20,
@@ -1057,7 +1043,7 @@
     },
     "lst-2026-11-25-make-them-miss": {
       "instagram": {
-        "views": 2630,
+        "views": 2632,
         "likes": 14,
         "comments": 0,
         "shares": 13,
@@ -1303,6 +1289,12 @@
       "facebook": {
         "views": 970,
         "url": "https://www.facebook.com/reel/2099490244017066"
+      }
+    },
+    "lst-2026-11-07-partners-respect": {
+      "facebook": {
+        "views": 1164,
+        "url": "https://www.facebook.com/reel/1120941474264537"
       }
     }
   },
