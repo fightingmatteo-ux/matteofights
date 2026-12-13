@@ -48,6 +48,20 @@ hear it and you already have everything, so you swipe.
   30 to 40% skip but get kept (saves) badly; tactical "fight problem" lists (an opponent does X to you) are the
   balance.
 
+## Go wide: a big claim about what fighting does to you (Matteo 2026-12-13)
+
+The strongest hooks are a **claim about what fighting does to a person that flips what everyone believes**, people
+who have never trained included, so they want to argue: "Learning to fight makes you less violent", "Every
+businessman should learn to fight". Matteo on v1 of Fighters x Philosophy: hooks about one sparring habit ("Freezing
+and swinging wild are the same mistake") are "nowhere near as strong". Small hooks only reach people who already
+spar; a wide claim reaches everyone and keeps the fighters.
+
+- Shape: `[Fighting / getting punched / learning to fight] makes you [the opposite of what people assume]`, or
+  `Every [group outside the gym] should learn to fight`.
+- The proof (a philosopher, a famous name, his own story) goes inside the reel, not in the hook.
+- The claim still has to leave a question open (why? is that true?) and the body has to pay it off honestly.
+- Example set: `production/reels/FILM-2026-12-13-fighters-x-philosophy.md` (v2).
+
 ## Keep a loop open after the hook (Matteo 2026-12-13)
 
 The hook opens a question; the body has to keep one open to the end. Every point **answers the open question and

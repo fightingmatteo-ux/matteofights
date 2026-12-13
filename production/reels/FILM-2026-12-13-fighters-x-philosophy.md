@@ -1,196 +1,197 @@
-# Film: Fighters x Philosophy, 5 episodes (2026-12-13)
+# Film: Fighters x Philosophy, 5 episodes (2026-12-13, v2)
 
 Series from the @angeldriscoll_ reference (`content-bank/references/2026-12-13-angeldriscoll-fight-philosophy.md`):
-one old thinker, one idea, landed on people who train. Written as **open-loop chains**
-(`production/trials/HOOK-RULES.md` "Keep a loop open after the hook"): every point answers the question the last
-one left and opens a new one; the last point closes the loop the hook opened, then the CTA.
+one old thinker, one idea, landed on people who train.
 
-How to film each one: same chair, same light, every episode (the series has to be recognisable in frame 0).
-Say each hook as **lead-in | hook** in one take. Talk the points freely, 2 to 3 takes each. Aim 45 to 55 s.
-Only the hooks and the quotes are word for word. Every quote below was checked against the source text
-(Sources, at the bottom); say them as written or don't say them.
+**v2, Matteo's note on v1 (2026-12-13):** v1's hooks ("Freezing and swinging wild are the same mistake") were too
+small. "Fighting makes you less violent" is much stronger, and so is "why every businessman should learn to
+fight". So every hook here is a **big claim about what fighting does to a person**: it flips a belief that people
+who have never trained hold too, so they want to argue with it. The philosopher is the proof inside the reel, not the
+hook. Rule saved in `production/trials/HOOK-RULES.md` "Go wide".
 
-**Order to post:** Ep. 1 Aristotle first (it's a sequel to the freeze-in-sparring winner, 32.5% skip), Plato
-last. Plato is Angel's own topic from 2026-12-12; posting it first would look like a copy the day after.
+Each episode is an **open-loop chain** (`HOOK-RULES.md` "Keep a loop open after the hook"): every point answers
+the question the last one left and opens a new one; the last point closes the hook's loop, then the CTA.
 
-**How the hooks compare to hers.** Her spoken hook, "The biggest misconception about combat sports is people
-tying it to violence outside of the gym", scores 5/10 on our rubric (18 words, a setup with no turn). Her pull came
-from the title card and the "2,500-year-old story" loop at 5 to 15 s. Ours put the contradiction in the first
-sentence, under 12 words, and the thinker in the on-screen text as a second hook. Every hook below scores 8 to 10.
-The score is a writing checklist, not a forecast: the hook tests decide.
+How to film: same chair, same light every episode. **Title card** (Angel's style: a question, key words in CAPS)
+sits over your chest for the first 4 to 5 s and is the same for all three openings of an episode. Say each hook
+as **lead-in | hook** in one take. Talk the points freely, 2 to 3 takes each. Aim 45 to 55 s. Only the hooks and
+the quotes are word for word; every quote was checked against its source (bottom of the file).
 
 ---
 
-## Ep. 1 Aristotle: freezing and swinging wild are the same mistake
+## Ep. 1 Fighting makes you less violent (Plato)
+**Title card:** Does Fighting Actually Make You LESS VIOLENT?
 Loop lead-in: "And that's why |"
 
-| Opening | Frame 0 (moving) | Spoken hook | On-screen | Score |
-|---|---|---|---|---|
-| contrast | Sparring clip: one guy shells up, hard cut at 1 s to a guy swinging wild | Freezing and swinging wild are the same mistake. | ARISTOTLE CALLED IT | 9 (Viewer 1) |
-| question | Matteo in the chair, flinches back as if hit, chips row already up | Do you freeze or swing wild when you get hit? | BOTH ARE WRONG | 9 (Tension 1) |
-| result | Aristotle bust full screen, fast push-in, cut to Matteo on "habit" | Aristotle described your worst sparring habit 2,300 years ago. | NOT A TECHNIQUE PROBLEM | 10 |
+| Opening | Frame 0 (moving) | Spoken hook |
+|---|---|---|
+| result | Matteo in the chair, leans into the lens | Learning to fight makes you less violent, not more. |
+| contrast | Street-scuffle clip full screen (rights needed), cut to Matteo at 1.5 s | The guys who start fights are the ones who can't fight. |
+| question | Bag work, hard hits, cut to Matteo sitting calm | Why are people who fight for fun the calmest ones in the room? |
 
 **Loop map:**
-1. You get hit and one of two things happens: you shell up and stop throwing, or you swing wild to make it stop.
-   (leaves: which one is better?)
-2. Neither. Aristotle said courage sits between two mistakes. Too much fear is cowardice. Too much confidence is
-   rashness. (leaves: so the guy swinging wild isn't brave?)
-3. Your take: in the gym the wild swinger is usually just as scared as the freezer. He just shows it louder.
-   (leaves: so what's in the middle?)
-4. The middle looks boring: hands up, you take it, you answer with one clean shot. (leaves: how do you get there
-   if you freeze?)
-5. Aristotle's answer, word for word: "we become brave by doing brave acts". Not by thinking about it. By taking
-   rounds where you answer back once, then twice. (closes: the freeze and the wild swing are the same fear, and
-   the same fix.)
+1. Plato, the philosopher, trained under a wrestler. One ancient writer says he wrestled at the Isthmian Games.
+   (leaves: so what did a wrestler-philosopher say about violence?)
+2. In the Republic: train only your body and you turn brutal, "like a wild beast, ready to do everything by
+   blows". (leaves: so fighting does make you violent?)
+3. Only if it's all you train. Train only your mind and you go soft. (leaves: so what's the answer?)
+4. Both, mixed, and a fight gym does that without telling you. Your words: "It's like chess, but higher pressure
+   because you might get punched." (leaves: but why does that make you calmer outside?)
+5. People who never trained carry a question around: could I handle myself? You answered it in rounds, getting
+   hit, losing some. (leaves: so who starts the fights?)
+6. The guy who never answered it. He's still trying to find out. (closes: fighting makes you less violent
+   because you don't need to find out.)
 
-**Your example (one real moment):** {{a sparring round where you froze or swung wild, only if it happened}}
-
-**Close + CTA:** "Send this to your sparring partner who swings wild." then the lead-in, "And that's why..."
+**Close + CTA:** "Send this to the friend who thinks your sport makes you violent." then "And that's why..."
+**Timing:** Angel posted this topic on 2026-12-12. Post it after Ep. 2 or 3 so ours isn't the copy the day after.
 
 ---
 
-## Ep. 2 Marcus Aurelius: pads are a dance, sparring is wrestling
+## Ep. 2 Every businessman should learn to fight (Marcus Aurelius)
+**Title card:** Why Every Businessman Should Learn To FIGHT
 Loop lead-in: "That's why |"
 
-| Opening | Frame 0 (moving) | Spoken hook | On-screen | Score |
-|---|---|---|---|---|
-| question | Crisp pad combo, cut at 1 s to a glove landing in sparring | Why do you look great on pads and lost in sparring? | AN EMPEROR KNEW | 10 |
-| contrast | Matteo in the chair, both hands mime a slow pad combo | Pad work is a dance. That's why sparring feels like chaos. | ROME, 1,800 YEARS AGO | 8 (Specific 1, Viewer 1) |
-| curiosity | Marcus Aurelius statue full screen, push-in, cut to Matteo on "wrestling" | The most powerful man alive said life is wrestling, not dancing. | AND HE WAS RIGHT | 9 (Viewer 1) |
+| Opening | Frame 0 (moving) | Spoken hook |
+|---|---|---|
+| result | Matteo in the chair, laptop shuts in his lap as he looks up | Every businessman should learn how to fight. |
+| question | Zuckerberg's 2023 tournament photo full screen (news photo, rights needed), cut to Matteo | Why does a billionaire get choked out at jiu-jitsu tournaments? |
+| contrast | Hand writes a plan on paper, glove slaps it off the table | School teaches you the plan. Fighting teaches you when it breaks. |
 
 **Loop map:**
-1. On pads it goes to plan: the coach calls it, you throw it. (leaves: so why does it fall apart in sparring?)
-2. Because in sparring the other guy decides what happens next. (leaves: so how do you train for something you
-   can't plan?)
-3. Marcus Aurelius, Roman emperor, wrote this in his private notes: "The art of life is more like the wrestler's
-   art than the dancer's". You have to stand "ready and firm to meet onsets which are sudden and unexpected."
-   (leaves: what's the wrestler doing that the dancer isn't?)
-4. A dancer knows the next step. A wrestler trains to stay on his feet when the step changes. (leaves: what does
-   that look like in your training?)
-5. Rounds where you don't know what's coming: the coach mixes the pads, sparring from a bad position, a partner
-   who changes stance. (closes: you look great on pads and lost in sparring because you only trained the dance.)
+1. Mark Zuckerberg entered his first jiu-jitsu tournament in 2023 and won gold and silver. (leaves: why would a
+   billionaire do that?)
+2. Because a fight gives you something no office does: a plan that breaks the second someone pushes back.
+   (leaves: and why would that help in business?)
+3. Marcus Aurelius ran the Roman Empire and wrote: "The art of life is more like the wrestler's art than the
+   dancer's". You have to stand "ready and firm to meet onsets which are sudden and unexpected." (leaves: what's
+   the onset in business?)
+4. A client walks. An ad flops. A deal dies on the call. The dancer stops when the music changes. The wrestler
+   keeps his feet. (leaves: so how do you train that?)
+5. You can't train it at a desk. You train it by getting taken down and getting back up, every week.
+   Your proof: you broke your fibula, couldn't train, and started building an online marketing business. (leaves:
+   so is that why you fight?)
+6. Not to win fights at work. To stay standing when the plan breaks. (closes: that's why every businessman
+   should learn to fight.)
 
-**Your example (one real moment):** Three years of BJJ on mats. The first time the floor was concrete, it tore a
-knee ligament. Nothing on the mat had planned for that. (founder.md; keep it to one line, the full story is
-HOOKS-2026-12-12 #2.)
-
-**Close + CTA:** "Follow for the next one." then the lead-in, "That's why..."
+**Close + CTA:** "Send this to the friend starting a business." then "That's why..."
+(Builder lane: counts toward the ~2 builder reels a week.)
 
 ---
 
-## Ep. 3 Seneca: the waiting hurts more than the punch
-Loop lead-in: "Because |"
-
-| Opening | Frame 0 (moving) | Spoken hook | On-screen | Score |
-|---|---|---|---|---|
-| question | Hands wrapping fast in close-up, night light | Why is the night before sparring worse than the sparring? | A ROMAN FIXED THIS | 10 |
-| contrast | Glove snaps into frame and stops an inch from the lens | The punch hurts for a second. Waiting for it hurts all week. | SENECA KNEW | 9 (Tension 1) |
-| result | Matteo in the chair, leaning in, chips row up (bruised fighter photo + Seneca bust) | You won't fight calm until you've been beaten black and blue. | SAID A ROMAN WRITER | 9 (Specific 1) |
-
-**Loop map:**
-1. The night before you spar someone new, you play it out in your head over and over. (leaves: is it ever as bad
-   as that?)
-2. Almost never. Seneca wrote to a friend almost 2,000 years ago: "We suffer more often in imagination than in
-   reality." (leaves: so how do you switch the imagination off?)
-3. In the same letter he gives the fix, and it's a fighter: "no prizefighter can go with high spirits into the
-   strife if he has never been beaten black and blue." (leaves: so you need to get beaten up?)
-4. Not beaten up. Hit, in rounds you choose: light sparring, taking shots and seeing you're still standing. Every
-   round proves your imagination wrong. (leaves: does the fear ever go?)
-5. Your take: it doesn't go. It stops being bigger than the punch. (closes: the night before is worse because
-   it's all imagination; the rounds are what shrink it.)
-
-**Your example (one real moment):** First fight at 16, his sixth fight, your first. {{only if true: what the night
-before was like}}
-
-**Close + CTA:** "Send this to someone with sparring tomorrow." then the lead-in, "Because..."
-
----
-
-## Ep. 4 Sun Tzu: the fight is decided before the bell
+## Ep. 3 Fighting teaches you business (Sun Tzu)
+**Title card:** Is FIGHTING The Best Business School?
 Loop lead-in: "So |"
 
-| Opening | Frame 0 (moving) | Spoken hook | On-screen | Score |
-|---|---|---|---|---|
-| question | Weigh-in face-off clip (your own or licensed), one fighter calm, one twitchy | Why do some fighters look like they've already won at the weigh-in? | THEY HAVE | 9 (Viewer 1) |
-| contrast | Matteo walks into frame and sits down in the chair | Some fighters walk out hoping to win. Others already have. | SUN TZU EXPLAINED IT | 9 (Specific 1) |
-| result | Ink scroll / Sun Tzu art full screen, push-in, cut to Matteo on "bell" | Sun Tzu said the fight is over before the first bell. | SO WHO LOSES? | 9 (Viewer 1) |
+| Opening | Frame 0 (moving) | Spoken hook |
+|---|---|---|
+| question | Old Art of War book or scroll, page turns fast, cut to Matteo | Why do businessmen read a 2,000-year-old book about war? |
+| contrast | Matteo in the chair, chips row up (fight photo + boardroom) | Businessmen quote the Art of War. Fighters actually live it. |
+| result | Wraps going on fast, close-up | Everything I know about business, I learned getting punched. |
+
+Result opening: only film it if it's true for you. If not, drop it and film a second contrast.
 
 **Loop map:**
-1. Sun Tzu wrote it about armies over 2,000 years ago: "the victorious strategist only seeks battle after the
-   victory has been won". (leaves: how do you win before you fight?)
-2. In camp. The rounds you did tired, the bigger partner, the answer you drilled for his favourite shot.
-   (leaves: and the one who loses?)
-3. Same line, second half: "he who is destined to defeat first fights and afterwards looks for victory." That's
-   the guy whose plan is "I'll figure it out in there." (leaves: which one are you?)
-4. Your example (below): the plan was made before you walked out. (closes: the calm guy at the weigh-in isn't
-   confident, he's finished his work.)
+1. The Art of War is about armies, and business people have quoted it for decades. (leaves: why would a war book
+   work for business?)
+2. Because of one line: "the victorious strategist only seeks battle after the victory has been won". (leaves:
+   how do you win before you start?)
+3. In fighting, that's camp: the rounds you do tired, the bigger partner, the answer you drill for his best shot.
+   In business, it's the work nobody sees before the pitch. (leaves: and the one who loses?)
+4. Same line, second half: "he who is destined to defeat first fights and afterwards looks for victory." The
+   fighter who says "I'll figure it out in there". The business that launches and then hopes. (leaves: which one
+   are you?)
+5. Your proof: first fight at 16, you were told before: "if you don't knock this guy out, you're gonna lose." So
+   the plan was the knockout before you walked out. You knocked him out. (closes: the fight, and the business,
+   is won before it starts.)
+   Who said that line is still unconfirmed in founder.md, so don't name them. Leave the draw out: it's its own reel.
 
-**Your example (one real moment):** First fight at 16. You were told before: "if you don't knock this guy out,
-you're gonna lose." So the plan was the knockout before you walked out. You knocked him out. (founder.md. Who said
-the line is still unconfirmed there, so don't name them. Don't add the draw here: it's its own reel.)
-
-**Close + CTA:** "Follow for the next one." then the lead-in, "So..."
+**Close + CTA:** "Follow for the next one." then "So..."
+(Builder lane.)
 
 ---
 
-## Ep. 5 Plato: why fighters don't start fights
-Loop lead-in: "And that's why |"
+## Ep. 4 Getting punched makes you less scared (Seneca)
+**Title card:** Does Getting Punched Make You LESS SCARED?
+Loop lead-in: "Because |"
 
-| Opening | Frame 0 (moving) | Spoken hook | On-screen | Score |
-|---|---|---|---|---|
-| contrast | Street-scuffle clip (rights needed) full screen, cut to Matteo at 1.5 s | People who can't fight start fights. Fighters don't. | PLATO KNEW WHY | 9 (Specific 1) |
-| question | Matteo in the chair, chips row up (fight photo + Plato bust) | Does learning to fight make you more violent, or less? | PLATO WAS A WRESTLER | 9 (Specific 1) |
-| result | Plato bust full screen, push-in, cut to Matteo on "fights" | A 2,400-year-old book explains why fighters don't start fights. | AND IT'S NOT DISCIPLINE | 9 (Viewer 1) |
+| Opening | Frame 0 (moving) | Spoken hook |
+|---|---|---|
+| result | Glove snaps into frame and stops an inch from the lens | Getting punched in the face makes you less scared of everything. |
+| question | Matteo in the chair, chips row up (bruised fighter photo + Seneca bust) | Why are fighters calm about things that scare everyone else? |
+| curiosity | Seneca bust full screen, push-in, cut to Matteo on "black and blue" | A Roman philosopher said you need to be beaten black and blue. |
 
 **Loop map:**
-1. Plato wasn't only a philosopher. He trained under a wrestler, and one ancient writer says he wrestled at the
-   Isthmian Games. (leaves: so what did a wrestler say about violence?)
-2. In the Republic he says: train only your body and you turn brutal, "like a wild beast, ready to do everything
-   by blows". (leaves: so should you stop training?)
-3. No. Train only your mind and you go soft. (leaves: so which one wins?)
-4. Neither. You need both mixed, and a fight gym does that without telling you. Your words: "It's like chess,
-   but higher pressure because you might get punched." (leaves: but why does that make you calmer outside?)
-5. Because people who never trained carry a question around: could I handle myself? You answered it, in rounds,
-   getting hit, losing some. (leaves: so who's starting the fights?)
-6. The guy who hasn't answered it yet. He's still trying to find out. (closes: fighters don't start fights
-   because they don't need to find out.)
+1. Before your first spar, you play it out in your head over and over. (leaves: is it ever as bad as that?)
+2. Almost never. Seneca wrote almost 2,000 years ago: "We suffer more often in imagination than in reality."
+   (leaves: so how do you turn the imagination off?)
+3. Same letter, he answers with a fighter: "no prizefighter can go with high spirits into the strife if he has
+   never been beaten black and blue." (leaves: so you need to get beaten up?)
+4. Not beaten up. Hit, in rounds you choose. Every round you survive proves your imagination wrong. (leaves:
+   does that stay in the gym?)
+5. No. The interview, the hard call, the conversation you've been avoiding: none of them can punch you.
+   (closes: getting punched makes you less scared of everything else.)
 
-**Close + CTA:** "Send this to the friend who thinks your sport makes you violent." then the lead-in, "And that's why..."
+**Close + CTA:** "Send this to someone who's scared to start." then "Because..."
+
+---
+
+## Ep. 5 If you avoid conflict, learn to fight (Aristotle)
+**Title card:** Should Everyone Who Hates Conflict Learn To FIGHT?
+Loop lead-in: "That's why |"
+
+| Opening | Frame 0 (moving) | Spoken hook |
+|---|---|---|
+| result | Matteo in the chair, points straight at the lens | If you avoid conflict, you should learn to fight. |
+| question | Someone getting talked over (staged, two people), cut to Matteo | Why do nice people get walked over? They never learned to fight. |
+| contrast | Sparring clip: a guy shells up, cut to him answering with a clean shot | You can't think your way into confidence. You have to get hit. |
+
+**Loop map:**
+1. Most people who avoid conflict think they're calm. Most of the time they're scared. (leaves: so what's the fix?)
+2. Aristotle said courage sits between two mistakes: "he who exceeds in fear" is a coward, and "the man who
+   exceeds in confidence is rash". (leaves: so how do you get to the middle?)
+3. Not by reading about it. His words: "we become brave by doing brave acts". (leaves: what's a brave act for
+   someone who avoids conflict?)
+4. A sparring round. Someone hits you, and you have to answer instead of backing off. Then again next week.
+   (leaves: does that change anything outside?)
+5. The next time someone talks over you, you've already been in worse. (closes: that's why people who avoid
+   conflict should learn to fight.)
+
+**Your example (one real moment):** {{a time training changed how you handled someone outside the gym, only if it happened}}
+
+**Close + CTA:** "Send this to the friend who never says no." then "That's why..."
 
 ---
 
 ## Edit notes (for the editor, not for filming)
-- **Title card** for the first 4 to 5 s: the on-screen hook, sentence case with the key word in CAPS, over the chest.
-- **Chips row** above the head (the editorial headroom rule already leaves room): 2 to 3 square pictures, swapped
-  every sentence, always one fight image next to one piece of old art. Public-domain museum art and our own fight
-  photos are clean to use.
-- **Full-screen cutaways** of 2 to 4 s on the most picturable phrase of each point, about one every 5 to 8 s.
-  Examples: "like a wild beast" for Plato, "sudden and unexpected" for Marcus, "black and blue" for Seneca.
-  Film and meme clips need the Original Content check before we use them (`viral-instagram-reels`).
-- **Captions** 2 to 3 words, small, low on the chest.
-- End on the lead-in so the reel loops into the hook.
+- **Title card** 0 to 5 s, sentence case, key word in CAPS, over the chest, same for all three openings.
+- **Chips row** above the head: 2 to 3 square pictures, swapped every sentence, one fight image next to one
+  piece of old art (business episodes: fight image next to an office or boardroom image). Public-domain museum
+  art and our own fight photos are clean to use.
+- **Full-screen cutaways** of 2 to 4 s on the most picturable phrase, about one every 5 to 8 s. Film, meme and
+  news clips need the Original Content check first (`viral-instagram-reels`).
+- **Captions** 2 to 3 words, small, low on the chest. End on the lead-in so the reel loops.
 
 ## Sources (checked 2026-12-13)
-- Aristotle, *Nicomachean Ethics* II.7 and III.7 (W. D. Ross): courage is the mean; "the man who exceeds in
-  confidence is rash, and he who exceeds in fear and falls short in confidence is a coward." II.1: "we become ...
-  brave by doing brave acts." classics.mit.edu/Aristotle/nicomachaen.2.ii.html, .3.iii.html
-- Marcus Aurelius, *Meditations* Book 7 (George Long): "The art of life is more like the wrestler's art than the
-  dancer's, in respect of this, that it should stand ready and firm to meet onsets which are sudden and
-  unexpected." classics.mit.edu/Antoninus/meditations.7.seven.html (section 61 by the usual numbering; that page
-  doesn't number its sections).
-- Seneca, *Moral Letters* 13 (Gummere): §2 "no prizefighter can go with high spirits into the strife if he has
-  never been beaten black and blue"; §4 "We suffer more often in imagination than in reality."
-  en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_13
-- Sun Tzu, *The Art of War* IV §15 (Lionel Giles): "the victorious strategist only seeks battle after the victory
-  has been won, whereas he who is destined to defeat first fights and afterwards looks for victory."
-  gutenberg.org/files/132/132-h/132-h.htm. Not used: "every battle is won before it is fought" (not found in
-  that translation).
 - Plato, *Republic* III (Jowett): "he is like a wild beast, ready to do everything by blows and nothing by
   counsel or policy"; too much music makes the gentle temper "enervated". gutenberg.org/files/1497/1497-h/1497-h.htm.
   Diogenes Laertius III.4 (Hicks): "he learnt gymnastics under Ariston, the Argive wrestler"; "Others again affirm
-  that he wrestled in the Isthmian Games" (from Dicaearchus).
-  en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_III
-- **Held back: Musashi** (60+ duels, then at 30 deciding he hadn't mastered strategy). Not verified: no text of
-  *The Book of Five Rings* could be reached. Not filmed until a translation is checked.
-- Dates said on camera are rounded down: Aristotle about 2,350 years ago, Marcus about 1,850, Seneca about
-  1,960, Plato's Republic about 2,400, Sun Tzu "over 2,000" (his date is uncertain).
+  that he wrestled in the Isthmian Games" (from Dicaearchus). en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_III
+- Marcus Aurelius, *Meditations* Book 7 (George Long): "The art of life is more like the wrestler's art than the
+  dancer's, in respect of this, that it should stand ready and firm to meet onsets which are sudden and
+  unexpected." classics.mit.edu/Antoninus/meditations.7.seven.html
+- Mark Zuckerberg, first jiu-jitsu tournament, 6 May 2023, Redwood City: gold (no-gi) and silver (gi), white belt.
+  https://www.cbsnews.com/news/mark-zuckerberg-wins-gold-silver-jiu-jitsu-competition ,
+  https://fortune.com/2023/05/09/mark-zuckerberg-jiu-jitsu-tournament-debut-wins-medals/
+- Sun Tzu, *The Art of War* IV §15 (Lionel Giles): "the victorious strategist only seeks battle after the victory
+  has been won, whereas he who is destined to defeat first fights and afterwards looks for victory."
+  gutenberg.org/files/132/132-h/132-h.htm. Not used: "every battle is won before it is fought" (not found).
+  "Business people have quoted it for decades": general knowledge, no number attached.
+- Seneca, *Moral Letters* 13 (Gummere): §2 "no prizefighter can go with high spirits into the strife if he has
+  never been beaten black and blue"; §4 "We suffer more often in imagination than in reality."
+  en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_13
+- Aristotle, *Nicomachean Ethics* (W. D. Ross): II.7 "the man who exceeds in confidence is rash, and he who
+  exceeds in fear and falls short in confidence is a coward"; II.1 "we become ... brave by doing brave acts".
+  classics.mit.edu/Aristotle/nicomachaen.2.ii.html
+- **Held back: Musashi** (60+ duels): Not verified, no text of *The Book of Five Rings* could be reached.
+- Dates on camera are rounded down: Sun Tzu and Seneca "2,000 years" (Seneca about 1,960; Sun Tzu's date is
+  uncertain, so say "over 2,000" only for him), Plato about 2,400.
