@@ -756,5 +756,76 @@
         "follows": null
       }
     ]
+  },
+  "start-here": {
+    "decided_at": "2026-12-13T04:53:05Z",
+    "winner": "2026-12-10-start-here-C",
+    "too_close": false,
+    "metrics_used": [
+      "hold",
+      "watch",
+      "reach",
+      "keep"
+    ],
+    "round": 1,
+    "variants": [
+      {
+        "id": "2026-12-10-start-here-C",
+        "variant": "C",
+        "hook": "\"Don't be scared of letting it burn.\"",
+        "opening": "story",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18137541919757672",
+        "permalink": "https://www.instagram.com/reel/Dg0pZeKCayB/",
+        "score": 0.966,
+        "views": 1710,
+        "reach": 1514,
+        "shares": 1,
+        "saves": 4,
+        "avg_watch_s": 17.7,
+        "skip_rate": 38.4,
+        "follows": null
+      },
+      {
+        "id": "2026-12-10-start-here-A",
+        "variant": "A",
+        "hook": "You'll probably never have a real fight.",
+        "opening": "reframe",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18104844974542870",
+        "permalink": "https://www.instagram.com/reel/Dg0fKuugVPQ/",
+        "score": 0.825,
+        "views": 1649,
+        "reach": 1442,
+        "shares": 1,
+        "saves": 5,
+        "avg_watch_s": 8.8,
+        "skip_rate": 43.2,
+        "follows": null
+      },
+      {
+        "id": "2026-12-10-start-here-B",
+        "variant": "B",
+        "hook": "Never going to fight? Then why get punched in the face every week?",
+        "opening": "question",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18122051546039458",
+        "permalink": "https://www.instagram.com/reel/Dg0HB4BsCd_/",
+        "score": 0.783,
+        "views": 1721,
+        "reach": 1485,
+        "shares": 1,
+        "saves": 3,
+        "avg_watch_s": 8.6,
+        "skip_rate": 41,
+        "follows": null
+      }
+    ]
   }
 }

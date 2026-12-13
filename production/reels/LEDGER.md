@@ -199,6 +199,9 @@ Sort by follows per 1k views when looking for what grows the account.
 | 2026-12-06 | loma-ep1 | J | 18124041931966543 | Why do good boxers look completely lost against Lomachenko? | talking head, question opening, full | own experience | trial | 1985 (0.76x) | ? | 5 | 19 | | **WINNER** | 64% past 3 s, 9.1 s watch, score 0.938 (auto verdict) |
 | 2026-12-06 | loma-ep1 | K | 18222360310359377 | Four opponents in a row quit on their stools against Lomachenko. Here's what he did to them. | talking head, result opening, full | own experience | trial | 1924 (0.74x) | ? | 2 | 17 | | no | 62% past 3 s, 10.2 s watch, score 0.924 (auto verdict) |
 | 2026-12-06 | loma-ep1 | M | 18173816008471056 | Why do good boxers look completely lost against Lomachenko? | talking head, question opening, short | own experience | trial | 2143 (0.82x) | ? | 0 | 6 | | no | 67% past 3 s, 8.5 s watch, score 0.826 (auto verdict) |
+| 2026-12-13 | start-here | C | 18137541919757672 | "Don't be scared of letting it burn." | talking head, story opening, full | own experience | trial | 1710 (0.65x) | ? | 1 | 4 | | **WINNER** | 62% past 3 s, 17.7 s watch, score 0.966 (auto verdict) |
+| 2026-12-13 | start-here | A | 18104844974542870 | You'll probably never have a real fight. | talking head, reframe opening, full | own experience | trial | 1649 (0.63x) | ? | 1 | 5 | | no | 57% past 3 s, 8.8 s watch, score 0.825 (auto verdict) |
+| 2026-12-13 | start-here | B | 18122051546039458 | Never going to fight? Then why get punched in the face every week? | talking head, question opening, full | own experience | trial | 1721 (0.66x) | ? | 1 | 3 | | no | 59% past 3 s, 8.6 s watch, score 0.783 (auto verdict) |
 
 ## Patterns so far
 - _Add a line whenever a test is decided. Keep it to what the numbers showed._
@@ -231,3 +234,4 @@ Sort by follows per 1k views when looking for what grows the account.
 - 2026-12-03 (auto, floyd-breakdown): question opening won over contrast, result.
 - 2026-12-04 (auto, inoue-breakdown): result opening won over question, contrast.
 - 2026-12-06 (auto, loma-ep1): question opening won (too close to call) over result, question.
+- 2026-12-13 (auto, start-here): story opening won over reframe, question.

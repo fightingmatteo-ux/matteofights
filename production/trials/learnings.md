@@ -1,14 +1,14 @@
 # What opens best: every hook test so far
 
-_Auto-written by tools/trials/trials.py after each verdict (10 tests). Placing: 100% = always first, 0% = always last. Talking points and new variants should lean on the top rows and keep testing the rest._
+_Auto-written by tools/trials/trials.py after each verdict (11 tests). Placing: 100% = always first, 0% = always last. Talking points and new variants should lean on the top rows and keep testing the rest._
 
 | Opening | Variants | Clear wins | Avg placing | Median past 3 s | Median avg watch |
 |---|---|---|---|---|---|
-| question | 10 | 3 | 60% | 63% | 10.25 s |
 | contrast | 10 | 4 | 57% | 60% | 12.65 s |
+| question | 11 | 3 | 55% | 61% | 9.1 s |
 | result | 6 | 2 | 50% | 58% | 11.649999999999999 s |
-| reframe | 2 | 0 | 38% | 54% | 9.2 s |
-| story | 4 | 0 | 25% | 59% | 12.0 s |
+| reframe | 3 | 0 | 42% | 57% | 8.8 s |
+| story | 5 | 1 | 40% | 61% | 12.4 s |
 | number | 2 | 0 | 25% | 52% | 11.95 s |
 
 ## Tests
@@ -23,3 +23,4 @@ _Auto-written by tools/trials/trials.py after each verdict (10 tests). Placing: 
 - 2026-12-03 floyd-breakdown: D question (1.0) > B contrast (0.806) > C result (0.53)
 - 2026-12-04 inoue-breakdown: C result (1.0) > B question (0.642) > A contrast (0.314)
 - 2026-12-06 loma-ep1: J question (0.938) > K result (0.924) > M question (0.826) (too close)
+- 2026-12-13 start-here: C story (0.966) > A reframe (0.825) > B question (0.783)
