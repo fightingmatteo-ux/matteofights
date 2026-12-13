@@ -80,7 +80,7 @@ shows it as a full system: chips for every sentence, full-screen cutaways for th
 - **Facts:** every quote and claim gets checked against the text before Matteo films it. Anything unchecked stays
   out of the reel.
 
-## Episode seeds (hooks for three openings each; quotes marked "check" are Not verified yet)
+## Episode seeds (first draft; the filmable versions are in `production/reels/FILM-2026-12-13-fighters-x-philosophy.md`)
 1. **Plato: does fighting make you violent?** (her topic, in his own words and story)
    - contrast: "Fighters are the least violent people in the room. Plato knew why."
    - question: "Does learning to fight make you more violent?"
