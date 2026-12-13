@@ -1,0 +1,19 @@
+language: en
+[   0.0-   5.0] The biggest misconception about combat sports is people tying it to violence outside of the gym.
+[   5.2-   9.2] Now what if I told you there was a story over two and a half thousand years old including Plato
+[   9.2-  14.8] that explains why having the skills of knowing how to fight actually makes you less likely to unprovoke.
+[  15.2-  19.8] So Plato was a wrestler and in the Republic he wrote something about people and violence
+[  19.8-  24.4] that heavily relates to combat sports. He says that if a person trains their body,
+[  24.7-  29.8] their entire life and nothing else, they become brutal. And they achieve everything they want
+[  29.8-  36.0] like a beast with violence and savagery. Not because they're strong, but because force is the only
+[  36.0-  40.8] tool they've got. So they reach for it in situations that they don't need to. And he says the opposite
+[  40.8-  47.2] person, all mind, nobody, goes soft, gentle, but nothing beneath it. And his conclusion is that
+[  47.2-  51.9] neither of these people are at peace. One is dangerous, one is frightened, but both are
+[  51.9-  55.8] incomplete. A lot of people who have never actively learnt to fight through combat sports
+[  55.8-  60.6] walk around with the unanswered question, could I handle myself? But the fighters who train combat
+[  60.6-  65.1] sports have already answered that question for themselves. They know they can handle themselves,
+[  65.2-  69.4] that they learn it through dealing with losses, they learn it through the hard sessions that
+[  69.4-  73.5] they didn't even want to show up to, which means they don't have to seek that gratification
+[  73.5-  79.2] from outside of the gym. People who are overly violent usually can't actually fight. It's
+[  79.2-  84.3] insecurity wearing a coat. And that sense of knowing you have the tools actually makes you
+[  84.3-  86.4] less inclined to use them, unprovoked.
