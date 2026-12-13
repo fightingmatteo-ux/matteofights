@@ -15,6 +15,9 @@ You run unattended in the "Talking points" workflow every Sunday. Turn this week
    him training, fight footage; text-only variants on the same shot compete, STATUS 13), at least 2 from the top
    rows of `production/trials/learnings.md`, 2 to 3 points
    he talks through freely, one real example from his fighting, a growth CTA.
+   The points are a **loop chain** (`production/trials/HOOK-RULES.md` "Keep a loop open after the hook"): each
+   answers the question the one before left and ends on a new one, written as `<point> (leaves: <question>)`; the
+   last point closes the last loop before the CTA.
 4. Add each: `python3 -P tools/edit/requests_cli.py tp-add "<title>" --hook "..." x3
    --point "..." --point "..." --source <outlier url> --why "<why it should work, with the outlier's numbers>"`.
 5. No commit needed: talking points live in D1 and show up on the dashboard (Studio).

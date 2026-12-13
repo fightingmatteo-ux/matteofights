@@ -48,6 +48,20 @@ hear it and you already have everything, so you swipe.
   30 to 40% skip but get kept (saves) badly; tactical "fight problem" lists (an opponent does X to you) are the
   balance.
 
+## Keep a loop open after the hook (Matteo 2026-12-13)
+
+The hook opens a question; the body has to keep one open to the end. Every point **answers the open question and
+leaves a new one** (what happened? why? did it work? what did he do then?), and the last story point closes the
+last loop before the CTA. A point that only adds information, with nothing left to find out, is where people
+leave: that is the "fix the body" case below. Reference: `content-bank/references/2026-12-09-seobros-open-loops.md`
+(@seo.bros: "My brother went missing" / "car at the airport" / "one-way ticket to Vegas" / "to marry a girl").
+
+- Write the points as a loop map: each point, then in brackets the question it leaves. No bracket: rewrite or cut.
+- Every loop opened gets closed. A mystery the reel never answers is bait and costs the next reel.
+- Never say the trick out loud ("see, you're still watching").
+- It fits the "but / so / because" rule in `CLAUDE.md`: each "but" or "so" is where a new loop opens.
+- Not measured on our skip data yet: once 10+ variants are written this way, compare avg watch with the rest.
+
 ## The hook is not the whole story
 
 - **J reused H's exact hook and frame 0:** skip 36% (fine), reach 1.7k vs 11k, shares 5 vs 108. Once skip is
