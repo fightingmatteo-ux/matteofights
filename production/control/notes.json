@@ -1,41 +1,5 @@
 [
   {
-    "id": "health-queue:lst-2026-10-30-not-a-beginner:failed-2026112219",
-    "text": "⚠️ lst-2026-10-30-not-a-beginner failed to post: GET https://graph.facebook.com/v23.0/530317382955170 -> 404: {\"title\":\"Not Found\",\"detail\":\"No audio asset found for the given ID\",\"status\":404}"
-  },
-  {
-    "id": "health-run:Listicle factory-2026112219",
-    "text": "⚠️ Workflow 'Listicle factory' failed: https://github.com/fightingmatteo-ux/matteofights/actions/runs/45054807964"
-  },
-  {
-    "id": "xp-0fb667b2",
-    "text": "📤 Threads: 6 SIGNS YOUR TRAINING PARTNERS HATE SPARRING YOU\nhttps://www.threads.com/@matteofights/post/DgDrY8XBZM3"
-  },
-  {
-    "id": "xp-358923a5",
-    "text": "📤 YouTube Shorts: 6 WAYS TO STOP FLINCHING WHEN YOU GET HIT\nhttps://youtube.com/shorts/MufQG6BYVK4"
-  },
-  {
-    "id": "xp-fc8b6145",
-    "text": "📤 YouTube Shorts: 6 WAYS TO DEAL WITH A HEAVIER OPPONENT\nhttps://youtube.com/shorts/tpz_S1VKNKg"
-  },
-  {
-    "id": "xp-d25028b9",
-    "text": "📤 Threads: 6 WAYS TO STOP FLINCHING WHEN YOU GET HIT\nhttps://www.threads.com/@matteofights/post/DgERJy3JZE4"
-  },
-  {
-    "id": "health-job:2026-11-20-origin-pin-A-20261120T152131:stuck-2026112307",
-    "text": "⚠️ Cloud render 2026-11-20-origin-pin-A-20261120T152131 has had no result for over 2 h."
-  },
-  {
-    "id": "health-job:2026-11-20-origin-pin-A-20261120T171805:stuck-2026112307",
-    "text": "⚠️ Cloud render 2026-11-20-origin-pin-A-20261120T171805 has had no result for over 2 h."
-  },
-  {
-    "id": "health-job:2026-11-20-origin-pin-B-20261120T152232:stuck-2026112307",
-    "text": "⚠️ Cloud render 2026-11-20-origin-pin-B-20261120T152232 has had no result for over 2 h."
-  },
-  {
     "id": "health-job:2026-11-20-origin-pin-B-20261120T171718:stuck-2026112307",
     "text": "⚠️ Cloud render 2026-11-20-origin-pin-B-20261120T171718 has had no result for over 2 h."
   },
@@ -802,5 +766,37 @@
   {
     "id": "trial-least-violent",
     "text": "🏆 Hook test done: least-violent (24 h, 3 variants)\n\nWinner: A, reframe opening\n\"Fighters are some of the least violent people you'll ever meet.\"\n56% stayed past 3 s, 11.1 s avg watch, 1,764 views (0.67x normal), 3 saves+shares per 1k\n\nThe others: B 100% stayed past 3 s, 0.0 s avg watch, 0 views; C 0% stayed past 3 s, 2.6 s avg watch, 1 views, 0 saves+shares per 1k\n\nRound 2 next: I re-cut A 5 ways, aimed at where people drop off, and queue them unapproved for your yes. Want the cuts to follow the exact drop-offs? In the next 4 h open the reel's Insights, look at the retention graph and send where it drops (a Studio revision note on 2026-12-11-least-violent-A, e.g. \"drops at 3 s and 12 s\", or a screenshot upload with the note \"retention 2026-12-11-least-violent-A\"). Don't share it to the grid yet. https://www.instagram.com/reel/Dg2r1SzTqA-/\n\nAcross all tests so far: contrast openings place best (57% avg placing, 4 clear wins in 10 variants)."
+  },
+  {
+    "id": "health-queue:lst-2026-10-30-not-a-beginner:failed-2026121514",
+    "text": "⚠️ lst-2026-10-30-not-a-beginner failed to post: GET https://graph.facebook.com/v23.0/530317382955170 -> 404: {\"title\":\"Not Found\",\"detail\":\"No audio asset found for the given ID\",\"status\":404}"
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-A-20261120T152131:stuck-2026121514",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-A-20261120T152131 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-A-20261120T171805:stuck-2026121514",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-A-20261120T171805 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-B-20261120T152232:stuck-2026121514",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-B-20261120T152232 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-B-20261120T171718:stuck-2026121514",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-B-20261120T171718 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-C-20261120T154222:stuck-2026121514",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T154222 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-C-20261120T170840:stuck-2026121514",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T170840 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-C-20261120T171912:stuck-2026121514",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T171912 has had no result for over 2 h."
   }
 ]
