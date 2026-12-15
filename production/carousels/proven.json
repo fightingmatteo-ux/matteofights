@@ -1,6 +1,6 @@
 {
   "note": "Proven hooks for carousels. Every carousel in posts.json needs hook_ref = a 'read' entry's code (other creators' outlier carousels, found weekly by tools/carousel/scout.py) or an 'own' id (our own reels that proved the hook on our audience). Adapt the pattern to Matteo's topic; never copy another creator's slides word for word.",
-  "updated": "2026-12-07T19:58Z",
+  "updated": "2026-12-15T02:15Z",
   "own": [
     {
       "id": "own-born-fighter",
@@ -2643,10 +2643,277 @@
       "hook": null,
       "pattern": null,
       "found": "2026-12-07"
+    },
+    {
+      "code": "Dg29AA7E6-m",
+      "user": "ringmagazine",
+      "followers": 1351777,
+      "permalink": "https://www.instagram.com/p/Dg29AA7E6-m/",
+      "posted": "2026-12-12T18:31:19+0000",
+      "likes": 32981,
+      "comments": 521,
+      "x_median": 2.4,
+      "caption_first_line": "THE TRILOGY ⁉️",
+      "slides": [
+        "production/carousels/proven/Dg29AA7E6-m/01.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-15"
+    },
+    {
+      "code": "Dg2k2xNiMOI",
+      "user": "ringmagazine",
+      "followers": 1351777,
+      "permalink": "https://www.instagram.com/p/Dg2k2xNiMOI/",
+      "posted": "2026-12-12T15:00:21+0000",
+      "likes": 31833,
+      "comments": 874,
+      "x_median": 2.39,
+      "caption_first_line": "UNDISPUTED AIM ❓",
+      "slides": [
+        "production/carousels/proven/Dg2k2xNiMOI/01.jpg",
+        "production/carousels/proven/Dg2k2xNiMOI/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-15"
+    },
+    {
+      "code": "Dg1ToJUEyZH",
+      "user": "ringmagazine",
+      "followers": 1351777,
+      "permalink": "https://www.instagram.com/p/Dg1ToJUEyZH/",
+      "posted": "2026-12-12T03:10:34+0000",
+      "likes": 32462,
+      "comments": 560,
+      "x_median": 2.37,
+      "caption_first_line": "HISTORY IS MADE 🙌",
+      "slides": [
+        "production/carousels/proven/Dg1ToJUEyZH/01.jpg",
+        "production/carousels/proven/Dg1ToJUEyZH/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-15"
+    },
+    {
+      "code": "Dg1RiSjG-Em",
+      "user": "ringmagazine",
+      "followers": 1351777,
+      "permalink": "https://www.instagram.com/p/Dg1RiSjG-Em/",
+      "posted": "2026-12-12T02:52:17+0000",
+      "likes": 27667,
+      "comments": 871,
+      "x_median": 2.1,
+      "caption_first_line": "AJ HAS DONE IT 👏",
+      "slides": [
+        "production/carousels/proven/Dg1RiSjG-Em/01.jpg",
+        "production/carousels/proven/Dg1RiSjG-Em/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-15"
+    },
+    {
+      "code": "Dg5eiUnICx2",
+      "user": "mmajunkie",
+      "followers": 1414872,
+      "permalink": "https://www.instagram.com/p/Dg5eiUnICx2/",
+      "posted": "2026-12-13T18:02:51+0000",
+      "likes": 14139,
+      "comments": 294,
+      "x_median": 2.68,
+      "caption_first_line": "Israel Adesanya thinks “the hype will be insane” for Ciryl Gane vs. Alex Pereira 2 – with history on the line #UFC335",
+      "slides": [
+        "production/carousels/proven/Dg5eiUnICx2/01.jpg",
+        "production/carousels/proven/Dg5eiUnICx2/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-15"
+    },
+    {
+      "code": "Dg4HUtyIJTO",
+      "user": "mmajunkie",
+      "followers": 1414872,
+      "permalink": "https://www.instagram.com/p/Dg4HUtyIJTO/",
+      "posted": "2026-12-13T05:20:46+0000",
+      "likes": 14648,
+      "comments": 389,
+      "x_median": 2.82,
+      "caption_first_line": "Max Holloway wants the BMF belt back and calls for a March showdown with Diego Lopes after #UFC335 👀",
+      "slides": [
+        "production/carousels/proven/Dg4HUtyIJTO/01.jpg",
+        "production/carousels/proven/Dg4HUtyIJTO/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-15"
+    },
+    {
+      "code": "Dgx7_Mwkqxx",
+      "user": "mmajunkie",
+      "followers": 1414872,
+      "permalink": "https://www.instagram.com/p/Dgx7_Mwkqxx/",
+      "posted": "2026-12-10T19:46:16+0000",
+      "likes": 14948,
+      "comments": 601,
+      "x_median": 2.98,
+      "caption_first_line": "James Krause, Darrick Minner, Jeff Molina & Isaac Dulgarian are facing charges of conspiracy tied to allegedly fixed UFC fights.",
+      "slides": [
+        "production/carousels/proven/Dgx7_Mwkqxx/01.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-15"
+    },
+    {
+      "code": "Dg4CrBqlFtP",
+      "user": "ufc",
+      "followers": 51169229,
+      "permalink": "https://www.instagram.com/p/Dg4CrBqlFtP/",
+      "posted": "2026-12-13T04:40:08+0000",
+      "likes": 351324,
+      "comments": 1534,
+      "x_median": 2.2,
+      "caption_first_line": "AN UNFORGETTABLE SEQUENCE",
+      "slides": [
+        "production/carousels/proven/Dg4CrBqlFtP/01.jpg",
+        "production/carousels/proven/Dg4CrBqlFtP/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-15"
+    },
+    {
+      "code": "Dg1J8QLkY3-",
+      "user": "ufc",
+      "followers": 51169229,
+      "permalink": "https://www.instagram.com/p/Dg1J8QLkY3-/",
+      "posted": "2026-12-12T01:45:55+0000",
+      "likes": 474983,
+      "comments": 1251,
+      "x_median": 2.96,
+      "caption_first_line": "Still with us",
+      "slides": [
+        "production/carousels/proven/Dg1J8QLkY3-/01.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-15"
+    },
+    {
+      "code": "Dg4SvOsAWOJ",
+      "user": "onechampionship",
+      "followers": 12742707,
+      "permalink": "https://www.instagram.com/p/Dg4SvOsAWOJ/",
+      "posted": "2026-12-13T07:00:31+0000",
+      "likes": 139812,
+      "comments": 462,
+      "x_median": 14.17,
+      "caption_first_line": "Throwback to when worlds collided 😳🥊 Muay Thai star Sinsamut got some rounds in with heavyweight boxing icon Tyson Fury! What did you make of this crossover? si",
+      "slides": [
+        "production/carousels/proven/Dg4SvOsAWOJ/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-15"
+    },
+    {
+      "code": "Dg10zsdjOQq",
+      "user": "onechampionship",
+      "followers": 12742707,
+      "permalink": "https://www.instagram.com/p/Dg10zsdjOQq/",
+      "posted": "2026-12-12T08:00:30+0000",
+      "likes": 21648,
+      "comments": 132,
+      "x_median": 2.21,
+      "caption_first_line": "Tunnel vision 🫡 Nico Carrillo gears up to defend the ONE Featherweight Muay Thai World Title against Nabil Anane on December 18 at The Inner Circle 43! Will he ",
+      "slides": [],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-15"
+    },
+    {
+      "code": "Dg1nFaWiCzo",
+      "user": "onechampionship",
+      "followers": 12742707,
+      "permalink": "https://www.instagram.com/p/Dg1nFaWiCzo/",
+      "posted": "2026-12-12T06:00:35+0000",
+      "likes": 249368,
+      "comments": 454,
+      "x_median": 25.17,
+      "caption_first_line": "These legs mean BUSINESS 🦵 Can Suablack bring the power against Jordan Estupinan at ONE Fight Night 50? suablack_sb",
+      "slides": [
+        "production/carousels/proven/Dg1nFaWiCzo/01.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-15"
+    },
+    {
+      "code": "DguU2Pln7iz",
+      "user": "evolvemma",
+      "followers": 158341,
+      "permalink": "https://www.instagram.com/p/DguU2Pln7iz/",
+      "posted": "2026-12-09T10:06:32+0000",
+      "likes": 2102,
+      "comments": 9,
+      "x_median": 7.12,
+      "caption_first_line": "Make them pay for kicking out of range. 🎯",
+      "slides": [],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-15"
+    },
+    {
+      "code": "Dgrwfs6n3Jd",
+      "user": "evolvemma",
+      "followers": 158341,
+      "permalink": "https://www.instagram.com/p/Dgrwfs6n3Jd/",
+      "posted": "2026-12-08T10:10:25+0000",
+      "likes": 611,
+      "comments": 2,
+      "x_median": 2.06,
+      "caption_first_line": "Make them think twice before lifting that leg. 🦵",
+      "slides": [],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-15"
+    },
+    {
+      "code": "Dg4zgupH-tM",
+      "user": "brezojr",
+      "followers": 110684,
+      "permalink": "https://www.instagram.com/p/Dg4zgupH-tM/",
+      "posted": "2026-12-13T11:46:53+0000",
+      "likes": 8743,
+      "comments": 70,
+      "x_median": 3.73,
+      "caption_first_line": "One day...",
+      "slides": [
+        "production/carousels/proven/Dg4zgupH-tM/01.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-15"
     }
   ],
-  "errors": [
-    "@ufc: Please reduce the amount of data you're asking for, then retry your request",
-    "@onechampionship: Please reduce the amount of data you're asking for, then retry your request"
-  ]
+  "errors": []
 }
