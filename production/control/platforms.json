@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-15T14:02:47Z",
+  "updated": "2026-12-16T08:40:05Z",
   "platforms": {
     "instagram": {
-      "followers": 2164,
+      "followers": 2165,
       "last_post": "2026-12-12T21:02:16Z",
       "failed": [],
       "next_slot": null,
@@ -10,7 +10,7 @@
       "plan_mix": "3 trial reels",
       "posted_7d": 6,
       "token_expires": "2026-12-13",
-      "warn": "Login expires in -2 days"
+      "warn": "Login expires in -3 days"
     },
     "facebook": {
       "followers": 1290,
@@ -19,7 +19,7 @@
       "last_post": "2026-11-30T00:36:38Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-16T00:30:00Z",
+      "next_slot": "2026-12-17T00:30:00Z",
       "plan_per_day": 1,
       "plan_mix": "1 reel (best Instagram reel at 72 h)",
       "posted_7d": 0,
@@ -32,7 +32,7 @@
       "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-15T15:00:00Z",
+      "next_slot": "2026-12-16T15:00:00Z",
       "plan_per_day": 0,
       "plan_mix": "3 reels + 3 written posts",
       "posted_7d": 0,
@@ -45,7 +45,7 @@
       "last_post": "2026-11-29T00:06:06Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-15T17:30:00Z",
+      "next_slot": "2026-12-16T17:30:00Z",
       "privacy": "public",
       "plan_per_day": 3,
       "plan_mix": "3 Shorts",
@@ -137,7 +137,7 @@
     },
     "2026-11-17-inoue-breakdown-C": {
       "instagram": {
-        "views": 1811,
+        "views": 1814,
         "likes": 61,
         "comments": 0,
         "shares": 5,
@@ -147,7 +147,7 @@
     },
     "2026-11-17-saenchai-ep1-A": {
       "instagram": {
-        "views": 3617,
+        "views": 3618,
         "likes": 152,
         "comments": 10,
         "shares": 18,
@@ -197,7 +197,7 @@
     },
     "2026-11-20-loma-3open-G": {
       "instagram": {
-        "views": 2209,
+        "views": 2210,
         "likes": 56,
         "comments": 1,
         "shares": 1,
@@ -207,17 +207,17 @@
     },
     "2026-11-20-loma-3open-H": {
       "instagram": {
-        "views": 15151,
-        "likes": 757,
+        "views": 15204,
+        "likes": 759,
         "comments": 3,
         "shares": 147,
-        "saves": 343,
+        "saves": 345,
         "url": "https://www.instagram.com/reel/DgYUoj6h9EP/"
       }
     },
     "2026-11-24-spotting-danger-A": {
       "instagram": {
-        "views": 6008,
+        "views": 6010,
         "likes": 65,
         "comments": 0,
         "shares": 6,
@@ -227,7 +227,7 @@
     },
     "2026-12-05-loma-ep1-J": {
       "instagram": {
-        "views": 2015,
+        "views": 2016,
         "likes": 46,
         "comments": 1,
         "shares": 5,
@@ -237,7 +237,7 @@
     },
     "2026-12-05-loma-ep1-K": {
       "instagram": {
-        "views": 1954,
+        "views": 1955,
         "likes": 60,
         "comments": 0,
         "shares": 2,
@@ -329,26 +329,6 @@
         "url": "https://www.facebook.com/reel/1167744109234554"
       }
     },
-    "lst-2026-11-10-best-were-worst": {
-      "instagram": {
-        "views": 526,
-        "likes": 7,
-        "comments": 0,
-        "shares": 1,
-        "saves": 2,
-        "url": "https://www.instagram.com/reel/DfkcxBskZXk/"
-      }
-    },
-    "lst-2026-11-10-better-without-more-sparring": {
-      "instagram": {
-        "views": 1539,
-        "likes": 28,
-        "comments": 0,
-        "shares": 19,
-        "saves": 16,
-        "url": "https://www.instagram.com/reel/DflafTBE-To/"
-      }
-    },
     "lst-2026-11-10-faster-kicks": {
       "instagram": {
         "views": 2554,
@@ -359,23 +339,9 @@
         "url": "https://www.instagram.com/reel/Df2GNO7CK-g/"
       }
     },
-    "lst-2026-11-10-stop-blinking": {
-      "instagram": {
-        "views": 3323,
-        "likes": 45,
-        "comments": 0,
-        "shares": 7,
-        "saves": 45,
-        "url": "https://www.instagram.com/reel/DflF3cuD3v-/"
-      },
-      "facebook": {
-        "views": 503,
-        "url": "https://www.facebook.com/reel/2158875318038158"
-      }
-    },
     "lst-2026-11-11-check-leg-kicks": {
       "instagram": {
-        "views": 2174,
+        "views": 2178,
         "likes": 22,
         "comments": 0,
         "shares": 0,
@@ -395,7 +361,7 @@
     },
     "lst-2026-11-11-new-guy-partner": {
       "instagram": {
-        "views": 2730,
+        "views": 2734,
         "likes": 38,
         "comments": 2,
         "shares": 2,
@@ -651,7 +617,7 @@
     },
     "lst-2026-11-17-steal-from-loma": {
       "instagram": {
-        "views": 2402,
+        "views": 2407,
         "likes": 36,
         "comments": 2,
         "shares": 20,
@@ -661,11 +627,11 @@
     },
     "lst-2026-11-18-calm-when-panic": {
       "instagram": {
-        "views": 2753,
+        "views": 2754,
         "likes": 20,
         "comments": 0,
         "shares": 0,
-        "saves": 4,
+        "saves": 5,
         "url": "https://www.instagram.com/reel/Df5sN7goDmw/"
       }
     },
@@ -701,7 +667,7 @@
     },
     "lst-2026-11-19-hate-sparring-you": {
       "instagram": {
-        "views": 7907,
+        "views": 7996,
         "likes": 51,
         "comments": 0,
         "shares": 1,
@@ -867,7 +833,7 @@
     },
     "lst-2026-11-23-land-left-hook": {
       "instagram": {
-        "views": 763,
+        "views": 764,
         "likes": 2,
         "comments": 0,
         "shares": 0,
@@ -1229,6 +1195,12 @@
       "facebook": {
         "views": 441,
         "url": "https://www.facebook.com/reel/1129559189787345"
+      }
+    },
+    "lst-2026-11-10-stop-blinking": {
+      "facebook": {
+        "views": 503,
+        "url": "https://www.facebook.com/reel/2158875318038158"
       }
     }
   },
