@@ -7073,10 +7073,14 @@
       "edit_style": "approved cut: layered look",
       "hold_if_hot": true,
       "approved": true,
-      "status": "queued",
+      "status": "posted",
       "not_before": "2026-12-17T16:00:00Z",
       "slot_note": "edit-style test, same hook, same day: 2026-12-17 11:00 NY (moved up: Matteo wants the next optimal slot); hold_if_hot",
-      "approved_note": "Matteo: yes in chat 2026-12-17 ('I really like that... schedule it already. You can post it as a trial reel.')"
+      "approved_note": "Matteo: yes in chat 2026-12-17 ('I really like that... schedule it already. You can post it as a trial reel.')",
+      "posting_since": "2026-12-17T17:36:14Z",
+      "media_id": "18142201144633780",
+      "permalink": "https://www.instagram.com/reel/DhDuro6hUVU/",
+      "posted_at": "2026-12-17T17:36:57Z"
     },
     {
       "id": "2026-12-17-loma-recut-C",
