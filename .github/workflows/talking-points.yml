@@ -20,5 +20,6 @@ jobs:
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ github.token }}
+          allowed_bots: "github-actions[bot]"   # the worker re-dispatches itself for the next item (bot actor)
           prompt: "Read tools/edit/TALKING-POINTS.md and do exactly what it says."
           claude_args: "--model sonnet --max-turns 60 --allowedTools Bash,Read,Glob,Grep,Skill"
