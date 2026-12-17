@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-17T13:19:45Z",
+  "updated": "2026-12-17T22:12:45Z",
   "platforms": {
     "instagram": {
-      "followers": 2164,
-      "last_post": "2026-12-12T21:02:16Z",
+      "followers": 2169,
+      "last_post": "2026-12-17T21:01:49Z",
       "failed": [],
-      "next_slot": null,
+      "next_slot": "2026-12-18T20:00:00Z",
       "plan_per_day": 3,
       "plan_mix": "3 trial reels",
-      "posted_7d": 6,
+      "posted_7d": 8,
       "token_expires": "2026-12-13",
       "warn": "Login expires in -4 days"
     },
     "facebook": {
-      "followers": 1290,
+      "followers": 1291,
       "insights": false,
       "enabled": true,
       "last_post": "2026-11-30T00:36:38Z",
@@ -32,7 +32,7 @@
       "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-17T15:00:00Z",
+      "next_slot": "2026-12-18T02:00:00Z",
       "plan_per_day": 0,
       "plan_mix": "3 reels + 3 written posts",
       "posted_7d": 0,
@@ -45,7 +45,7 @@
       "last_post": "2026-11-29T00:06:06Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-17T17:30:00Z",
+      "next_slot": "2026-12-18T00:00:00Z",
       "privacy": "public",
       "plan_per_day": 3,
       "plan_mix": "3 Shorts",
@@ -137,7 +137,7 @@
     },
     "2026-11-17-inoue-breakdown-C": {
       "instagram": {
-        "views": 1819,
+        "views": 1820,
         "likes": 61,
         "comments": 0,
         "shares": 5,
@@ -207,17 +207,17 @@
     },
     "2026-11-20-loma-3open-H": {
       "instagram": {
-        "views": 15302,
-        "likes": 766,
+        "views": 15315,
+        "likes": 767,
         "comments": 3,
-        "shares": 147,
+        "shares": 148,
         "saves": 349,
         "url": "https://www.instagram.com/reel/DgYUoj6h9EP/"
       }
     },
     "2026-11-24-spotting-danger-A": {
       "instagram": {
-        "views": 6012,
+        "views": 6013,
         "likes": 65,
         "comments": 0,
         "shares": 6,
@@ -315,6 +315,26 @@
         "url": "https://www.instagram.com/reel/Dg3OM9vBzH6/"
       }
     },
+    "2026-12-17-loma-recut-N": {
+      "instagram": {
+        "views": 1340,
+        "likes": 33,
+        "comments": 0,
+        "shares": 0,
+        "saves": 15,
+        "url": "https://www.instagram.com/reel/DhEGIREtAl-/"
+      }
+    },
+    "2026-12-17-loma-recut-R": {
+      "instagram": {
+        "views": 4651,
+        "likes": 152,
+        "comments": 4,
+        "shares": 29,
+        "saves": 71,
+        "url": "https://www.instagram.com/reel/DhDuro6hUVU/"
+      }
+    },
     "lst-2026-11-09-train-for-fun": {
       "instagram": {
         "views": 3965,
@@ -347,26 +367,6 @@
         "shares": 4,
         "saves": 3,
         "url": "https://www.instagram.com/reel/Df4rGHDjDUD/"
-      }
-    },
-    "lst-2026-11-12-after-hard-sparring": {
-      "instagram": {
-        "views": 2658,
-        "likes": 16,
-        "comments": 0,
-        "shares": 1,
-        "saves": 8,
-        "url": "https://www.instagram.com/reel/DfpmQrQj-Gv/"
-      }
-    },
-    "lst-2026-11-12-better-bag-session": {
-      "instagram": {
-        "views": 2572,
-        "likes": 39,
-        "comments": 4,
-        "shares": 1,
-        "saves": 11,
-        "url": "https://www.instagram.com/reel/DfpOzoFjm3O/"
       }
     },
     "lst-2026-11-12-good-gym": {
@@ -493,7 +493,7 @@
     },
     "lst-2026-11-15-combo-finally-lands": {
       "instagram": {
-        "views": 2852,
+        "views": 2853,
         "likes": 32,
         "comments": 0,
         "shares": 0,
@@ -587,8 +587,8 @@
     },
     "lst-2026-11-17-steal-from-loma": {
       "instagram": {
-        "views": 2411,
-        "likes": 36,
+        "views": 2413,
+        "likes": 37,
         "comments": 2,
         "shares": 20,
         "saves": 33,
@@ -627,7 +627,7 @@
     },
     "lst-2026-11-19-before-hard-sparring": {
       "instagram": {
-        "views": 3312,
+        "views": 3313,
         "likes": 19,
         "comments": 0,
         "shares": 7,
@@ -637,11 +637,11 @@
     },
     "lst-2026-11-19-hate-sparring-you": {
       "instagram": {
-        "views": 8083,
-        "likes": 51,
+        "views": 8222,
+        "likes": 52,
         "comments": 0,
         "shares": 1,
-        "saves": 9,
+        "saves": 10,
         "url": "https://www.instagram.com/reel/Df8RBlSmu9T/"
       },
       "facebook": {
@@ -901,7 +901,7 @@
     },
     "lst-2026-11-25-make-them-miss": {
       "instagram": {
-        "views": 2632,
+        "views": 2633,
         "likes": 14,
         "comments": 0,
         "shares": 13,
@@ -1151,7 +1151,7 @@
     },
     "lst-2026-11-07-partners-respect": {
       "facebook": {
-        "views": 1164,
+        "views": 1165,
         "url": "https://www.facebook.com/reel/1120941474264537"
       }
     },
@@ -1174,7 +1174,28 @@
       }
     }
   },
-  "inbox": [],
+  "inbox": [
+    {
+      "platform": "instagram",
+      "id": "18121610195021246",
+      "who": null,
+      "text": "Ricardo Lopez",
+      "at": "2026-12-17T20:57:37+0000",
+      "on": "Why do good boxers look completely lost against Lomachenko?",
+      "url": "https://www.instagram.com/reel/DhDuro6hUVU/",
+      "answered": false
+    },
+    {
+      "platform": "instagram",
+      "id": "17999727969099337",
+      "who": null,
+      "text": "PLAN🫥",
+      "at": "2026-12-17T18:30:12+0000",
+      "on": "Why do good boxers look completely lost against Lomachenko?",
+      "url": "https://www.instagram.com/reel/DhDuro6hUVU/",
+      "answered": false
+    }
+  ],
   "threads_written": {},
   "warned": [
     "instagram:2026-12-13",
