@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:10:37Z",
+  "updated": "2026-12-17T06:00:36Z",
   "platforms": {
     "instagram": {
       "followers": 2165,
@@ -10,7 +10,7 @@
       "plan_mix": "3 trial reels",
       "posted_7d": 6,
       "token_expires": "2026-12-13",
-      "warn": "Login expires in -3 days"
+      "warn": "Login expires in -4 days"
     },
     "facebook": {
       "followers": 1290,
@@ -19,7 +19,7 @@
       "last_post": "2026-11-30T00:36:38Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-17T00:30:00Z",
+      "next_slot": "2026-12-18T00:30:00Z",
       "plan_per_day": 1,
       "plan_mix": "1 reel (best Instagram reel at 72 h)",
       "posted_7d": 0,
@@ -32,7 +32,7 @@
       "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-17T02:00:00Z",
+      "next_slot": "2026-12-17T15:00:00Z",
       "plan_per_day": 0,
       "plan_mix": "3 reels + 3 written posts",
       "posted_7d": 0,
@@ -45,7 +45,7 @@
       "last_post": "2026-11-29T00:06:06Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-17T00:00:00Z",
+      "next_slot": "2026-12-17T17:30:00Z",
       "privacy": "public",
       "plan_per_day": 3,
       "plan_mix": "3 Shorts",
@@ -137,7 +137,7 @@
     },
     "2026-11-17-inoue-breakdown-C": {
       "instagram": {
-        "views": 1816,
+        "views": 1819,
         "likes": 61,
         "comments": 0,
         "shares": 5,
@@ -207,11 +207,11 @@
     },
     "2026-11-20-loma-3open-H": {
       "instagram": {
-        "views": 15264,
-        "likes": 762,
+        "views": 15292,
+        "likes": 764,
         "comments": 3,
         "shares": 147,
-        "saves": 346,
+        "saves": 347,
         "url": "https://www.instagram.com/reel/DgYUoj6h9EP/"
       }
     },
@@ -337,26 +337,6 @@
         "shares": 3,
         "saves": 13,
         "url": "https://www.instagram.com/reel/Df2GNO7CK-g/"
-      }
-    },
-    "lst-2026-11-11-check-leg-kicks": {
-      "instagram": {
-        "views": 2178,
-        "likes": 22,
-        "comments": 0,
-        "shares": 0,
-        "saves": 6,
-        "url": "https://www.instagram.com/reel/Dfn_Qh0DUzY/"
-      }
-    },
-    "lst-2026-11-11-cut-off-ring": {
-      "instagram": {
-        "views": 2225,
-        "likes": 22,
-        "comments": 0,
-        "shares": 0,
-        "saves": 13,
-        "url": "https://www.instagram.com/reel/DfnqrOTE55T/"
       }
     },
     "lst-2026-11-11-stays-after-class": {
@@ -607,7 +587,7 @@
     },
     "lst-2026-11-17-steal-from-loma": {
       "instagram": {
-        "views": 2408,
+        "views": 2411,
         "likes": 36,
         "comments": 2,
         "shares": 20,
@@ -657,7 +637,7 @@
     },
     "lst-2026-11-19-hate-sparring-you": {
       "instagram": {
-        "views": 8010,
+        "views": 8032,
         "likes": 51,
         "comments": 0,
         "shares": 1,
@@ -711,7 +691,7 @@
     },
     "lst-2026-11-20-shorter-rusher": {
       "instagram": {
-        "views": 2679,
+        "views": 2680,
         "likes": 34,
         "comments": 0,
         "shares": 3,
@@ -1135,7 +1115,7 @@
     },
     "lst-2026-11-01-pressure-fighter": {
       "facebook": {
-        "views": 402,
+        "views": 404,
         "url": "https://www.facebook.com/reel/2202975694437373"
       }
     },
