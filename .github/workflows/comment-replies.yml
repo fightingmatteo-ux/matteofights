@@ -5,6 +5,8 @@
 # Cost guards (Matteo 2026-11-01: "make sure none of my cards get charged"): webhook starts only while the repo is
 # public (unlimited free Actions minutes); Haiku, one call per run, max 60 comments; if the subscription limit is hit
 # the run posts nothing and records nothing (those comments get answered later). Kill switch: repo variable AUTO_REPLY=off.
+# Also the catch-up for the auto-DM webhook (PLAN / PROTOCOL / "any comment" reels): comments it left unanswered are sent
+# to it again, max 3 times each (comment_replies.py docstring). No AI, no Instagram writes from here.
 # Runnable on the Modal backup (no `uses:` actions besides checkout/setup-node).
 name: Comment replies
 on:
@@ -63,12 +65,20 @@ jobs:
         if: steps.c.outputs.n != '0'
         run: |
           python3 -P tools/instagram/comment_replies.py post work/pending.json work/replies.txt
+      - name: Remember (replies posted, comments sent to the auto-DM webhook again)
+        if: always()
+        run: |
           git config user.name "comment-replies[bot]"
           git config user.email "control@users.noreply.github.com"
-          git add production/state/ig_reply.json 2>/dev/null || true
+          for f in production/state/ig_reply.json production/state/ig_dm_retry.json; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet || { git commit -qm "comment replies: $(date -u +%FT%H:%MZ)"; git pull -q --rebase --autostash; git push -q; }
       - name: Comments that came in while this ran
         if: inputs.source == 'webhook' && env.AUTO_REPLY != 'off' && env.REPO_PRIVATE != 'true'
         env:
           STARTED: ${{ steps.c.outputs.started }}
         run: python3 -P tools/instagram/comment_replies.py again "$STARTED"
+      - name: Auto-DM webhook refused the catch-up
+        if: steps.c.outputs.dm_refused == '1'
+        run: |
+          echo "::error::The auto-DM webhook (matteo-signup.pages.dev/api/ig-webhook) refused comments sent to it again. Those commenters have no plan and no reply. If the Pages secret IG_APP_SECRET is set, the catch-up needs it too."
+          exit 1
