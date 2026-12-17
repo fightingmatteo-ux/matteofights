@@ -1,9 +1,5 @@
 [
   {
-    "id": "xp-2a73fa94",
-    "text": "📤 YouTube Shorts: 6 WAYS TO CLOSE THE DISTANCE WITHOUT GETTING HIT\nhttps://youtube.com/shorts/7iQwyHuv-xE"
-  },
-  {
     "id": "health-queue:lst-2026-10-30-not-a-beginner:failed-2026112400",
     "text": "⚠️ lst-2026-10-30-not-a-beginner failed to post: GET https://graph.facebook.com/v23.0/530317382955170 -> 404: {\"title\":\"Not Found\",\"detail\":\"No audio asset found for the given ID\",\"status\":404}"
   },
@@ -798,5 +794,9 @@
   {
     "id": "health-job:2026-11-20-origin-pin-C-20261120T171912:stuck-2026121621",
     "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T171912 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-12-17-loma-recut-R-20261217T121912:failed-2026121713",
+    "text": "⚠️ Cloud render 2026-12-17-loma-recut-R-20261217T121912 failed: bash make.sh R exited 1\nCUTAWAY NOT SDR: assets/broll/b_board.mp4 is tagged 'unknown'. Tone-map it and tag bt709 (work/precut.sh, the kick clip shows how).\n"
   }
 ]
