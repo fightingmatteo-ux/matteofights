@@ -1,0 +1,55 @@
+{
+ "src": "../../../media/loma-breakdown-src/raw.mp4",
+ "words": "work/words.json",
+ "speed": 1.0,
+ "takes": {
+  "hook": [
+   52.45,
+   57.6
+  ],
+  "side": [
+   101.08,
+   109.3
+  ],
+  "stools": [
+   171.26,
+   175.5
+  ],
+  "pivot": [
+   [
+    162.98,
+    165.95
+   ],
+   [
+    166.35,
+    171.24
+   ]
+  ],
+  "takeaway": [
+   148.6,
+   153.94
+  ],
+  "ask": [
+   183.38,
+   190.86
+  ]
+ },
+ "variants": {
+  "R": [
+   "hook",
+   "side",
+   "stools",
+   "pivot",
+   "takeaway",
+   "ask"
+  ]
+ },
+ "why": {
+  "base": "a recut of 2026-11-20-loma-3open H (12.7k views at 24 h, 292 saves, 108 shares, 2 comments). Same raw take, no new filming",
+  "order": "two reviewers (retention; comments and sends) read the plan before the build, 2026-12-17. Both: one spoken ask, at the end, after the last loop is closed (open-loops rule 4; on H half of who was left swiped when the ask started). Retention: 'Two' leaves no question open and the curve steps down where it starts, so it is out; 'Four guys in a row quit on their stools' moves up as the mid-reel hook; the pivot (the literal answer to the hook) lands at about 17 s instead of 26 s",
+  "numbers": "'One,' and 'Three,' are trimmed (quiet points at 101.08 and 162.98): with 'Two' gone they count nothing, and spoken numbers tell people how much is left (loma-ep1 REEL.md)",
+  "new lines": "takeaway 'So if your feet ever feel stuck, stop drilling punches, drill your steps after your punches' (the line people send), 'Here's how to train it at home, Monday to Friday' (the reason for the ask), and the ask as he filmed it, uncut: H had cut the plan out of it",
+  "eyes": "work/gaze_raw.json (tools/editor/gaze.py) + face sheets read by eye. His face is on screen only on: 'guys in a row quit on their stools against', 'The pivot. He lands,', 'stop drilling punches, drill your steps after your punches', 'Here's how to train it at home, Monday to Friday', 'plan for this one and the most asked for fighter'. build.py fails if a frame of face falls outside the on-lens map",
+  "round 1": "four reviewers on the first render (2026-12-17). Taken: 'Here's how to train it at home, Monday to Friday' is out (it opened a loop only the ask closed, open-loops rule 4, and signalled the end 3 s early); 0.4 s of the 1.1 s pause after 'front foot' is out (silence over a frozen frame). Not taken: trimming the pause between 'punches,' and 'drill' (a jump cut on his face)."
+ }
+}

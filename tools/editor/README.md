@@ -37,6 +37,13 @@ transcript. The 4 GB original is read twice on the PC (audio, then the cut) and 
 the two sample regions for another set. `apply_grade.py` writes the combined `.cube` that `apply_edit.py --cube` takes.
 Never put a look LUT on top. Never commit the DJI LUT (or a cube baked from it) to a public repo; ship graded video only.
 
+## Eye contact (built 2026-12-17)
+`gaze.py <clip> <gaze.json>` scans a take with MediaPipe and marks every frame as on the lens or reading (he reads from a
+phone under the lens). The edit shows his face only inside the on-lens stretches (worked example:
+`production/reels/2026-12-17-loma-recut/build.py`, which refuses to build otherwise), and `gaze.py <render> <out> --check`
+is the last gate on the finished file. Thresholds were set by eye on the Lomachenko take: check them on a face sheet for a
+new camera position. Needs `pip install mediapipe` and, in a cloud session, `apt-get install -y libegl1 libgles2`.
+
 ## Not built yet
 Keyword display text (e.g. ANYWAYS shown as ANYWAY) and b-roll cutaways are not editor fields: `work/reel.json` takes
 `show` and `broll` by hand. Wave-form view, a render button in the cockpit, and reading the preview from R2 are next.
