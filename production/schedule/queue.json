@@ -7123,10 +7123,14 @@
       "opening": "question",
       "edit_style": "footage never stops (no black pages)",
       "approved": true,
-      "status": "queued",
+      "status": "posted",
       "not_before": "2026-12-17T21:00:00Z",
       "slot_note": "Thu 17 Dec 16:00 NY = Fri 04:00 Samui. Matteo 12-17: 'ignore the rule for the first reel and go ahead and post N tonight at 4:00 am', so no hold_if_hot on this one",
-      "approved_note": "Matteo: yes in chat 2026-12-17 ('I want everything to start going out as trials in the next optimal time slot'), after the C/N/D previews were sent"
+      "approved_note": "Matteo: yes in chat 2026-12-17 ('I want everything to start going out as trials in the next optimal time slot'), after the C/N/D previews were sent",
+      "posting_since": "2026-12-17T21:01:07Z",
+      "media_id": "17975083329197860",
+      "permalink": "https://www.instagram.com/reel/DhEGIREtAl-/",
+      "posted_at": "2026-12-17T21:01:49Z"
     },
     {
       "id": "2026-12-17-loma-recut-D",
