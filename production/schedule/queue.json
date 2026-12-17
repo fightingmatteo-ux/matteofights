@@ -7074,8 +7074,8 @@
       "hold_if_hot": true,
       "approved": true,
       "status": "queued",
-      "not_before": "2026-12-18T16:00:00Z",
-      "slot_note": "edit-style test, same hook, same day: 2026-12-18 11:00 NY; hold_if_hot",
+      "not_before": "2026-12-17T16:00:00Z",
+      "slot_note": "edit-style test, same hook, same day: 2026-12-17 11:00 NY (moved up: Matteo wants the next optimal slot); hold_if_hot",
       "approved_note": "Matteo: yes in chat 2026-12-17 ('I really like that... schedule it already. You can post it as a trial reel.')"
     },
     {
@@ -7095,10 +7095,11 @@
       "opening": "question",
       "edit_style": "big captions",
       "hold_if_hot": true,
-      "approved": false,
+      "approved": true,
       "status": "queued",
-      "not_before": "2026-12-18T17:30:00Z",
-      "slot_note": "edit-style test, same hook, same day: 2026-12-18 12:30 NY; hold_if_hot"
+      "not_before": "2026-12-17T17:30:00Z",
+      "slot_note": "edit-style test, same hook, same day: 2026-12-17 12:30 NY (moved up: Matteo wants the next optimal slot); hold_if_hot",
+      "approved_note": "Matteo: yes in chat 2026-12-17 ('I want everything to start going out as trials in the next optimal time slot'), after the C/N/D previews were sent"
     },
     {
       "id": "2026-12-17-loma-recut-N",
@@ -7117,10 +7118,11 @@
       "opening": "question",
       "edit_style": "footage never stops (no black pages)",
       "hold_if_hot": true,
-      "approved": false,
+      "approved": true,
       "status": "queued",
-      "not_before": "2026-12-18T19:30:00Z",
-      "slot_note": "edit-style test, same hook, same day: 2026-12-18 14:30 NY; hold_if_hot"
+      "not_before": "2026-12-17T19:30:00Z",
+      "slot_note": "edit-style test, same hook, same day: 2026-12-17 14:30 NY (moved up: Matteo wants the next optimal slot); hold_if_hot",
+      "approved_note": "Matteo: yes in chat 2026-12-17 ('I want everything to start going out as trials in the next optimal time slot'), after the C/N/D previews were sent"
     },
     {
       "id": "2026-12-17-loma-recut-D",
@@ -7139,10 +7141,11 @@
       "opening": "question",
       "edit_style": "drawings from frame 0",
       "hold_if_hot": true,
-      "approved": false,
+      "approved": true,
       "status": "queued",
-      "not_before": "2026-12-18T21:00:00Z",
-      "slot_note": "edit-style test, same hook, same day: 2026-12-18 16:00 NY; hold_if_hot"
+      "not_before": "2026-12-17T21:00:00Z",
+      "slot_note": "edit-style test, same hook, same day: 2026-12-17 16:00 NY (moved up: Matteo wants the next optimal slot); hold_if_hot",
+      "approved_note": "Matteo: yes in chat 2026-12-17 ('I want everything to start going out as trials in the next optimal time slot'), after the C/N/D previews were sent"
     }
   ]
 }
