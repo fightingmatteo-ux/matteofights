@@ -56,7 +56,12 @@ if [ -x .venv/bin/python ]; then PY=.venv/bin/python; else
 [ -f assets/broll/still_lost.jpg ] || ffmpeg -v error -y -i assets/broll/b_lost.mp4 -frames:v 1 -q:v 2 assets/broll/still_lost.jpg
 R=../../../media/loma-breakdown-src
 if [ ! -e assets/media/aroll_R.mp4 ]; then
-  [ -f "$R/raw.mp4" ] || bash ../../editing/reel-kit/scripts/prep_footage.sh "$R/drive.mp4" "$R/raw.mp4"
+  # the same chain as reel-kit/scripts/prep_footage.sh (the source is SDR, tv range: no tone-map), at a fast preset: the slow one
+  # takes most of an hour on a 4-core runner, and assemble.py re-encodes every second of it again anyway
+  [ -f "$R/raw.mp4" ] || ffmpeg -v error -y -i "$R/drive.mp4" -map 0:v:0 -map 0:a:0 \
+    -vf "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,format=yuv420p" \
+    -color_primaries bt709 -color_trc bt709 -colorspace bt709 -color_range tv -c:v libx264 -preset veryfast -crf 14 -g 15 \
+    -af "highpass=f=70" -ar 48000 -c:a aac -b:a 192k -movflags +faststart "$R/raw.mp4"
   python3 -P ../../editing/reel-kit/scripts/assemble.py work/takes.json R
 fi
 if [ ! -e assets/media/fg_R_full.webm ]; then

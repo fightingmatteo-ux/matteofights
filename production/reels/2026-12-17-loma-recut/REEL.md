@@ -53,6 +53,30 @@ their words up on their first frame, and one stray frame of another fight at the
 | 34.4 | I'll send you the plan for this one and the most asked for fighter | **his face, on the lens.** FREE. behind his head, "the plan, in your DMs.", the plan's five days |
 | 36.5 | gets the next episode. | end card over the hook's first frame, held: the replay starts from the same picture |
 
+## Edit-style variants (trial set `loma-recut`)
+
+Matteo, 2026-12-17, after R: "I really like that... create some variations as well" and then "I didn't want you to build
+variations with different hooks. I just meant different editing styles to test. And the retention" (with H's retention
+graph: half the viewers gone by about 6 s, a second step down when the ask starts, `work/source/`, not in git). He picked
+three styles from four offered (the fourth, clean and minimal, was not picked). Same take, hook, words, footage and sound.
+
+| | Style | What changes against R | Tests |
+|---|---|---|---|
+| R | layered (approved) | | |
+| C | big captions | two or three words at a time, Geist 800 capitals with an outline, the word being said lit red, small punch-ins on his face; no serif lines, nothing behind his head, no strike-throughs, no day tiles | whether louder captions hold the first 6 s |
+| N | footage never stops | the "why?" page sits on Lomachenko v Marriaga (one of the four who quit on the stool), the vote page on the overhead Pedraza shot running on, both darkened | the step down when the ask starts |
+| D | drawings from frame 0 | a red ring on Lomachenko's front shoe and "WATCH HIS FRONT FOOT" on the first frame; the ring follows the shoe (tracked in that shot, `work/track_hook_shoe.py`) and leaves at 0.77 s, when Pedraza's leg hides it | whether showing the analysis at once keeps people |
+
+D was offered with arrows on the side step as well. The two side-step clips follow him tightly and his feet sit under
+Instagram's buttons, so an arrow there could not be placed exactly: left out.
+
+Two other openings he filmed ("Most people drill punches. Lomachenko drilled his feet." and "Four opponents in a row quit on
+their stools against Lomachenko. Here's what he did to them.") were assembled and dropped when he said styles, not hooks.
+
+Renders: `make.sh` on the cloud render machine (the "Submit render" workflow, run on this branch), after `work/precut.sh`
+has rebuilt the clips, the a-roll and the cut-out from the media release. Outputs `media/<slug>/<slug>-<V>.mp4` and
+`-phone.mp4` with the final sound, copied to the media release and R2.
+
 ## The board (the drawings on the fight footage)
 
 `work/build_board.py`. The shot is `yt-loma-angles-footwork.mp4` 182.60 to 185.02 s, the same moment as the hook, in
