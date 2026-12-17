@@ -90,6 +90,8 @@ task needs it. Open items: [STATUS.md](STATUS.md) (read at session start, update
   audience; the hold guard's window is the same 14:30 to 19:30. Every variant gets its own caption file, different from the
   first line to the hashtags ("so the algo doesn't put us in 0 view jail"); it still carries the phrases the DM bot matches
   (`docs/plans/plans.json`). The post queue fails an item whose caption repeats, word for word, one posted in the last 30 days.
+  Re-edits of one reel that keep its hook (edit-style tests such as `loma-recut`) go out one a day, never several on
+  one day ("not spam them all too close together, if not they'll all get nerfed").
 - **What wins:** identity and contrast beat instruction. Best ever: `6 SIGNS YOU WERE BORN TO BE A FIGHTER`
   (331k, caption opens `Some people train for fun.`); #2 `8 WAYS TO FIGHT LIKE A KILLER WITHOUT SPARRING 5X/WEEK`
   (161k). Barrier-removal (`You don't need X`) is spent. Reels win; carousels are unproven, retested only with

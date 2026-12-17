@@ -7101,8 +7101,8 @@
       "hold_if_hot": true,
       "approved": true,
       "status": "queued",
-      "not_before": "2026-12-18T00:00:00Z",
-      "slot_note": "edit-style test, same hook, same day: 2026-12-17 19:00 NY (Matteo 12-17: US-heavy slots, India asleep; own caption per variant); hold_if_hot",
+      "not_before": "2026-12-20T22:00:00Z",
+      "slot_note": "edit-style test, same hook: Sun 20 Dec 17:00 NY, one a day (Matteo 12-17: 'not spam them all too close together, if not they'll all get nerfed'; US hours, India asleep); hold_if_hot",
       "approved_note": "Matteo: yes in chat 2026-12-17 ('I want everything to start going out as trials in the next optimal time slot'), after the C/N/D previews were sent",
       "note": "never went out: the double-post guard took R's reel for it (one caption for all four). Re-queued 2026-12-17 on Matteo's 'make sure all the ones we made today go out'"
     },
@@ -7125,8 +7125,8 @@
       "hold_if_hot": true,
       "approved": true,
       "status": "queued",
-      "not_before": "2026-12-17T20:00:00Z",
-      "slot_note": "edit-style test, same hook, same day: 2026-12-17 15:00 NY (Matteo 12-17: US-heavy slots, India asleep; own caption per variant); hold_if_hot",
+      "not_before": "2026-12-18T22:00:00Z",
+      "slot_note": "edit-style test, same hook: Fri 18 Dec 17:00 NY, one a day (Matteo 12-17: 'not spam them all too close together, if not they'll all get nerfed'; US hours, India asleep); hold_if_hot",
       "approved_note": "Matteo: yes in chat 2026-12-17 ('I want everything to start going out as trials in the next optimal time slot'), after the C/N/D previews were sent"
     },
     {
@@ -7148,8 +7148,8 @@
       "hold_if_hot": true,
       "approved": true,
       "status": "queued",
-      "not_before": "2026-12-17T22:00:00Z",
-      "slot_note": "edit-style test, same hook, same day: 2026-12-17 17:00 NY (Matteo 12-17: US-heavy slots, India asleep; own caption per variant); hold_if_hot",
+      "not_before": "2026-12-19T22:00:00Z",
+      "slot_note": "edit-style test, same hook: Sat 19 Dec 17:00 NY, one a day (Matteo 12-17: 'not spam them all too close together, if not they'll all get nerfed'; US hours, India asleep); hold_if_hot",
       "approved_note": "Matteo: yes in chat 2026-12-17 ('I want everything to start going out as trials in the next optimal time slot'), after the C/N/D previews were sent"
     }
   ]
