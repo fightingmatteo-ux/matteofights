@@ -7128,8 +7128,8 @@
       "hold_if_hot": true,
       "approved": true,
       "status": "queued",
-      "not_before": "2026-12-17T19:30:00Z",
-      "slot_note": "edit-style test, same hook, same day: 2026-12-17 14:30 NY (moved up: Matteo wants the next optimal slot); hold_if_hot",
+      "not_before": "2026-12-17T20:00:00Z",
+      "slot_note": "2026-12-17 15:00 NY (Matteo 12-17: every variant gets its own caption and a US-heavy slot; held 30 min while the captions are written); hold_if_hot",
       "approved_note": "Matteo: yes in chat 2026-12-17 ('I want everything to start going out as trials in the next optimal time slot'), after the C/N/D previews were sent"
     },
     {
