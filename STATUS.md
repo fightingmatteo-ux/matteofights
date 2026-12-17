@@ -38,6 +38,7 @@ Log: `media/2026-10-16-saenchai-bigger-men/renders/render_bc.log` (ends with `AL
 
 | Item | Status | Next step |
 |---|---|---|
+| Loma recut, edit-style test (12-17) | **MATTEO** | Trial set `loma-recut`, 2026-12-18 NY: R 11:00 (approved), C big captions 12:30, N no black pages 14:30, D drawings from frame 0 16:00, all `hold_if_hot`. C, N, D post only after your yes to their previews (sent in chat). `production/reels/2026-12-17-loma-recut/REEL.md` |
 | Editorial look (kaixerb reference, 10-20) | OK | Approved by Matteo (v5). Saved as the default: `production/reels/_TEMPLATE/editorial/`. Next talking-head reel uses it. Leave headroom above your head when filming |
 | Saenchai A/B/C trial reels | **MATTEO** | Rescheduled to 2026-10-20 9:30 / 12:00 / 15:30 NY. Approve on the control center **Home** tab: "3 trial reels need your yes" -> Hold to approve. Not approved = nothing posts |
 | Listicle sounds | OK (10-20) | Every listicle: original Echo Sax End every other reel, else Caleb Arredondo's Echo Sax Endless / Echo Sax Feeling Blue (pinned ids, Matteo 10-20). Attaching works: round-three posted 10-20 with Echo Sax End (Take 2) via the API (instagram.com/reel/Detl951FIOw); confirm in the app it shows as a trial reel |
