@@ -1,4 +1,11 @@
-"""Lomachenko breakdown, recut (variant R):  .venv/bin/python -P build.py
+"""Lomachenko breakdown, recut:  .venv/bin/python -P build.py [R|C|N|D]
+
+R is the cut Matteo OK'd (2026-12-17). C, N and D are the same take, hook and words in three other edit styles, to test
+retention (Matteo 2026-12-17: "different editing styles to test", picked from four offered):
+  C  big captions: two or three words at a time, bold, the spoken word lit red; nothing behind his head, no serif lines
+  N  footage never stops: no black pages; "why?" and the comment ask sit on fight footage
+  D  drawings from frame 0: a red ring on Lomachenko's front shoe and a label on the very first frame of the hook
+All four use R's a-roll, cut-out and tracking (assets/media/*_R*, work/edl_R.json, work/track_R.json).
 
 A recut of 2026-11-20-loma-3open H from the same raw take. What changed and why: REEL.md. This file IS the edit, in
 story order. Kit: production/editing/reel-kit/layered/README.md.
@@ -15,9 +22,12 @@ sys.path.insert(0, "../../editing/reel-kit/layered")
 import layered  # noqa: E402
 from layered import INK, PAPER, RED, WHITE  # noqa: E402
 
-V = "R"
-d = json.load(open(f"work/edl_{V}.json", encoding="utf-8"))
-trk = json.load(open(f"work/track_{V}.json", encoding="utf-8"))
+V = sys.argv[1] if len(sys.argv) > 1 else "R"
+assert V in ("R", "C", "N", "D"), V
+MV = "R"                                                          # the media every style is built on
+HOOK = "hook"
+d = json.load(open(f"work/edl_{MV}.json", encoding="utf-8"))
+trk = json.load(open(f"work/track_{MV}.json", encoding="utf-8"))
 takes = json.load(open("work/takes.json", encoding="utf-8"))["takes"]
 board = json.load(open("work/board.json", encoding="utf-8"))
 gaze = json.load(open("work/gaze_raw.json", encoding="utf-8"))
@@ -25,8 +35,17 @@ WORDS, DUR = d["words"], d["duration"]
 span = {x["name"]: (x["start"], x["end"]) for x in d["segments"]}
 
 
+H1 = span[HOOK][1]
+
+
 def W(token, k=1):
-    return [w for w in WORDS if w["w"] == token][k - 1]["s"]
+    """Time of the k-th `token` in the BODY (after the opening), so the same lookups hold under every opening."""
+    return [w for w in WORDS if w["w"] == token and w["s"] >= H1 - 1e-3][k - 1]["s"]
+
+
+def WH(token, k=1):
+    """Time of the k-th `token` inside the opening."""
+    return [w for w in WORDS if w["w"] == token and w["s"] < H1 - 1e-3][k - 1]["s"]
 
 
 def ranges(name):
@@ -75,31 +94,75 @@ def chip(text, x, y, t0, t1, px=30, layer="top", color=WHITE, bg="rgba(11,11,13,
                   weight=600, out="cut", cls="chip", ls="0.06em")
 
 
+# ---- style C: R's spoken-word type (captions, the lines over his head, the big words behind it, the strike-throughs) is left
+# out and replaced by big captions generated from the words at the end. Pages, labels on the footage, tags and the end card stay.
+BIG = V == "C"
+SKIP_IDS = ("x-back", "x-punch", "days")
+if BIG:
+    _text, _raw, _set, _tween = L.text, L.raw, L.set, L.tween
+    L.text = lambda lines, t0, t1, **k: None if k.get("anchor", "hair") == "hair" else _text(lines, t0, t1, **k)
+    L.raw = lambda html, **k: None if any(f'id="{i}"' in html for i in SKIP_IDS) else _raw(html, **k)
+    L.set = lambda sel, *a, **k: None if any(sel == f"#{i}" for i in SKIP_IDS) else _set(sel, *a, **k)
+    L.tween = lambda sel, *a, **k: None if any(sel == f"#{i}" for i in SKIP_IDS) else _tween(sel, *a, **k)
+    _cap = cap
+    cap = lambda *a, **k: None  # noqa: E731
+
 L.world(0, "dark")    # his room falls away behind him on every face shot; cutaways and pages cover it otherwise
 
 # ================================================================== 0.0  HOOK  "Why do good boxers look completely lost against Lomachenko?"
 # All of it over Lomachenko (H cut to his face at 3.3 s and lost a fifth of the audience in the next 2 s).
 # Frame 0 = H's winning frame: the overhead shot, the question on it.
-h0, h1 = span["hook"]
-t_ag = W("AGAINST")
+h0, h1 = span[HOOK]
 t_when = W("WHEN")
 t_vs_end = round(t_when - 0.52, 3)
-L.cutaway("lost", 0.0, round(t_ag + 0.03, 3))
-L.cutaway("vs", round(t_ag + 0.03, 3), round(t_vs_end - (t_ag + 0.03), 3))      # runs on under "he never steps straight back": one shot, held
+has_stools = "stools" in span
+p0, p1 = span["pivot"]
+p_in = round(p0 + 0.08, 3)                                        # the first two frames of the pivot take still have his eyes down: footage or the page covers them
 # a floor under the type wherever footage is bright or busy up top (round 1: red serif on the red rope and the crowd was the weakest read in the reel)
 L.raw('<div id="scrim" style="position:absolute;left:0;top:0;width:1080px;height:860px;background:linear-gradient(180deg,rgba(11,11,13,.78),rgba(11,11,13,.56) 52%,rgba(11,11,13,0));visibility:hidden"></div>', layer="top")
-cap([[("Why do good boxers look", 0, {"fx": "none"})], [("lost?", 0, serif(330, color=RED, fx="none", dy=-18))]], 0, t_ag + 0.03, y=300, px=70, out="cut")
-L.tween("#" + L.P["items"][-1]["words"][1]["id"], {"scale": 1}, {"scale": 1.08}, W("LOST") - 0.04, 0.1, "power2.out")
-L.tween("#" + L.P["items"][-1]["words"][1]["id"], {"scale": 1.08}, {"scale": 1}, W("LOST") + 0.06, 0.3, "power2.out")
-cap([[("against", t_ag, {"fx": "none"})], [("LOMACHENKO", W("LOMACHENKO"), {"px": 118, "weight": 800, "fx": "slam"})]], t_ag + 0.03, h1 - 0.02, y=300, px=84, lh=0.92, ls="-0.05em")
-L.punch(W("LOMACHENKO"), 0.03)
-cue("drop_01", 0.06, -20, lead_max=0.05); cue("click_01", t_ag + 0.03, -16); cue("hit_02", W("LOMACHENKO"), -13)      # the drop is barely there: it sits under his first word and is what the loop lands on
+HOOK_SOUND = []
+if True:
+    # Frame 0 = H's winning frame: the overhead shot, the question on it.
+    t_ag = WH("AGAINST")
+    SCRIM_ON = 0.0
+    L.cutaway("lost", 0.0, round(t_ag + 0.03, 3))
+    L.cutaway("vs", round(t_ag + 0.03, 3), round(t_vs_end - (t_ag + 0.03), 3))      # runs on under "he never steps straight back": one shot, held
+    cap([[("Why do good boxers look", 0, {"fx": "none"})], [("lost?", 0, serif(330, color=RED, fx="none", dy=-18))]], 0, t_ag + 0.03, y=300, px=70, out="cut")
+    if not BIG:
+        L.tween("#" + L.P["items"][-1]["words"][1]["id"], {"scale": 1}, {"scale": 1.08}, WH("LOST") - 0.04, 0.1, "power2.out")
+        L.tween("#" + L.P["items"][-1]["words"][1]["id"], {"scale": 1.08}, {"scale": 1}, WH("LOST") + 0.06, 0.3, "power2.out")
+    cap([[("against", t_ag, {"fx": "none"})], [("LOMACHENKO", WH("LOMACHENKO"), {"px": 118, "weight": 800, "fx": "slam"})]], t_ag + 0.03, h1 - 0.02, y=300, px=84, lh=0.92, ls="-0.05em")
+    L.punch(WH("LOMACHENKO"), 0.03)
+    cue("drop_01", 0.06, -20, lead_max=0.05); cue("click_01", t_ag + 0.03, -16); cue("hit_02", WH("LOMACHENKO"), -13)      # the drop is barely there: it sits under his first word and is what the loop lands on
+    KEYS0 = [("lost?", WH("LOST")), ("LOMACHENKO", WH("LOMACHENKO"))]
+if V == "D":
+    # ---- drawings from frame 0: a red ring on his front shoe and a label, up on the first frame. The ring follows the shoe as
+    # tracked in this very shot (work/track_hook_shoe.py, checked on work/hook_shoe.jpg) and leaves as soon as Pedraza's leg
+    # hides it (0.77 s): after that the tracker would sit on his shorts, which are the same neon green.
+    hs = json.load(open("work/hook_shoe.json", encoding="utf-8"))
+    run = []
+    for f in hs["frames"]:
+        if not f["seen"]: break
+        run.append(f)
+    H_OUT = round(run[-1]["t"] + 1 / 30, 3)
+    L.raw('<svg id="hk" width="1080" height="1920" style="position:absolute;left:0;top:0;overflow:visible;filter:drop-shadow(0 3px 6px rgba(0,0,0,.55))">'
+          f'<ellipse id="hk-ring" cx="{run[0]["shoe"][0]}" cy="{run[0]["shoe"][1] - 8}" rx="80" ry="47" fill="{RED}" fill-opacity="0.14" stroke="{RED}" stroke-width="7"/></svg>', layer="top")
+    prev = None
+    for f in run:
+        if f["shoe"] != prev:
+            L.set("#hk-ring", {"attr": {"cx": f["shoe"][0], "cy": f["shoe"][1] - 8}}, f["t"]); prev = f["shoe"]
+    L.tween("#hk", {"opacity": 1}, {"opacity": 0}, H_OUT, 0.1, "power1.in")
+    sx, sy = run[0]["shoe"]
+    L.raw(f'<div id="hk-lead" class="ly-line" style="left:{sx - 2}px;top:{sy - 128}px;width:4px;height:72px;background:{WHITE}"></div>', layer="top")
+    L.tween("#hk-lead", {"opacity": 1}, {"opacity": 0}, H_OUT, 0.1, "power1.in")
+    chip("WATCH HIS FRONT FOOT", sx, sy - 165, 0, H_OUT + 0.15, px=34, fx="none")
+    cue("click_01", H_OUT, -18)
 
 # ================================================================== 5.15  "(One,) he never steps straight back. When you punch, he steps to the side, so after
 #                                                                            his combo, he's standing where your punches won't catch him."
 s0, s1 = span["side"]
 t_so = W("SO")
-t_face1 = out("stools", 171.79)                                   # "guys in a row...": on the lens from 171.63
+t_face1 = out("stools", 171.79) if has_stools else p_in           # "guys in a row...": on the lens from 171.78 (frame by frame); without the stools line the footage runs to the pivot
 t_s2 = round(t_vs_end + 2.73, 3)
 L.cutaway("side1", t_vs_end, round(t_s2 - t_vs_end, 3))           # he throws, then moves off the line (same sync as H)
 L.cutaway("side2", t_s2, round(t_face1 - t_s2, 3))
@@ -117,24 +180,30 @@ cue("click_02", W("BACK") + 0.12, -16); cue("hit_07", W("SIDE"), -17); cue("clic
 
 # ================================================================== 13.4  "Four guys in a row quit on their stools against him."   (his face: on the lens)
 # The music drops out here: the quiet line. "Four" is still on the footage (he looks down on it).
-k0, k1 = span["stools"]
-t_face1_end = out("stools", 174.50)
-t_quit = W("QUIT")
-L.text([[("four", t_face1, serif(150)), ("in a row", W("IN"), serif(150))]], t_face1, t_face1_end, layer="front", anchor="hair", x=0, y=-470, px=150, font="serif",
-       color=WHITE, shadow=SHF, out="cut")
-L.text([[("QUIT", t_quit, {"fx": "slam"})]], t_quit - 0.1, t_face1_end, layer="back", anchor="hair", y=78, valign="bottom", px=380, color=RED, lh=0.74, ls="-0.05em", out="cut")
-L.text([[("on their stools.", W("ON"))]], W("ON") - 0.04, t_face1_end, layer="front", anchor="hair", y=-340, px=84, weight=700, color=WHITE, ls="-0.035em", shadow=SHF, out="cut")
-L.punch(t_quit, 0.035)
-cue("hit_03", t_quit, -15); cue("drop_01", t_quit + 0.02, -15, lead_max=0.08)
-# ---- "...against him."  ->  a black page: why?
-p_in = round(k1 + 0.08, 3)                                        # the first two frames of the pivot take still have his eyes down: the page covers them
-L.page(t_face1_end, p_in, bg="ink", him="none", sound=False)
-wid = L.text([[("why?", t_face1_end, {"fx": "none"})]], t_face1_end, p_in, layer="top", anchor="frame", x=540, y=900, px=420, font="serif", color=WHITE, out="cut")   # up on the page's first frame
-L.tween("#" + wid, {"scale": 1.07}, {"scale": 1}, t_face1_end, 0.5, "power2.out")
+if has_stools:
+    k0, k1 = span["stools"]
+    t_face1_end = out("stools", 174.50)
+    t_quit = W("QUIT")
+    L.text([[("four", t_face1, serif(150)), ("in a row", W("IN"), serif(150))]], t_face1, t_face1_end, layer="front", anchor="hair", x=0, y=-470, px=150, font="serif",
+           color=WHITE, shadow=SHF, out="cut")
+    L.text([[("QUIT", t_quit, {"fx": "slam"})]], t_quit - 0.1, t_face1_end, layer="back", anchor="hair", y=78, valign="bottom", px=380, color=RED, lh=0.74, ls="-0.05em", out="cut")
+    L.text([[("on their stools.", W("ON"))]], W("ON") - 0.04, t_face1_end, layer="front", anchor="hair", y=-340, px=84, weight=700, color=WHITE, ls="-0.035em", shadow=SHF, out="cut")
+    L.punch(t_quit, 0.035)
+    cue("hit_03", t_quit, -15); cue("drop_01", t_quit + 0.02, -15, lead_max=0.08)
+    # ---- "...against him."  ->  a black page: why?
+    if V == "N":
+        # no black page: Lomachenko and Marriaga (one of the four who quit on the stool), darkened under the word
+        L.cutaway("why", t_face1_end, round(p_in - t_face1_end, 3))
+        L.raw('<div id="why-dim" style="position:absolute;inset:0;background:rgba(11,11,13,.5);visibility:hidden"></div>', layer="top")
+        L.set("#why-dim", {"autoAlpha": 0}, 0); L.set("#why-dim", {"autoAlpha": 1}, t_face1_end); L.set("#why-dim", {"autoAlpha": 0}, p_in)
+    else:
+        L.page(t_face1_end, p_in, bg="ink", him="none", sound=False)
+    wid = L.text([[("why?", t_face1_end, {"fx": "none"})]], t_face1_end, p_in, layer="top", anchor="frame", x=540, y=900, px=420, font="serif", color=WHITE, out="cut",
+                 shadow=SH if V == "N" else None)   # up on the page's first frame
+    L.tween("#" + wid, {"scale": 1.07}, {"scale": 1}, t_face1_end, 0.5, "power2.out")
 cue("riser_01", W("PIVOT") - 0.02, -19)                           # runs up through the black page and lands on PIVOT
 
 # ================================================================== 17.6  "(Three,) the pivot. He lands,"   (his face: on the lens)
-p0, p1 = span["pivot"]
 B0 = round(W("THEN") - 0.07, 3)                                   # the telestration starts on "then pivots"
 L.text([[("PIVOT", W("PIVOT"), {"fx": "slam"})]], p_in, B0, layer="back", anchor="hair", y=78, valign="bottom", px=320, color=RED, lh=0.74, ls="-0.05em", out="cut")
 L.text([[("he lands,", W("LANDS") - 0.1)]], W("HE", 3) - 0.04, B0, layer="front", anchor="hair", y=-420, px=84, weight=700, color=WHITE, ls="-0.035em", shadow=SHF, out="cut")
@@ -246,7 +315,13 @@ cue("hit_05", W("STEPS", 3), -15); cue("click_02", W("PUNCHES", 2) + 0.3, -17); 
 q0, q1 = span["ask"]
 t_face3, t_face3_end = out("ask", 186.95), out("ask", 189.09)     # "(the) plan for this one and the most asked for fighter": on the lens
 t_plan = W("PLAN")
-L.page(q0, t_face3, bg="ink", him="none", sound=False)
+if V == "N":
+    # no black page: the overhead Pedraza shot runs on (from where the board left it), darkened under the vote
+    L.cutaway("votebg", q0, round(t_face3 - q0, 3))
+    L.raw('<div id="vote-dim" style="position:absolute;inset:0;background:rgba(11,11,13,.62);visibility:hidden"></div>', layer="top")
+    L.set("#vote-dim", {"autoAlpha": 0}, 0); L.set("#vote-dim", {"autoAlpha": 1}, q0); L.set("#vote-dim", {"autoAlpha": 0}, t_face3)
+else:
+    L.page(q0, t_face3, bg="ink", him="none", sound=False)
 VY = 670                                                          # the block sits centred between the top UI and y 1600
 L.text([[("NEXT EPISODE: YOU PICK", q0, {"fx": "none"})]], q0, t_face3, layer="top", anchor="frame", x=540, y=VY - 200, px=34, font="mono", color=WHITE, out="cut", ls="0.08em")
 L.text([[("comment", q0, {"fx": "none"})]], q0, t_face3, layer="top", anchor="frame", x=540, y=VY - 75, px=140, font="serif", color=WHITE, out="cut")      # up on the page's first frame
@@ -258,7 +333,8 @@ for i, nm in enumerate(NAMES):
     L.text([[(nm, t_n0 + i * 0.2, {"fx": "rise"})]], q0, t_face3, layer="top", anchor="frame", x=(205, 540, 868)[i], y=VY + 500, px=70, color="#C9C9CE", weight=800, ls="-0.03em", out="cut")
     cue("click_01", t_n0 + i * 0.2, (-17, -15, -13)[i])          # rising, so three clicks read as a count and not as a tic
 L.text([[("or name yours.", t_n0 + 0.6)]], q0, t_face3, layer="top", anchor="frame", x=540, y=VY + 600, px=62, font="serif", color="#A9A9AD", out="cut")
-L.text([[("MOST NAMED = NEXT EPISODE", W("SEE") - 0.1, {"fx": "type"})]], q0, t_face3, layer="top", anchor="frame", x=540, y=VY + 740, px=36, font="mono", color=WHITE, out="cut",
+# (N: on footage an empty chip would show before it types, so it comes in with its first letter)
+L.text([[("MOST NAMED = NEXT EPISODE", W("SEE") - 0.1, {"fx": "type"})]], (W("SEE") - 0.12) if V == "N" else q0, t_face3, layer="top", anchor="frame", x=540, y=VY + 740, px=36, font="mono", color=WHITE, out="cut",
        cls="chip", ls="0.06em")
 L.punch(t_plan, 0.035)
 cue("riser_01", t_plan + 0.02, -17, lead_max=0.5); cue("hit_07", t_plan, -11); cue("drop_01", t_plan + 0.02, -15, lead_max=0.08)
@@ -292,7 +368,7 @@ chip("E.G.  PLAN USYK", 540, EY + 400, t_face3_end + 0.15, DUR - 0.12, px=34, at
 cue("click_01", t_face3_end + 0.02, -15)                          # no drop on the last frame: with the one on frame 0 the loop would thump twice
 
 # ================================================================== the floor under the type on footage, and the tag that stays put
-for on, off in ((0.0, t_face1),):
+for on, off in ((SCRIM_ON, t_face1),):
     L.set("#scrim", {"autoAlpha": 1}, on); L.set("#scrim", {"autoAlpha": 0}, off)
 L.raw('<div id="tag" class="chip2" style="position:absolute;left:0;right:0;top:118px;text-align:center"><span>FIGHTER BREAKDOWN</span></div>'
       '<div id="tag2" class="chip2 quiet" style="position:absolute;left:0;right:0;top:172px;text-align:center;visibility:hidden"><span><i></i>NEXT EPISODE: YOU PICK</span></div>', layer="over")
@@ -301,6 +377,78 @@ L.tween("#tag2", {"autoAlpha": 0, "y": -8}, {"autoAlpha": 1, "y": 0}, 8.0, 0.35,
 for s_ in ("#tag", "#tag2"):
     L.set(s_, {"autoAlpha": 0}, B0); L.set(s_, {"autoAlpha": 1}, p1)      # the board uses the band they sit in
     L.set(s_, {"autoAlpha": 0}, T_SEND); L.set(s_, {"autoAlpha": 0}, q0)  # then the send line takes their place, and the ask carries itself
+
+# ================================================================== style C: big captions, generated from the words
+if BIG:
+    # Two or three words at a time, Geist 800 capitals with a dark outline, the word being said lit red. Over footage and his face
+    # they sit between the tags and his hair (top 430); on the board in the ink band above the window; not on the pages or the
+    # end card, which carry the words themselves.
+    OUTLINE = "0 0 3px #0B0B0D, 0 0 3px #0B0B0D, 0 0 3px #0B0B0D, 0 4px 0 #0B0B0D, 0 0 24px rgba(11,11,13,.8)"
+    blocked = [(pg["t0"], pg["t1"]) for pg in L.P["pages"]] + [(t_face3_end, DUR)]
+    zone = lambda t: "board" if B0 - 1e-3 <= t < p1 else "main"  # noqa: E731
+    words = [w for w in WORDS if not any(a - 0.02 <= w["s"] < b for a, b in blocked)]
+    # "Why" is on the audio at 0 s but not in the word list (the take starts on its tail): it opens the first caption
+    words = [{"w": "WHY", "s": 0.0, "e": round(words[0]["s"] - 0.01, 3), "seg": words[0]["seg"]}] + words
+    # a chunk never runs over a comma or a full stop: the punctuation comes from the transcript (work/words.json, take time)
+    tw = json.load(open("work/words.json", encoding="utf-8"))
+    tw = tw["words"] if isinstance(tw, dict) else tw
+    def ends_clause(w):
+        st = src(w["s"] + 0.01)
+        near = min(tw, key=lambda x: abs(x["start"] - st)) if st is not None else None
+        return bool(near and abs(near["start"] - st) < 0.2 and near["text"].rstrip()[-1:] in ",.?!")
+    # clauses first (a comma, a full stop, a pause, a cut to another shot), then each clause in even chunks of up to three words
+    clauses, cur = [], []
+    for w in words:
+        if cur and (w["s"] - cur[-1]["e"] > 0.3 or zone(w["s"]) != zone(cur[0]["s"]) or w["seg"] != cur[-1]["seg"] or ends_clause(cur[-1])):
+            clauses.append(cur); cur = []
+        cur.append(w)
+    clauses.append(cur)
+    chunks = []
+    for cl in clauses:
+        lim = 17 if zone(cl[0]["s"]) == "board" else 15
+        n_ = max(1, -(-len(cl) // 3))
+        while True:
+            size = [len(cl) // n_ + (1 if i < len(cl) % n_ else 0) for i in range(n_)]
+            parts, i0 = [], 0
+            for sz in size:
+                parts.append(cl[i0:i0 + sz]); i0 += sz
+            if all(len(" ".join(x["w"] for x in pt)) <= lim or len(pt) == 1 for pt in parts):
+                break
+            n_ += 1
+        chunks += parts
+    if "--show-captions" in sys.argv:
+        print(" | ".join(" ".join(x["w"] for x in c) for c in chunks))
+    faces_on = L.face_spans()
+    for k_, ch in enumerate(chunks):
+        t0 = round(max(ch[0]["s"] - 0.03, chunks[k_ - 1][-1]["e"] if k_ else 0.0), 3)
+        nxt = chunks[k_ + 1][0]["s"] - 0.03 if k_ + 1 < len(chunks) else DUR
+        t1 = nxt if nxt - ch[-1]["e"] < 0.8 else ch[-1]["e"] + 0.35
+        t1 = round(min([t1] + [a for a, b in blocked if a > t0]), 3)
+        toks = [x["w"] for x in ch]
+        if zone(ch[0]["s"]) == "board":
+            lines, y = [toks], 165
+            px = min(86, int(1000 / (0.68 * len(" ".join(toks)))))
+        else:
+            y = 430
+            if len(" ".join(toks)) <= 11 or len(toks) == 1:
+                lines = [toks]
+            else:
+                cut_ = min(range(1, len(toks)), key=lambda i: abs(len(" ".join(toks[:i])) - len(" ".join(toks[i:]))))
+                lines = [toks[:cut_], toks[cut_:]]
+            px = min(124, int(1000 / (0.68 * max(len(" ".join(ln)) for ln in lines))))
+        spec, i_ = [], 0
+        for ln in lines:
+            spec.append([(tk, t0, {"fx": "none"}) for tk in ln])
+        tid = _text(spec, t0, t1, layer="over", anchor="frame", x=540, y=y, px=px, weight=800, color=WHITE, lh=0.96, ls="-0.02em", shadow=OUTLINE,
+                    valign="top", out="cut")
+        ids = [wd["id"] for wd in L.P["items"][-1]["words"]]
+        for j, x in enumerate(ch):
+            _set(f"#{ids[j]}", {"color": RED}, round(max(x["s"], t0), 3))
+            if j + 1 < len(ch):
+                _set(f"#{ids[j]}", {"color": WHITE}, round(ch[j + 1]["s"], 3))
+        _tween(f"#{tid}", {"scale": 0.9}, {"scale": 1}, t0, 0.08, "power2.out")
+        if any(a <= t0 < b for a, b in faces_on) and t0 > 0.2:
+            L.punch(t0, 0.02)
 
 # ================================================================== camera: a slow push on every stretch; pages and the board sit at the base framing
 cuts = sorted({0.0, DUR} | {x for sg in d["segments"] for x in (sg["start"], sg["end"])} | {x for p in L.P["pages"] for x in (p["t0"], p["t1"])}
@@ -354,16 +502,18 @@ EXTRA_CSS = """
 .day i { display: block; font-family: 'Geist Mono', monospace; font-style: normal; font-weight: 600; font-size: 21px; letter-spacing: 0; color: #FF4A5E; margin-top: 10px; white-space: nowrap; }
 """
 fill = L.fill()
-fill.update({"LY_CSS": css, "LY_JS": js, "AROLL": f"assets/media/aroll_{V}.mp4", "FG": f"assets/media/fg_{V}_full.webm", "EXTRA_CSS": EXTRA_CSS, "EXTRA_JS": ""})
+import os  # noqa: E402
+own = lambda f: f.format(V) if os.path.exists(f.format(V)) else f.format(MV)  # noqa: E731   (the cloud packs only the variant's own copies)
+fill.update({"LY_CSS": css, "LY_JS": js, "AROLL": own("assets/media/aroll_{}.mp4"), "FG": own("assets/media/fg_{}_full.webm"), "EXTRA_CSS": EXTRA_CSS, "EXTRA_JS": ""})
 fill["LY_AUDIO"] = ""                     # the sound is mixed from real sounds by layered/mix.py and put on the render after
 src_html = open("../../editing/reel-kit/layered/template.html", encoding="utf-8").read()
 open("index.html", "w", encoding="utf-8").write(re.sub(r"\{\{(\w+)\}\}", lambda m: fill[m.group(1)], src_html))
-quiet = [round(t_face1 - 0.25, 3), round(W("PIVOT") - 0.02, 3)]   # the music is out for "Four guys in a row quit on their stools against him." and comes back on the PIVOT hit
+quiet = [round(t_face1 - 0.25, 3), round(W("PIVOT") - 0.02, 3)] if has_stools else None   # the music is out for "Four guys in a row quit on their stools against him." and comes back on the PIVOT hit
 json.dump({"variant": V, "duration": DUR, "music": "production/listicles/music/epic-bold-drums-alex-morgan.mp3", "music_db": -19.0, "hook_end": round(h1, 3),
-           "music_out": [quiet], "lift": [[a, b] for a, b, _ in L.cuts] + [[p["t0"], p["t1"]] for p in L.P["pages"]],
-           "cutaway_sound": [{"file": "assets/broll/b_bag.wav", "t": round(a0, 3), "db": -13}], "cues": sorted(CUES, key=lambda c: c["t"])},
+           "music_out": [quiet] if quiet else [], "lift": [[a, b] for a, b, _ in L.cuts] + [[p["t0"], p["t1"]] for p in L.P["pages"]],
+           "cutaway_sound": HOOK_SOUND + [{"file": "assets/broll/b_bag.wav", "t": round(a0, 3), "db": -13}], "cues": sorted(CUES, key=lambda c: c["t"])},
           open(f"work/cues_{V}.json", "w"), indent=1)
-KEYS = [("lost?", W("LOST")), ("LOMACHENKO", W("LOMACHENKO")), ("side.", W("SIDE")), ("QUIT", t_quit), ("PIVOT", W("PIVOT")), ("STEPS", W("STEPS", 3)),
+KEYS = KEYS0 + [("side.", W("SIDE"))] + ([("QUIT", t_quit)] if has_stools else []) + [("PIVOT", W("PIVOT")), ("STEPS", W("STEPS", 3)),
         ("PLAN", t_plan), ("FREE.", t_face3 + 0.05)]
 json.dump({"variant": V, "duration": DUR, "segments": d["segments"], "faces": faces, "cutaways": L.cuts, "pages": L.P["pages"],
            "board": {"start": B0, "freeze_a": [round(FA0, 3), round(FA1, 3)], "freeze_b": [round(FB0, 3), round(FB1, 3)], "hit": round(T_HIT, 3), "ring_out": round(RING_OUT, 3)},

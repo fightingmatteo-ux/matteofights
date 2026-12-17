@@ -37,3 +37,35 @@ if [ ! -f assets/broll/b_spar.mp4 ]; then
     -an -c:v libx264 -crf 17 -preset medium -color_primaries bt709 -color_trc bt709 -colorspace bt709 -color_range tv assets/broll/b_spar.mp4
   echo "b_spar"
 fi
+# 3. variant N (footage never stops): the two black pages become footage, darkened under their words.
+#    why: Lomachenko and Marriaga squared up (Marriaga is one of the four who quit on the stool). Crop left of centre to keep the
+#    broadcast's TR bug out. votebg: the overhead Pedraza shot running on from where the board left it (185.10 s).
+cut why    yt-loma-skillr.mp4           9.20  1.20 0.42
+cut votebg yt-loma-angles-footwork.mp4 185.10 3.70 0.45
+
+# 4. What a cloud render needs that is not in git. tools/render (the "Submit render" workflow) runs this script on the GitHub
+#    runner before it packs the folder for Modal, with the sources fetched from the media release:
+#      loma-breakdown-src.mp4=media/loma-breakdown-src/drive.mp4  yt-loma-angles-footwork.mp4=media/loma-src/yt-loma-angles-footwork.mp4
+#      yt-loma-skillr.mp4=media/loma-src/yt-loma-skillr.mp4  own-bagwork-impact.mp4=media/own/own-bagwork-impact.mp4
+#      own-pick-1K-Cxh.mp4=media/own/own-pick-1K-Cxh.mp4
+#    Here (where they already exist) every step is skipped.
+if [ -x .venv/bin/python ]; then PY=.venv/bin/python; else
+  [ -x /tmp/pv/bin/python ] || { python3 -m venv /tmp/pv && /tmp/pv/bin/pip install -q numpy opencv-python-headless onnxruntime; }
+  PY=/tmp/pv/bin/python; fi
+[ -f assets/broll/b_board.mp4 ] || $PY -P work/build_board.py
+[ -f assets/broll/still_lost.jpg ] || ffmpeg -v error -y -i assets/broll/b_lost.mp4 -frames:v 1 -q:v 2 assets/broll/still_lost.jpg
+R=../../../media/loma-breakdown-src
+if [ ! -e assets/media/aroll_R.mp4 ]; then
+  [ -f "$R/raw.mp4" ] || bash ../../editing/reel-kit/scripts/prep_footage.sh "$R/drive.mp4" "$R/raw.mp4"
+  python3 -P ../../editing/reel-kit/scripts/assemble.py work/takes.json R
+fi
+if [ ! -e assets/media/fg_R_full.webm ]; then
+  [ -f rvm.onnx ] || curl -sSL -o rvm.onnx https://github.com/PeterL1n/RobustVideoMatting/releases/download/v1.0.0/rvm_mobilenetv3_fp32.onnx
+  CUTOUT_BITRATE=14M $PY ../../editing/reel-kit/editorial/cutout.py assets/media/aroll_R.mp4 assets/media/fg_R_full.webm --model rvm.onnx --fgr
+fi
+# every style is built on R's a-roll and cut-out; the packer only takes a variant's own copies (tools/render/submit.py keep())
+for v in ${VARIANTS:-}; do
+  [ "$v" = R ] && continue
+  [ -e assets/media/aroll_$v.mp4 ] || cp assets/media/aroll_R.mp4 assets/media/aroll_$v.mp4
+  [ -e assets/media/fg_${v}_full.webm ] || cp assets/media/fg_R_full.webm assets/media/fg_${v}_full.webm
+done
