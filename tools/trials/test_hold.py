@@ -61,26 +61,27 @@ def t_cold():
     assert not held and not p and not n
 
 
-def t_hot_stays_in_window():
-    # With the real 6 h step every due time (>= 14:30 NY) lands past 19:30, so check the in-window path with 3 h.
-    step = hold.HOLD_STEP_H
-    hold.HOLD_STEP_H = 3
-    try:
-        t = dt.datetime(2026, 12, 10, 17, 0, tzinfo=UTC)   # 12:00 NY + 3 h = 15:00 NY
-        held, p, n = run(B, [A_POSTED, B], t, lambda m: 2600)
-    finally:
-        hold.HOLD_STEP_H = step
+def t_hot_moves_to_the_same_slot_next_day():
+    late = dt.datetime(2026, 12, 10, 19, 34, tzinfo=UTC)   # the run comes a few minutes after the 14:30 NY slot
+    held, p, n = run(B, [A_POSTED, B], late, lambda m: 2600)
     assert held and len(p) == 1 and len(n) == 1, (held, p, n)
-    assert p[0]["not_before"] == "2026-12-10T20:00:00Z" and ny(p[0]["not_before"]) == "2026-12-10 15:00"
+    assert p[0]["not_before"] == "2026-12-11T19:30:00Z" and ny(p[0]["not_before"]) == "2026-12-11 14:30"
     assert p[0]["hold_count"] == 1 and p[0]["hold_from"] == B["not_before"] and "2,600 views" in p[0]["hold_note"]
-    assert "—" not in n[0][1] and "Held r-B" in n[0][1]
+    assert "—" not in n[0][1] and "Held r-B" in n[0][1] and "Fri 11 Dec 14:30 NY" in n[0][1], n
 
 
-def t_push_crosses_1630():
-    held, p, n = run(B, [A_POSTED, B], T_1430, lambda m: 2600)   # 14:30 NY + 6 h = 20:30 NY -> next day 14:30
+def t_two_held_siblings_keep_their_own_hours():
+    c = q("r-C", not_before="2026-12-11T00:00:00Z", hold_if_hot=True)          # 19:00 NY on the 10th
+    held_b, pb, _ = run(B, [A_POSTED, B, c], T_1430, lambda m: 2600)
+    held_c, pc, _ = run(c, [A_POSTED, B, c], dt.datetime(2026, 12, 11, 0, 0, tzinfo=UTC), lambda m: 2600)
+    assert held_b and held_c
+    assert ny(pb[0]["not_before"]) == "2026-12-11 14:30" and ny(pc[0]["not_before"]) == "2026-12-11 19:00", (pb, pc)
+
+
+def t_slot_outside_the_window_moves_into_it():
+    old = q("r-B", not_before="2026-12-10T16:00:00Z", hold_if_hot=True)        # the old 11:00 NY slot (21:30 in India)
+    held, p, n = run(old, [posted("r-A", "2026-12-10T10:00:00Z", "111"), old], dt.datetime(2026, 12, 10, 16, 0, tzinfo=UTC), lambda m: 2600)
     assert held and ny(p[0]["not_before"]) == "2026-12-11 14:30", p
-    assert p[0]["not_before"] == "2026-12-11T19:30:00Z"
-    assert "Fri 11 Dec 14:30 NY" in n[0][1], n
 
 
 def t_hot_picks_biggest_and_counts():
@@ -90,7 +91,7 @@ def t_hot_picks_biggest_and_counts():
     b_posted = posted("r-B", "2026-12-10T19:31:00Z", "222")
     held, p, n = run(item, [A_POSTED, b_posted, item], t, lambda m: {"111": 4000, "222": 300}[m])
     assert held and p[0]["hold_count"] == 2 and "hold_from" not in p[0] and "sibling A" in p[0]["hold_note"]
-    assert ny(p[0]["not_before"]) == "2026-12-11 17:00", p   # 11:00 NY + 6 h = 17:00 NY, inside the window
+    assert ny(p[0]["not_before"]) == "2026-12-12 16:00", p   # its own slot (16:00 NY, from hold_from), the next day
 
 
 def t_max_hold():
@@ -162,8 +163,9 @@ def t_in_window():
 
 
 for name, fn in [("no siblings posted", t_no_siblings), ("sibling cold", t_cold),
-                 ("sibling hot, push stays in window", t_hot_stays_in_window),
-                 ("push crosses 16:30 NY -> next day 11:00", t_push_crosses_1630),
+                 ("sibling hot -> same slot the next day", t_hot_moves_to_the_same_slot_next_day),
+                 ("two held siblings keep their own hours", t_two_held_siblings_keep_their_own_hours),
+                 ("a slot outside the window moves into it", t_slot_outside_the_window_moves_into_it),
                  ("second hold, biggest hot sibling, hold_from kept", t_hot_picks_biggest_and_counts),
                  ("max hold reached -> posts, one note", t_max_hold),
                  ("released when cold, one note only", t_release_when_cold_once),

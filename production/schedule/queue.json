@@ -7122,11 +7122,10 @@
       "hook": "Why do good boxers look completely lost against Lomachenko?",
       "opening": "question",
       "edit_style": "footage never stops (no black pages)",
-      "hold_if_hot": true,
       "approved": true,
       "status": "queued",
-      "not_before": "2026-12-17T22:30:00Z",
-      "slot_note": "edit-style test, same hook: Thu 17 Dec 17:30 NY (Matteo 12-17: US hours, India asleep; hours apart, at most two a day, 'max out US viewership'); hold_if_hot",
+      "not_before": "2026-12-17T21:00:00Z",
+      "slot_note": "Thu 17 Dec 16:00 NY = Fri 04:00 Samui. Matteo 12-17: 'ignore the rule for the first reel and go ahead and post N tonight at 4:00 am', so no hold_if_hot on this one",
       "approved_note": "Matteo: yes in chat 2026-12-17 ('I want everything to start going out as trials in the next optimal time slot'), after the C/N/D previews were sent"
     },
     {

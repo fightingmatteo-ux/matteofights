@@ -21,7 +21,8 @@ Loma H 3,705 at 6.1 h = 1.81x). A 3x line would never have caught Saenchai Ep. 1
 Views per hour does not separate them (plan A ran faster than Saenchai Ep. 1 A), so the level is the signal.
 
 Siblings: same trial_set, status posted, posted_at within SIBLING_WINDOW_H, a different id.
-Hot -> not_before = now + HOLD_STEP_H (moved to the next 14:30 NY if that falls outside 14:30-19:30 NY),
+Hot -> not_before = the next day at the variant's own slot time, New York clock (moved to 14:30 NY if that slot is
+outside 14:30-19:30 NY),
 hold_count + 1, hold_note, one Telegram note. Re-checked the next time it is due. Views only grow, so a hot sibling
 stays hot: in practice the variant waits until the sibling is SIBLING_WINDOW_H old. After MAX_HOLD_H of holding
 it posts anyway. A released hold gets one note too.
@@ -44,7 +45,6 @@ HOT_MIN_VIEWS = 1000     # never call fewer views than this hot
 BASELINE_N = 30          # past variants in the median
 BASELINE_MIN = 5         # fewer than this -> no baseline, fail open
 SIBLING_WINDOW_H = 36    # siblings posted this recently count
-HOLD_STEP_H = 6          # push per hold
 MAX_HOLD_H = 72          # total hold, then post anyway
 WINDOW_NY = ("14:30", "19:30")   # US afternoon and evening, India asleep (00:30 to 06:00 there). Matteo 2026-12-17:
                                  # the 11:00 NY slot is 21:30 in India and pulled an Indian audience
@@ -83,6 +83,17 @@ def in_window(t):
         nxt = (local + dt.timedelta(days=1)).replace(hour=h0, minute=m0, second=0, microsecond=0, tzinfo=None)
         return nxt.replace(tzinfo=local.tzinfo).astimezone(dt.timezone.utc)
     return t
+
+
+def next_slot(item, t):
+    """Where a held variant goes: the next day at its own slot's New York clock time, kept inside WINDOW_NY.
+    Matteo 2026-12-17: a held variant comes back at its planned, US-heavy hour, never at "exactly 36 hours" or some
+    random time. Each variant keeps its own hour, so two held siblings never land on the same minute either."""
+    slot = ny(parse(item.get("hold_from") or item["not_before"]))
+    local = ny(t)
+    day = local.date() + dt.timedelta(days=1)
+    nxt = dt.datetime(day.year, day.month, day.day, slot.hour, slot.minute, tzinfo=local.tzinfo)
+    return in_window(nxt.astimezone(dt.timezone.utc))
 
 
 def baseline(verdicts):
@@ -177,7 +188,7 @@ def decide(item, items, t, views=live_views, verdicts=None):
     if held_before and held_h >= MAX_HOLD_H:
         return release(f"max hold {MAX_HOLD_H} h reached, sibling {s.get('variant')} still hot ({nums})",
                        f"It waited the {MAX_HOLD_H} h maximum; sibling {s.get('variant')} is still at {v:,} views.")
-    nxt = in_window(t + dt.timedelta(hours=HOLD_STEP_H))
+    nxt = next_slot(item, t)
     count = held_before + 1
     note_txt = (f"sibling {s.get('variant')} ({s['id']}, {age:.1f} h old) has {v:,} views >= {basis}; "
                 f"re-check {iso(nxt)} ({ny_label(nxt)}); hold {count}")
