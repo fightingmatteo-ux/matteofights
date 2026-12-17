@@ -1,6 +1,6 @@
 """Hold-if-hot: don't post a trial-reel variant into a sibling's wave (Matteo 2026-12-11).
 
-Talking heads post as 3 trial variants of one reel (same `trial_set`) hours apart on one day (11:00, 14:30, 16:00 NY).
+Talking heads post as 3 trial variants of one reel (same `trial_set`) hours apart on one day (14:30, 17:00, 19:00 NY since 2026-12-17).
 When one variant takes off, siblings posted hours later starve: Saenchai Ep. 1 (2026-11-17, STATUS 12) A took off,
 then D (+4.5 h) got 354 views, B (+24 h) 306, C (+28.5 h) 121. Matteo: "add checks to see if it took off, and if it
 took off, delay the second variants."
@@ -21,7 +21,7 @@ Loma H 3,705 at 6.1 h = 1.81x). A 3x line would never have caught Saenchai Ep. 1
 Views per hour does not separate them (plan A ran faster than Saenchai Ep. 1 A), so the level is the signal.
 
 Siblings: same trial_set, status posted, posted_at within SIBLING_WINDOW_H, a different id.
-Hot -> not_before = now + HOLD_STEP_H (moved to the next 11:00 NY if that falls outside 11:00-16:30 NY),
+Hot -> not_before = now + HOLD_STEP_H (moved to the next 14:30 NY if that falls outside 14:30-19:30 NY),
 hold_count + 1, hold_note, one Telegram note. Re-checked the next time it is due. Views only grow, so a hot sibling
 stays hot: in practice the variant waits until the sibling is SIBLING_WINDOW_H old. After MAX_HOLD_H of holding
 it posts anyway. A released hold gets one note too.
@@ -46,7 +46,8 @@ BASELINE_MIN = 5         # fewer than this -> no baseline, fail open
 SIBLING_WINDOW_H = 36    # siblings posted this recently count
 HOLD_STEP_H = 6          # push per hold
 MAX_HOLD_H = 72          # total hold, then post anyway
-WINDOW_NY = ("11:00", "16:30")   # posts only in the Europe/US overlap (Matteo 2026-11-17)
+WINDOW_NY = ("14:30", "19:30")   # US afternoon and evening, India asleep (00:30 to 06:00 there). Matteo 2026-12-17:
+                                 # the 11:00 NY slot is 21:30 in India and pulled an Indian audience
 
 
 def now():

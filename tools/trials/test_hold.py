@@ -62,11 +62,11 @@ def t_cold():
 
 
 def t_hot_stays_in_window():
-    # With the real 6 h step every due time (>= 11:00 NY) lands past 16:30, so check the in-window path with 3 h.
+    # With the real 6 h step every due time (>= 14:30 NY) lands past 19:30, so check the in-window path with 3 h.
     step = hold.HOLD_STEP_H
     hold.HOLD_STEP_H = 3
     try:
-        t = dt.datetime(2026, 12, 10, 17, 0, tzinfo=UTC)   # 12:00 NY
+        t = dt.datetime(2026, 12, 10, 17, 0, tzinfo=UTC)   # 12:00 NY + 3 h = 15:00 NY
         held, p, n = run(B, [A_POSTED, B], t, lambda m: 2600)
     finally:
         hold.HOLD_STEP_H = step
@@ -77,10 +77,10 @@ def t_hot_stays_in_window():
 
 
 def t_push_crosses_1630():
-    held, p, n = run(B, [A_POSTED, B], T_1430, lambda m: 2600)   # 14:30 NY + 6 h = 20:30 NY -> next day 11:00
-    assert held and ny(p[0]["not_before"]) == "2026-12-11 11:00", p
-    assert p[0]["not_before"] == "2026-12-11T16:00:00Z"
-    assert "Fri 11 Dec 11:00 NY" in n[0][1], n
+    held, p, n = run(B, [A_POSTED, B], T_1430, lambda m: 2600)   # 14:30 NY + 6 h = 20:30 NY -> next day 14:30
+    assert held and ny(p[0]["not_before"]) == "2026-12-11 14:30", p
+    assert p[0]["not_before"] == "2026-12-11T19:30:00Z"
+    assert "Fri 11 Dec 14:30 NY" in n[0][1], n
 
 
 def t_hot_picks_biggest_and_counts():
@@ -90,7 +90,7 @@ def t_hot_picks_biggest_and_counts():
     b_posted = posted("r-B", "2026-12-10T19:31:00Z", "222")
     held, p, n = run(item, [A_POSTED, b_posted, item], t, lambda m: {"111": 4000, "222": 300}[m])
     assert held and p[0]["hold_count"] == 2 and "hold_from" not in p[0] and "sibling A" in p[0]["hold_note"]
-    assert ny(p[0]["not_before"]) == "2026-12-12 11:00", p   # 11:00 NY + 6 h = 17:00 -> next day
+    assert ny(p[0]["not_before"]) == "2026-12-11 17:00", p   # 11:00 NY + 6 h = 17:00 NY, inside the window
 
 
 def t_max_hold():
@@ -154,10 +154,11 @@ def t_hot_line():
 def t_in_window():
     p = lambda s: hold.parse(s)  # noqa: E731
     assert hold.in_window(p("2026-12-10T20:00:00Z")) == p("2026-12-10T20:00:00Z")          # 15:00 NY
-    assert hold.in_window(p("2026-12-10T21:30:00Z")) == p("2026-12-10T21:30:00Z")          # 16:30 NY, edge
-    assert hold.in_window(p("2026-12-10T21:31:00Z")) == p("2026-12-11T16:00:00Z")          # 16:31 NY
-    assert hold.in_window(p("2026-12-10T12:00:00Z")) == p("2026-12-10T16:00:00Z")          # 07:00 NY, same day
-    assert hold.in_window(p("2026-07-10T22:00:00Z")) == p("2026-07-11T15:00:00Z")          # summer, EDT
+    assert hold.in_window(p("2026-12-11T00:30:00Z")) == p("2026-12-11T00:30:00Z")          # 19:30 NY, edge
+    assert hold.in_window(p("2026-12-11T00:31:00Z")) == p("2026-12-11T19:30:00Z")          # 19:31 NY -> next day 14:30
+    assert hold.in_window(p("2026-12-10T12:00:00Z")) == p("2026-12-10T19:30:00Z")          # 07:00 NY, same day
+    assert hold.in_window(p("2026-12-10T16:00:00Z")) == p("2026-12-10T19:30:00Z")          # 11:00 NY (21:30 India) waits
+    assert hold.in_window(p("2026-07-11T00:00:00Z")) == p("2026-07-11T18:30:00Z")          # summer, EDT: 20:00 NY
 
 
 for name, fn in [("no siblings posted", t_no_siblings), ("sibling cold", t_cold),

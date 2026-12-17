@@ -7094,20 +7094,17 @@
       "min_gap_hours": 1.0,
       "crosspost_to": [],
       "video_asset": "2026-12-17-loma-recut-C-phone.mp4",
-      "caption_file": "production/reels/2026-12-17-loma-recut/caption-R.txt",
+      "caption_file": "production/reels/2026-12-17-loma-recut/caption-C.txt",
       "hook": "Why do good boxers look completely lost against Lomachenko?",
       "opening": "question",
       "edit_style": "big captions",
       "hold_if_hot": true,
       "approved": true,
-      "status": "posted",
-      "not_before": "2026-12-17T17:30:00Z",
-      "slot_note": "edit-style test, same hook, same day: 2026-12-17 12:30 NY (moved up: Matteo wants the next optimal slot); hold_if_hot",
+      "status": "queued",
+      "not_before": "2026-12-18T00:00:00Z",
+      "slot_note": "edit-style test, same hook, same day: 2026-12-17 19:00 NY (Matteo 12-17: US-heavy slots, India asleep; own caption per variant); hold_if_hot",
       "approved_note": "Matteo: yes in chat 2026-12-17 ('I want everything to start going out as trials in the next optimal time slot'), after the C/N/D previews were sent",
-      "media_id": "18142201144633780",
-      "posted_at": "2026-12-17T17:36:49+0000",
-      "permalink": "https://www.instagram.com/reel/DhDuro6hUVU/",
-      "note": "found already on Instagram, not re-posted"
+      "note": "never went out: the double-post guard took R's reel for it (one caption for all four). Re-queued 2026-12-17 on Matteo's 'make sure all the ones we made today go out'"
     },
     {
       "id": "2026-12-17-loma-recut-N",
@@ -7121,7 +7118,7 @@
       "min_gap_hours": 1.0,
       "crosspost_to": [],
       "video_asset": "2026-12-17-loma-recut-N-phone.mp4",
-      "caption_file": "production/reels/2026-12-17-loma-recut/caption-R.txt",
+      "caption_file": "production/reels/2026-12-17-loma-recut/caption-N.txt",
       "hook": "Why do good boxers look completely lost against Lomachenko?",
       "opening": "question",
       "edit_style": "footage never stops (no black pages)",
@@ -7129,7 +7126,7 @@
       "approved": true,
       "status": "queued",
       "not_before": "2026-12-17T20:00:00Z",
-      "slot_note": "2026-12-17 15:00 NY (Matteo 12-17: every variant gets its own caption and a US-heavy slot; held 30 min while the captions are written); hold_if_hot",
+      "slot_note": "edit-style test, same hook, same day: 2026-12-17 15:00 NY (Matteo 12-17: US-heavy slots, India asleep; own caption per variant); hold_if_hot",
       "approved_note": "Matteo: yes in chat 2026-12-17 ('I want everything to start going out as trials in the next optimal time slot'), after the C/N/D previews were sent"
     },
     {
@@ -7144,15 +7141,15 @@
       "min_gap_hours": 1.0,
       "crosspost_to": [],
       "video_asset": "2026-12-17-loma-recut-D-phone.mp4",
-      "caption_file": "production/reels/2026-12-17-loma-recut/caption-R.txt",
+      "caption_file": "production/reels/2026-12-17-loma-recut/caption-D.txt",
       "hook": "Why do good boxers look completely lost against Lomachenko?",
       "opening": "question",
       "edit_style": "drawings from frame 0",
       "hold_if_hot": true,
       "approved": true,
       "status": "queued",
-      "not_before": "2026-12-17T21:00:00Z",
-      "slot_note": "edit-style test, same hook, same day: 2026-12-17 16:00 NY (moved up: Matteo wants the next optimal slot); hold_if_hot",
+      "not_before": "2026-12-17T22:00:00Z",
+      "slot_note": "edit-style test, same hook, same day: 2026-12-17 17:00 NY (Matteo 12-17: US-heavy slots, India asleep; own caption per variant); hold_if_hot",
       "approved_note": "Matteo: yes in chat 2026-12-17 ('I want everything to start going out as trials in the next optimal time slot'), after the C/N/D previews were sent"
     }
   ]
