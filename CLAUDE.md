@@ -82,9 +82,14 @@ task needs it. Open items: [STATUS.md](STATUS.md) (read at session start, update
   - **Every reel loops.** Write each hook as <lead-in> + <hook> said in one take, e.g. "Here's why | most people train for years and look the same." The edit opens on the hook and puts the lead-in as the last words, after the CTA.
   - **Hooks:** read [production/trials/HOOK-RULES.md](production/trials/HOOK-RULES.md) first (our skip data: the hook must leave a question open, no résumé/stat or setup-only openings). Then check niche proof (production/competitors/outliers.json, ideas.json), then production/trials/learnings.md (question and contrast win here). Kallaway shape: topic + viewer in line 1, a "but", the contrarian snapback. Under 12 words, strongest word first, frame 0 moving, on-screen text 3 to 5 words that adds to the spoken line. Never "Hi, I'm". 3 hooks that look different in frame 0.
 - **Trial spacing (Matteo 2026-12-11, replaces "15 min apart" for talking heads):** a reel's three variants post the same
-  day hours apart, 11:00 / 14:30 / 16:00 New York, each with `hold_if_hot: true`: `tools/trials/hold.py` holds a later variant
+  day hours apart, 14:30 / 17:00 / 19:00 New York, each with `hold_if_hot: true`: `tools/trials/hold.py` holds a later variant
   while a sibling posted in the last 36 h is taking off (at or above 1.25x the median of the last 30 variants), re-checks, and
   lets it go after 72 h. Set the three `not_before` times by hand; `trials.py schedule` still writes 15-minute slots.
+- **US hours, one caption per variant (Matteo 2026-12-17):** trial reels go out when the US is on and India is asleep,
+  14:30 to 19:30 New York (00:30 to 06:00 in India). The old 11:00 NY slot is 21:30 in India and he saw it pull an Indian
+  audience; the hold guard's window is the same 14:30 to 19:30. Every variant gets its own caption file, different from the
+  first line to the hashtags ("so the algo doesn't put us in 0 view jail"); it still carries the phrases the DM bot matches
+  (`docs/plans/plans.json`). The post queue fails an item whose caption repeats, word for word, one posted in the last 30 days.
 - **What wins:** identity and contrast beat instruction. Best ever: `6 SIGNS YOU WERE BORN TO BE A FIGHTER`
   (331k, caption opens `Some people train for fun.`); #2 `8 WAYS TO FIGHT LIKE A KILLER WITHOUT SPARRING 5X/WEEK`
   (161k). Barrier-removal (`You don't need X`) is spent. Reels win; carousels are unproven, retested only with

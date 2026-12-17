@@ -87,8 +87,9 @@ re-render, move the reports to `review/round1/`, rebuild the packs, and run the 
 Keep his explicit choices unless a reviewer shows they break one of his own rules; list every such override in the report.
 
 ## 8. Queue as trial reels
-- One reel per day, its three variants the SAME day at 11:00, 14:30 and 16:00 New York (Matteo 2026-12-11: hours apart, not
-  15 minutes). Never spread one reel's variants over days by plan.
+- One reel per day, its three variants the SAME day at 14:30, 17:00 and 19:00 New York (Matteo 2026-12-11: hours apart, not
+  15 minutes; 2026-12-17: US hours with India asleep, never the old 11:00 slot). Each variant has its own caption file, no
+  two alike (Matteo 2026-12-17); the post queue fails a word-for-word repeat. Never spread one reel's variants over days by plan.
 - Set `hold_if_hot: true` on each: `tools/trials/hold.py` holds a later variant while a sibling is taking off (the account's
   own data: siblings posted after a hit starved). `python -P tools/trials/hold.py status` shows what it would do.
 - Push the finals to the media release / R2 (`tools/video/media.sh push`), add queue items through `tools/state.py` (copy the

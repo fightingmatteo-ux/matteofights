@@ -98,13 +98,33 @@ def test_same_caption_already_on_instagram_is_not_reposted(q, monkeypatch):
     assert calls == [] and got["status"] == "posted" and got["media_id"] == "900"
 
 
-def test_sibling_with_the_same_caption_still_posts(q, monkeypatch):
-    """Variants of one test can share a caption: the sibling's reel must not count as this item's."""
+def test_sibling_opening_on_the_same_line_still_posts(q, monkeypatch, tmp_path):
+    """Variants of one test can open on the same line: the sibling's reel must not count as this item's."""
     write, calls = q
-    write(item("r", status="posted", media_id="900"), item("c", min_gap_hours=1.0))
+    first = (run_queue.ROOT / CAPTION).read_text(encoding="utf-8").splitlines()[0]
+    own = tmp_path / "caption-c.txt"
+    own.write_text(first + "\n\nA different body for this variant.\n", encoding="utf-8")
+    write(item("r", status="posted", media_id="900"), item("c", min_gap_hours=1.0, caption_file=str(own)))
     monkeypatch.setattr(run_queue, "recent_posts", lambda: [_post("900", CAPTION)])
     with pytest.raises(SystemExit) as e:
         run_queue.main()
     assert e.value.code == 0 and len(calls) == 1
     got = state.get("queue", "c")
     assert got["status"] == "posted" and got["media_id"] == "123" and "note" not in got
+
+
+def test_word_for_word_caption_of_a_posted_item_never_posts(q):
+    write, calls = q
+    write(item("r", status="posted", media_id="900", posted_at=run_queue.now().strftime("%Y-%m-%dT%H:%M:%SZ")),
+          item("c"))
+    run_queue.main()
+    got = state.get("queue", "c")
+    assert calls == [] and got["status"] == "failed" and "same caption" in got["error"] and "r" in got["error"]
+
+
+def test_old_post_with_the_same_caption_does_not_block(q):
+    write, calls = q
+    write(item("r", status="posted", media_id="900", posted_at="2026-01-01T00:00:00Z"), item("c"))
+    with pytest.raises(SystemExit):
+        run_queue.main()
+    assert len(calls) == 1 and state.get("queue", "c")["status"] == "posted"

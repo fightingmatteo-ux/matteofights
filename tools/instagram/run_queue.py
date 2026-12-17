@@ -7,8 +7,9 @@ Items with hold_if_hot: true wait (not_before pushed later) while a trial_set si
 taking off; see tools/trials/hold.py.
 Items with app_audio get that Instagram library sound attached through the Audio API (audio.py, FB_USER_TOKEN).
 Guard against double posts: if a post from the last 24 h already starts with the item's caption, it is
-marked posted instead of posting again (unless that post already belongs to another queue item: test variants
-may share one caption). An item is set to "posting" before the API call, and "posting" items are
+marked posted instead of posting again (unless that post already belongs to another queue item).
+Never two reels with one caption (Matteo 2026-12-17): an item whose caption is word for word that of a queue item
+posted in the last 30 days is set to "failed" with the reason, not posted. An item is set to "posting" before the API call, and "posting" items are
 never picked again, so a failed state write after a successful post can't cause a second post.
 All reads and writes go through tools/state.py.
 """
@@ -51,6 +52,11 @@ def main():
            and dt.datetime.fromisoformat(i["not_before"].replace("Z", "+00:00")) <= now()]
     item = None
     for cand in sorted(due, key=lambda i: i["not_before"]):
+        twin = same_caption(cand, items)
+        if twin:   # Matteo 2026-12-17: never two reels with one caption (the second can be treated as a repost)
+            state.patch("queue", cand["id"], {"status": "failed", "error": f"same caption, word for word, as {twin['id']} "
+                        f"(posted {twin.get('posted_at') or 'just now'}). Give it its own caption file, then set status back to queued."})
+            print(f"{cand['id']}: not posted, same caption as {twin['id']}"); continue
         if hold_if_hot(cand, items):  # HOLD-IF-HOT hook (tools/trials/hold.py): a sibling took off, cand moved later
             continue
         if not cand.get("app_audio") or cand.get("audio_id"):
@@ -66,8 +72,8 @@ def main():
     posts = recent_posts()
 
     first_line = caption.splitlines()[0].strip()
-    # A post that another queue item already owns is that item's, not this one's: variants of one test may share a
-    # caption (loma-recut, 2026-12-17: C was marked posted on R's reel and never went out).
+    # A post that another queue item already owns is that item's, not this one's: variants of one test can open on
+    # the same line (loma-recut, 2026-12-17: C was marked posted on R's reel and never went out).
     taken = {str(i["media_id"]) for i in items if i.get("media_id") and i["id"] != item["id"]}
     for p in posts:
         if str(p["id"]) in taken:
@@ -105,6 +111,35 @@ def main():
         result = dict(status="failed", error=out.strip().splitlines()[-1][:500] if out.strip() else f"exit {r.returncode}")
     state.patch("queue", item["id"], result)
     sys.exit(0 if result["status"] == "posted" else 1)
+
+
+SAME_CAPTION_DAYS = 30
+
+
+def _caption_key(item):
+    f = item.get("caption_file")
+    try:
+        return " ".join((ROOT / f).read_text(encoding="utf-8").lower().split()) if f else None
+    except OSError:
+        return None
+
+
+def same_caption(item, items):
+    """The queue item already on Instagram (posted in the last SAME_CAPTION_DAYS, or posting now) whose caption is
+    word for word this item's, else None. The item then fails instead of posting; the Health check reports it."""
+    key = _caption_key(item)
+    if not key:
+        return None
+    cut = now() - dt.timedelta(days=SAME_CAPTION_DAYS)
+    for i in items:
+        if i["id"] == item["id"] or i.get("status") not in ("posted", "posting"):
+            continue
+        at = i.get("posted_at") or i.get("posting_since")
+        if at and dt.datetime.fromisoformat(at.replace("Z", "+00:00").replace("+0000", "+00:00")) < cut:
+            continue
+        if _caption_key(i) == key:
+            return i
+    return None
 
 
 def hold_if_hot(item, items):
