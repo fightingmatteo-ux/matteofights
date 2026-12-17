@@ -7100,10 +7100,14 @@
       "edit_style": "big captions",
       "hold_if_hot": true,
       "approved": true,
-      "status": "queued",
+      "status": "posted",
       "not_before": "2026-12-17T17:30:00Z",
       "slot_note": "edit-style test, same hook, same day: 2026-12-17 12:30 NY (moved up: Matteo wants the next optimal slot); hold_if_hot",
-      "approved_note": "Matteo: yes in chat 2026-12-17 ('I want everything to start going out as trials in the next optimal time slot'), after the C/N/D previews were sent"
+      "approved_note": "Matteo: yes in chat 2026-12-17 ('I want everything to start going out as trials in the next optimal time slot'), after the C/N/D previews were sent",
+      "media_id": "18142201144633780",
+      "posted_at": "2026-12-17T17:36:49+0000",
+      "permalink": "https://www.instagram.com/reel/DhDuro6hUVU/",
+      "note": "found already on Instagram, not re-posted"
     },
     {
       "id": "2026-12-17-loma-recut-N",
