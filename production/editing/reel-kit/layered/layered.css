@@ -1,0 +1,32 @@
+/* The layered look. Fonts in assets/fonts (layered.Reel.install copies them). */
+@font-face { font-family: "Geist"; src: url("assets/fonts/Geist-latin.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "Geist Mono"; src: url("assets/fonts/GeistMono-latin.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "Instrument Serif"; src: url("assets/fonts/InstrumentSerif-Italic-latin.woff2") format("woff2"); font-style: italic; font-weight: 400; font-display: block; }
+
+/* the wall: sits over the A-roll and under his cut-out */
+#ly-dark, #ly-page { position: absolute; inset: 0; opacity: 0; pointer-events: none; }
+#ly-dark { mix-blend-mode: multiply; }
+#ly-back, #ly-front, #ly-top, #ly-over { position: absolute; inset: 0; pointer-events: none; }
+.ly-anc { position: absolute; left: 0; top: 0; width: 0; height: 0; will-change: transform; }
+.ly-a-frame { width: 1080px; height: 1920px; }   /* so raw markup with inset: 0 or left/right: 0 fills the frame */
+.ly-pos { position: absolute; width: 0; height: 0; perspective: 1500px; }
+.ly-al { position: absolute; left: 0; top: 0; width: max-content; transform-style: preserve-3d; }
+.ly-it { visibility: hidden; opacity: 0; display: flex; flex-direction: column; white-space: nowrap; will-change: transform, filter, opacity; }
+.ly-it.ly-center { align-items: center; text-align: center; }
+.ly-it.ly-left { align-items: flex-start; text-align: left; }
+.ly-it.ly-right { align-items: flex-end; text-align: right; }
+.ly-ln { white-space: nowrap; }
+.ly-w { display: inline-block; position: relative; opacity: 0; will-change: transform, filter, opacity; }
+.ly-c { display: inline-block; opacity: 0; }
+.ly-orb { position: absolute; left: 0; top: 0; white-space: nowrap; opacity: 0; will-change: transform, filter, opacity; }
+#ly-flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+#ly-vig { position: absolute; inset: 0; pointer-events: none; opacity: 0;
+  background: radial-gradient(ellipse 75% 62% at 50% 52%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.55) 100%); }
+
+/* small drawn parts used by reels (reticle brackets, rules, dashed frames) */
+.ly-brk { position: absolute; width: 46px; height: 46px; border: 5px solid currentColor; }
+.ly-brk.tl { border-right: 0; border-bottom: 0; } .ly-brk.tr { border-left: 0; border-bottom: 0; }
+.ly-brk.bl { border-right: 0; border-top: 0; } .ly-brk.br { border-left: 0; border-top: 0; }
+.ly-box { position: absolute; visibility: hidden; opacity: 0; }
+.ly-dash { position: absolute; border: 5px dashed currentColor; }
+.ly-line { position: absolute; transform-origin: 0 50%; }

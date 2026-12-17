@@ -31,6 +31,10 @@ def head_top(fg_webm, t, x0=300, x1=780, thr=128):
 
 def main():
     import onnxruntime as ort
+    try:
+        import cv2
+    except ImportError:
+        cv2 = None
 
     ap = argparse.ArgumentParser()
     ap.add_argument("src"); ap.add_argument("out")
@@ -38,6 +42,13 @@ def main():
     ap.add_argument("--to", dest="t1", type=float, default=None)
     ap.add_argument("--model", default="rvm_mobilenetv3_fp32.onnx")
     ap.add_argument("--ratio", type=float, default=0.25, help="RVM downsample_ratio (0.25 suits 1080p)")
+    ap.add_argument("--fgr", action="store_true", help="edge pixels take RVM's own foreground colour, so no wall-coloured "
+                    "halo shows when the background behind him is darkened or replaced (the layered look)")
+    ap.add_argument("--wall", action="store_true", help="he stands in front of a light, even wall: hair edges are cleaned against "
+                    "the wall's own colour (no pale haze around his curls on a dark background). Needs opencv")
+    ap.add_argument("--key-below", type=float, default=None, help="pixel row: below it, anything clearly darker than the wall "
+                    "also counts as him (a bag or pads he holds, which the model leaves half see-through), so a silhouette or a "
+                    "dark wall shows no patchy hole. For a light, even wall only")
     a = ap.parse_args()
 
     info = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
@@ -67,7 +78,49 @@ def main():
         src = (rgb.astype(np.float32) / 255).transpose(2, 0, 1)[None]
         fgr, pha, *rec = sess.run(None, {"src": src, "r1i": rec[0], "r2i": rec[1], "r3i": rec[2], "r4i": rec[3],
                                          "downsample_ratio": ratio})
-        alpha = (np.clip(pha[0, 0], 0, 1) * 255).astype(np.uint8)
+        pa = np.clip(pha[0, 0], 0, 1)
+        rgbf = wallmap = None
+        if (a.wall or a.key_below is not None) and cv2 is not None:
+            # the wall's colour everywhere in the frame, from the parts the model is sure are wall
+            rgbf = rgb.astype(np.float32)
+            sm = cv2.resize(rgbf, (W // 8, H // 8), interpolation=cv2.INTER_AREA)
+            sb = cv2.resize((pa < 0.02).astype(np.float32), (W // 8, H // 8), interpolation=cv2.INTER_AREA)
+            top = sb[: sb.shape[0] // 2] > 0.9                              # the wall is what fills the upper half around him
+            med = np.median(sm[: sb.shape[0] // 2][top], axis=0) if top.any() else np.array([200, 200, 200], np.float32)
+            sb = sb * (np.abs(sm - med).max(2) < 60)                         # a dark thing the model calls background (a bag) is not wall
+            num, den = cv2.blur(sm * sb[..., None], (41, 41)), cv2.blur(sb, (41, 41))[..., None]
+            wallmap = cv2.resize(np.where(den > 0.02, num / np.maximum(den, 1e-4), med).astype(np.float32), (W, H), interpolation=cv2.INTER_LINEAR)
+        if a.wall and wallmap is not None:
+            # near his outline, anything colourless that still looks like the wall IS wall (the gaps between his curls)
+            near = cv2.dilate((cv2.resize(pa, (W // 4, H // 4), interpolation=cv2.INTER_AREA) < 0.97).astype(np.uint8), np.ones((13, 13), np.uint8))
+            near = cv2.resize(near, (W, H), interpolation=cv2.INTER_NEAREST).astype(bool)
+            edge = (pa < 0.97) | (near & ((rgbf.max(2) - rgbf.min(2)) < 16))
+            t = np.clip((np.abs(rgbf - wallmap).max(2) - 8) / 26, 0, 1)
+            pa = np.where(edge, pa * t * t * (3 - 2 * t), pa)
+            fore = (rgbf - (1 - pa)[..., None] * wallmap) / np.maximum(pa, 0.3)[..., None]    # take the wall's light out of his edge
+            rgb = np.where((edge & (pa < 0.97))[..., None], np.clip(np.maximum(fore, 0.35 * rgbf), 0, 255).astype(np.uint8), rgb)
+        if a.key_below is not None:
+            if n == 0:
+                ramp = np.clip((np.arange(H, dtype=np.float32) - a.key_below) / 80, 0, 1)[:, None]
+            lw = np.array([0.299, 0.587, 0.114], np.float32)
+            luma = rgb.astype(np.float32) @ lw if rgbf is None else rgbf @ lw
+            wl = wallmap @ lw if wallmap is not None else 200.0
+            key = np.clip((wl - luma - 45) / 40, 0, 1)
+            pa = np.maximum(pa, key * key * (3 - 2 * key) * ramp)
+            if cv2 is not None:      # holes inside him (a pale mic, a logo) are him too; the bottom edge counts as closed
+                small = (cv2.resize(pa, (W // 4, H // 4), interpolation=cv2.INTER_AREA) > 0.5).astype(np.uint8)
+                pad = np.zeros((small.shape[0] + 2, small.shape[1] + 2), np.uint8)
+                pad[1:-1, 1:-1] = small
+                pad[-1, :] = 1
+                ff = pad.copy()
+                cv2.floodFill(ff, None, (0, 0), 2)
+                body = ((ff[1:-1, 1:-1] == 0) | (small > 0)).astype(np.uint8)       # him, holes closed
+                inside = cv2.erode(np.pad(body, ((0, 3), (0, 0)), constant_values=1), np.ones((5, 5), np.uint8))[:-3]   # his edge stays the model's
+                pa = np.maximum(pa, cv2.resize(inside.astype(np.float32), (W, H), interpolation=cv2.INTER_LINEAR) * ramp)
+        alpha = (pa * 255).astype(np.uint8)
+        if a.fgr and not a.wall:   # only where he is semi-transparent (hair, edges): solid pixels keep the camera's own colour
+            edge = (pa < 0.97)[..., None]
+            rgb = np.where(edge, (np.clip(fgr[0], 0, 1).transpose(1, 2, 0) * 255).astype(np.uint8), rgb)
         wr.stdin.write(np.dstack([rgb, alpha]).tobytes())
         n += 1
         if n % 30 == 0:

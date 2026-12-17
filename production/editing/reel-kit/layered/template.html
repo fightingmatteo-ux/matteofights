@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/lib/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; background: #000; }
+      .full { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      #cam { position: absolute; inset: 0; overflow: hidden; }
+      #cam-inner { position: absolute; inset: 0; transform-origin: 50% 100%; }
+      #fg-wrap { position: absolute; inset: 0; }
+      {{LY_CSS}}
+      {{EXTRA_CSS}}
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="{{DUR}}" data-width="1080" data-height="1920">
+      <!-- the stack, back to front: footage, wall treatment, type behind him, HIM (cut-out), type in front, cutaways, type over the cutaways -->
+      <div id="cam"><div id="cam-inner">
+        <video id="aroll" class="clip full" src="{{AROLL}}" data-start="0" data-duration="{{DUR}}" data-track-index="0" muted playsinline></video>
+        <div id="ly-dark"></div>
+        <div id="ly-page"></div>
+        <div id="ly-back">
+{{LY_BACK}}
+        </div>
+        <div id="fg-wrap"><video id="fg" class="clip full" src="{{FG}}" data-start="0" data-duration="{{DUR}}" data-track-index="2" muted playsinline></video></div>
+        <div id="ly-front">
+{{LY_FRONT}}
+        </div>
+        {{BROLL}}
+        <div id="ly-top">
+{{LY_TOP}}
+        </div>
+      </div></div>
+      <div id="ly-vig"></div>
+      <div id="ly-over">
+{{LY_OVER}}
+      </div>
+      <div id="ly-flash"></div>
+
+      <audio id="vo" src="{{AROLL}}" data-start="0" data-duration="{{DUR}}" data-track-index="10" data-volume="1"></audio>
+      {{LY_AUDIO}}
+    </div>
+
+    <script>{{LY_JS}}</script>
+    <script>
+      const PLAN = {{LY_PLAN}};
+      const TRACK = {{LY_TRACK}};
+      const tl = gsap.timeline({ paused: true });
+      Layered.animate(tl, PLAN, TRACK);
+      {{EXTRA_JS}}
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

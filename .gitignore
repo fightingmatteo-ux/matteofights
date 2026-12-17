@@ -63,3 +63,9 @@ control-site/public/videos/
 # RVM model + venv for the editorial cut-out (make.sh)
 *.onnx
 .superpowers/
+
+# layered kit: models, the finished sound mix (it carries the music) and measured stills are rebuilt, not kept
+*.task
+production/reels/*/assets/mix_*.wav
+production/reels/*/assets/broll/*.wav
+production/reels/*/review/_*.wav

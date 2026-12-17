@@ -1,0 +1,235 @@
+{
+ "variant": "R",
+ "duration": 38.29,
+ "segments": [
+  {
+   "i": 0,
+   "name": "hook",
+   "start": 0.0,
+   "end": 5.15
+  },
+  {
+   "i": 1,
+   "name": "side",
+   "start": 5.15,
+   "end": 13.37
+  },
+  {
+   "i": 2,
+   "name": "stools",
+   "start": 13.37,
+   "end": 17.61
+  },
+  {
+   "i": 3,
+   "name": "pivot",
+   "start": 17.61,
+   "end": 25.47
+  },
+  {
+   "i": 4,
+   "name": "takeaway",
+   "start": 25.47,
+   "end": 30.81
+  },
+  {
+   "i": 5,
+   "name": "ask",
+   "start": 30.81,
+   "end": 38.29
+  }
+ ],
+ "faces": [
+  [
+   13.9,
+   16.61,
+   171.81,
+   174.48
+  ],
+  [
+   17.69,
+   18.8,
+   163.08,
+   164.15
+  ],
+  [
+   27.35,
+   28.77,
+   150.5,
+   151.88
+  ],
+  [
+   34.38,
+   36.52,
+   186.97,
+   189.07
+  ]
+ ],
+ "cutaways": [
+  [
+   0.0,
+   3.3,
+   "lost"
+  ],
+  [
+   3.3,
+   6.39,
+   "vs"
+  ],
+  [
+   6.39,
+   9.12,
+   "side1"
+  ],
+  [
+   9.12,
+   13.9,
+   "side2"
+  ],
+  [
+   18.8,
+   25.47,
+   "board"
+  ],
+  [
+   25.47,
+   27.35,
+   "bag"
+  ],
+  [
+   28.77,
+   30.81,
+   "spar"
+  ],
+  [
+   36.52,
+   38.29,
+   "end still"
+  ]
+ ],
+ "pages": [
+  {
+   "t0": 16.61,
+   "t1": 17.69,
+   "bg": "#0B0B0D",
+   "sil": false,
+   "hide": true,
+   "whip": false
+  },
+  {
+   "t0": 30.81,
+   "t1": 34.38,
+   "bg": "#0B0B0D",
+   "sil": false,
+   "hide": true,
+   "whip": false
+  }
+ ],
+ "board": {
+  "start": 18.8,
+  "freeze_a": [
+   19.3,
+   20.0
+  ],
+  "freeze_b": [
+   20.4,
+   23.95
+  ],
+  "hit": 24.35,
+  "ring_out": 20.75
+ },
+ "open": "clip",
+ "hook_punch": 0.0,
+ "title_end": 5.15,
+ "broll": {
+  "lost @0.0": {
+   "start": 0.0,
+   "dur": 3.3
+  },
+  "vs @3.3": {
+   "start": 3.3,
+   "dur": 3.09
+  },
+  "side1 @6.4": {
+   "start": 6.39,
+   "dur": 2.73
+  },
+  "side2 @9.1": {
+   "start": 9.12,
+   "dur": 4.78
+  },
+  "board @18.8": {
+   "start": 18.8,
+   "dur": 6.67
+  },
+  "bag @25.5": {
+   "start": 25.47,
+   "dur": 1.88
+  },
+  "spar @28.8": {
+   "start": 28.77,
+   "dur": 2.04
+  },
+  "end still @36.5": {
+   "start": 36.52,
+   "dur": 1.77
+  }
+ },
+ "cards": [
+  {
+   "t0": 30.81,
+   "t1": 34.38,
+   "word": "PLAN (vote page)",
+   "slam": true,
+   "key_t": 31.37
+  },
+  {
+   "t0": 16.61,
+   "t1": 17.61,
+   "word": "why? (black page)",
+   "slam": false,
+   "key_t": null
+  },
+  {
+   "t0": 36.52,
+   "t1": 38.29,
+   "word": "PLAN + YOUR FIGHTER (end card)",
+   "slam": false,
+   "key_t": null
+  }
+ ],
+ "keys": [
+  {
+   "t": 2.69,
+   "fx": "lost?"
+  },
+  {
+   "t": 4.01,
+   "fx": "LOMACHENKO"
+  },
+  {
+   "t": 8.73,
+   "fx": "side."
+  },
+  {
+   "t": 14.99,
+   "fx": "QUIT"
+  },
+  {
+   "t": 17.81,
+   "fx": "PIVOT"
+  },
+  {
+   "t": 29.27,
+   "fx": "STEPS"
+  },
+  {
+   "t": 31.37,
+   "fx": "PLAN"
+  },
+  {
+   "t": 34.43,
+   "fx": "FREE."
+  }
+ ]
+}

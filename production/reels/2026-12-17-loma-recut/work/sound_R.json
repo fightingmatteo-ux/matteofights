@@ -1,0 +1,218 @@
+[
+ {
+  "t": 0.0,
+  "sound": "voice",
+  "gain_db": 0.0,
+  "len": 38.29
+ },
+ {
+  "t": 0,
+  "sound": "music epic-bold-drums-alex-morgan.mp3 from 17.19s (its lift at 22.34s lands on 5.15s)",
+  "gain_db": -19.0,
+  "len": 38.29
+ },
+ {
+  "t": 0.01,
+  "sound": "drop_01",
+  "gain_db": -20,
+  "len": 2.07
+ },
+ {
+  "t": 3.225,
+  "sound": "click_01",
+  "gain_db": -16,
+  "len": 0.16
+ },
+ {
+  "t": 3.999,
+  "sound": "hit_02",
+  "gain_db": -13,
+  "len": 0.34
+ },
+ {
+  "t": 6.543,
+  "sound": "click_02",
+  "gain_db": -16,
+  "len": 0.09
+ },
+ {
+  "t": 8.714,
+  "sound": "hit_07",
+  "gain_db": -17,
+  "len": 0.34
+ },
+ {
+  "t": 9.045,
+  "sound": "click_01",
+  "gain_db": -16,
+  "len": 0.16
+ },
+ {
+  "t": 14.93,
+  "sound": "drop_01",
+  "gain_db": -15,
+  "len": 2.1
+ },
+ {
+  "t": 14.958,
+  "sound": "hit_03",
+  "gain_db": -15,
+  "len": 0.34
+ },
+ {
+  "t": 16.985,
+  "sound": "riser_01",
+  "gain_db": -19,
+  "len": 1.03
+ },
+ {
+  "t": 17.75,
+  "sound": "drop_01",
+  "gain_db": -13,
+  "len": 2.1
+ },
+ {
+  "t": 17.773,
+  "sound": "hit_01",
+  "gain_db": -11,
+  "len": 0.34
+ },
+ {
+  "t": 18.803,
+  "sound": "click_02",
+  "gain_db": -18,
+  "len": 0.09
+ },
+ {
+  "t": 19.225,
+  "sound": "click_01",
+  "gain_db": -12,
+  "len": 0.16
+ },
+ {
+  "t": 20.325,
+  "sound": "click_01",
+  "gain_db": -13,
+  "len": 0.16
+ },
+ {
+  "t": 20.823,
+  "sound": "click_02",
+  "gain_db": -18,
+  "len": 0.09
+ },
+ {
+  "t": 21.763,
+  "sound": "click_02",
+  "gain_db": -18,
+  "len": 0.09
+ },
+ {
+  "t": 24.339,
+  "sound": "hit_04",
+  "gain_db": -8,
+  "len": 0.34
+ },
+ {
+  "t": 24.349,
+  "sound": "hit_08",
+  "gain_db": -10,
+  "len": 0.34
+ },
+ {
+  "t": 25.47,
+  "sound": "cutaway sound: b_bag.wav",
+  "gain_db": -13,
+  "len": 1.95
+ },
+ {
+  "t": 28.243,
+  "sound": "click_02",
+  "gain_db": -17,
+  "len": 0.09
+ },
+ {
+  "t": 28.695,
+  "sound": "click_01",
+  "gain_db": -15,
+  "len": 0.16
+ },
+ {
+  "t": 29.238,
+  "sound": "hit_05",
+  "gain_db": -15,
+  "len": 0.34
+ },
+ {
+  "t": 30.89,
+  "sound": "riser_01",
+  "gain_db": -17,
+  "len": 0.73
+ },
+ {
+  "t": 31.31,
+  "sound": "drop_01",
+  "gain_db": -15,
+  "len": 2.1
+ },
+ {
+  "t": 31.354,
+  "sound": "hit_07",
+  "gain_db": -11,
+  "len": 0.34
+ },
+ {
+  "t": 32.235,
+  "sound": "click_01",
+  "gain_db": -17,
+  "len": 0.16
+ },
+ {
+  "t": 32.435,
+  "sound": "click_01",
+  "gain_db": -15,
+  "len": 0.16
+ },
+ {
+  "t": 32.635,
+  "sound": "click_01",
+  "gain_db": -13,
+  "len": 0.16
+ },
+ {
+  "t": 34.493,
+  "sound": "click_02",
+  "gain_db": -19,
+  "len": 0.09
+ },
+ {
+  "t": 34.623,
+  "sound": "click_02",
+  "gain_db": -18,
+  "len": 0.09
+ },
+ {
+  "t": 34.753,
+  "sound": "click_02",
+  "gain_db": -17,
+  "len": 0.09
+ },
+ {
+  "t": 34.883,
+  "sound": "click_02",
+  "gain_db": -16,
+  "len": 0.09
+ },
+ {
+  "t": 35.013,
+  "sound": "click_02",
+  "gain_db": -15,
+  "len": 0.09
+ },
+ {
+  "t": 36.465,
+  "sound": "click_01",
+  "gain_db": -15,
+  "len": 0.16
+ }
+]
