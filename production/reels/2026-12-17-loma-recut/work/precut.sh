@@ -68,6 +68,15 @@ if [ ! -e assets/media/fg_R_full.webm ]; then
   [ -f rvm.onnx ] || curl -sSL -o rvm.onnx https://github.com/PeterL1n/RobustVideoMatting/releases/download/v1.0.0/rvm_mobilenetv3_fp32.onnx
   CUTOUT_BITRATE=14M $PY ../../editing/reel-kit/editorial/cutout.py assets/media/aroll_R.mp4 assets/media/fg_R_full.webm --model rvm.onnx --fgr
 fi
+# the runner's ffmpeg leaves some clips (the board, written from raw frames) without a colour tag, and build.py refuses an
+# untagged cutaway (an HDR one drops captions in a full render): tag every untagged clip bt709 in place, without re-encoding
+for f in assets/broll/b_*.mp4; do
+  trc=$(ffprobe -v error -select_streams v:0 -show_entries stream=color_transfer -of csv=p=0 "$f")
+  if [ "$trc" != bt709 ]; then
+    ffmpeg -v error -y -i "$f" -c copy -bsf:v h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0 "$f.tmp.mp4" && mv "$f.tmp.mp4" "$f"
+    echo "tagged bt709: $f (was '$trc')"
+  fi
+done
 # every style is built on R's a-roll and cut-out; the packer only takes a variant's own copies (tools/render/submit.py keep())
 for v in ${VARIANTS:-}; do
   [ "$v" = R ] && continue
