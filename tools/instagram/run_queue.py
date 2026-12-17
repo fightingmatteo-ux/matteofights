@@ -7,7 +7,8 @@ Items with hold_if_hot: true wait (not_before pushed later) while a trial_set si
 taking off; see tools/trials/hold.py.
 Items with app_audio get that Instagram library sound attached through the Audio API (audio.py, FB_USER_TOKEN).
 Guard against double posts: if a post from the last 24 h already starts with the item's caption, it is
-marked posted instead of posting again. An item is set to "posting" before the API call, and "posting" items are
+marked posted instead of posting again (unless that post already belongs to another queue item: test variants
+may share one caption). An item is set to "posting" before the API call, and "posting" items are
 never picked again, so a failed state write after a successful post can't cause a second post.
 All reads and writes go through tools/state.py.
 """
@@ -65,7 +66,12 @@ def main():
     posts = recent_posts()
 
     first_line = caption.splitlines()[0].strip()
+    # A post that another queue item already owns is that item's, not this one's: variants of one test may share a
+    # caption (loma-recut, 2026-12-17: C was marked posted on R's reel and never went out).
+    taken = {str(i["media_id"]) for i in items if i.get("media_id") and i["id"] != item["id"]}
     for p in posts:
+        if str(p["id"]) in taken:
+            continue
         if now() - p["at"] < dt.timedelta(hours=24) and (p.get("caption") or "").strip().startswith(first_line):
             state.patch("queue", item["id"], dict(status="posted", media_id=p["id"], posted_at=p["timestamp"],
                                                   permalink=p.get("permalink"), note="found already on Instagram, not re-posted"))

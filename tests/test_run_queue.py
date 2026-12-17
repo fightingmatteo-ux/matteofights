@@ -80,3 +80,31 @@ def test_posting_item_is_never_picked(q):
     write(item("a", status="posting"))
     run_queue.main()
     assert calls == []
+
+
+def _post(id, caption_file, minutes_ago=200):
+    at = run_queue.now() - run_queue.dt.timedelta(minutes=minutes_ago)
+    cap = (run_queue.ROOT / caption_file).read_text(encoding="utf-8")
+    return {"id": id, "caption": cap, "permalink": f"https://instagram.com/reel/{id}", "at": at,
+            "timestamp": at.strftime("%Y-%m-%dT%H:%M:%S+0000")}
+
+
+def test_same_caption_already_on_instagram_is_not_reposted(q, monkeypatch):
+    write, calls = q
+    write(item("a"))
+    monkeypatch.setattr(run_queue, "recent_posts", lambda: [_post("900", CAPTION)])
+    run_queue.main()
+    got = state.get("queue", "a")
+    assert calls == [] and got["status"] == "posted" and got["media_id"] == "900"
+
+
+def test_sibling_with_the_same_caption_still_posts(q, monkeypatch):
+    """Variants of one test can share a caption: the sibling's reel must not count as this item's."""
+    write, calls = q
+    write(item("r", status="posted", media_id="900"), item("c", min_gap_hours=1.0))
+    monkeypatch.setattr(run_queue, "recent_posts", lambda: [_post("900", CAPTION)])
+    with pytest.raises(SystemExit) as e:
+        run_queue.main()
+    assert e.value.code == 0 and len(calls) == 1
+    got = state.get("queue", "c")
+    assert got["status"] == "posted" and got["media_id"] == "123" and "note" not in got

@@ -123,10 +123,13 @@ async function handleComment(env, v) {
   // Re-read the comment from Instagram: proves it is real, on our media and still says the keyword.
   const c = await ig(env, "GET", id, { fields: "id,text,username,timestamp,media{id}" });
   const want = await wantsOn(env, { text: c.text, parent_id: v.parent_id, media: c.media });
-  if (!want || c.username === OWN) return;
-  if (want.any && c.media && await alreadySent(env, c.media.id, c.username)) return;
+  // Instagram sometimes leaves `username` out of the re-read; Meta's own call carries it in `from`. Without this the
+  // D1 lookup below got `undefined` and threw, so the commenter got no DM and no reply (2026-12-17, loma-recut).
+  const user = c.username || (v.from && v.from.username) || null;
+  if (!want || user === OWN) return;
+  if (want.any && c.media && user && await alreadySent(env, c.media.id, user)) return;
   if (Date.now() - Date.parse(c.timestamp) > 7 * 864e5) return;
-  const out = { comment: id, media: c.media && c.media.id, user: c.username, keyword: want.keyword, at: new Date().toISOString() };
+  const out = { comment: id, media: (c.media && c.media.id) || null, user, keyword: want.keyword, at: new Date().toISOString() };
   let plan = want.plan || null;
   if (!plan && out.keyword === "plan" && out.media) {
     try {
