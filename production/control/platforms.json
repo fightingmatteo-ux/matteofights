@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-18T05:31:36Z",
+  "updated": "2026-12-18T12:56:12Z",
   "platforms": {
     "instagram": {
-      "followers": 2179,
+      "followers": 2182,
       "last_post": "2026-12-17T21:01:49Z",
       "failed": [],
       "next_slot": "2026-12-18T20:00:00Z",
@@ -147,7 +147,7 @@
     },
     "2026-11-17-saenchai-ep1-A": {
       "instagram": {
-        "views": 3624,
+        "views": 3627,
         "likes": 154,
         "comments": 10,
         "shares": 18,
@@ -207,11 +207,11 @@
     },
     "2026-11-20-loma-3open-H": {
       "instagram": {
-        "views": 15327,
-        "likes": 767,
+        "views": 15336,
+        "likes": 768,
         "comments": 3,
         "shares": 148,
-        "saves": 349,
+        "saves": 350,
         "url": "https://www.instagram.com/reel/DgYUoj6h9EP/"
       }
     },
@@ -227,7 +227,7 @@
     },
     "2026-12-05-loma-ep1-J": {
       "instagram": {
-        "views": 2018,
+        "views": 2019,
         "likes": 46,
         "comments": 1,
         "shares": 5,
@@ -317,21 +317,21 @@
     },
     "2026-12-17-loma-recut-N": {
       "instagram": {
-        "views": 2500,
-        "likes": 65,
+        "views": 2756,
+        "likes": 72,
         "comments": 0,
-        "shares": 18,
-        "saves": 33,
+        "shares": 20,
+        "saves": 42,
         "url": "https://www.instagram.com/reel/DhEGIREtAl-/"
       }
     },
     "2026-12-17-loma-recut-R": {
       "instagram": {
-        "views": 6482,
-        "likes": 267,
-        "comments": 6,
-        "shares": 40,
-        "saves": 140,
+        "views": 9393,
+        "likes": 390,
+        "comments": 9,
+        "shares": 48,
+        "saves": 183,
         "url": "https://www.instagram.com/reel/DhDuro6hUVU/"
       }
     },
@@ -1073,7 +1073,7 @@
     },
     "lst-2026-10-29-body-kicks": {
       "facebook": {
-        "views": 1335,
+        "views": 1336,
         "url": "https://www.facebook.com/reel/1800117927772978"
       }
     },
@@ -1157,6 +1157,26 @@
     }
   },
   "inbox": [
+    {
+      "platform": "instagram",
+      "id": "17959615239322975",
+      "who": null,
+      "text": "@matteofights thanks",
+      "at": "2026-12-18T05:49:00+0000",
+      "on": "Why do good boxers look completely lost against Lomachenko?",
+      "url": "https://www.instagram.com/reel/DhDuro6hUVU/",
+      "answered": false
+    },
+    {
+      "platform": "instagram",
+      "id": "18456900610121079",
+      "who": null,
+      "text": "Plan",
+      "at": "2026-12-18T05:47:30+0000",
+      "on": "Why do good boxers look completely lost against Lomachenko?",
+      "url": "https://www.instagram.com/reel/DhDuro6hUVU/",
+      "answered": false
+    },
     {
       "platform": "instagram",
       "id": "17923384950541552",
