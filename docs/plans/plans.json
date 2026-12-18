@@ -12,7 +12,7 @@
    "sub": "3 days a week, about 25 minutes, no equipment.",
    "days": [
     {
-     "d": "Day 1 \u00b7 Power",
+     "d": "Day 1 · Power",
      "items": [
       [
        "Squat jumps",
@@ -42,7 +42,7 @@
      ]
     },
     {
-     "d": "Day 2 \u00b7 Gas tank",
+     "d": "Day 2 · Gas tank",
      "items": [
       [
        "Gas tank rounds",
@@ -57,7 +57,7 @@
      ]
     },
     {
-     "d": "Day 3 \u00b7 Both",
+     "d": "Day 3 · Both",
      "items": [
       [
        "Squat jumps",
@@ -89,7 +89,7 @@
    "sub": "3 days a week, 30 minutes a day.",
    "days": [
     {
-     "d": "Day 1 \u00b7 Power",
+     "d": "Day 1 · Power",
      "items": [
       [
        "Explosive push-ups",
@@ -119,7 +119,7 @@
      ]
     },
     {
-     "d": "Day 2 \u00b7 Engine",
+     "d": "Day 2 · Engine",
      "items": [
       [
        "Burpees",
@@ -149,7 +149,7 @@
      ]
     },
     {
-     "d": "Day 3 \u00b7 Speed",
+     "d": "Day 3 · Speed",
      "items": [
       [
        "Fast jabs",
@@ -191,7 +191,7 @@
    "sub": "3 days a week. Hips first, joints happy.",
    "days": [
     {
-     "d": "Day 1 \u00b7 Hips",
+     "d": "Day 1 · Hips",
      "items": [
       [
        "Glute bridges",
@@ -216,7 +216,7 @@
      ]
     },
     {
-     "d": "Day 2 \u00b7 Core",
+     "d": "Day 2 · Core",
      "items": [
       [
        "Dead bugs",
@@ -241,7 +241,7 @@
      ]
     },
     {
-     "d": "Day 3 \u00b7 Snap",
+     "d": "Day 3 · Snap",
      "items": [
       [
        "Chest pass (ball or bag) or explosive push-ups",
@@ -278,7 +278,7 @@
    "sub": "3 days a week. Fights are bursts, so train bursts.",
    "days": [
     {
-     "d": "Day 1 \u00b7 Rounds",
+     "d": "Day 1 · Rounds",
      "items": [
       [
        "Shadowboxing rounds",
@@ -288,7 +288,7 @@
      ]
     },
     {
-     "d": "Day 2 \u00b7 Bursts",
+     "d": "Day 2 · Bursts",
      "items": [
       [
        "Bag or shadow sprints",
@@ -303,7 +303,7 @@
      ]
     },
     {
-     "d": "Day 3 \u00b7 Base",
+     "d": "Day 3 · Base",
      "items": [
       [
        "Easy jog, bike or brisk walk",
@@ -325,7 +325,7 @@
    "sub": "What to do at home on the other days.",
    "days": [
     {
-     "d": "Day 1 \u00b7 Fix it",
+     "d": "Day 1 · Fix it",
      "items": [
       [
        "Shadowbox the one mistake your coach called out",
@@ -340,7 +340,7 @@
      ]
     },
     {
-     "d": "Day 2 \u00b7 Feet",
+     "d": "Day 2 · Feet",
      "items": [
       [
        "In-out steps",
@@ -365,7 +365,7 @@
      ]
     },
     {
-     "d": "Day 3 \u00b7 Build",
+     "d": "Day 3 · Build",
      "items": [
       [
        "Push-ups",
@@ -402,7 +402,7 @@
    "sub": "3 days a week. Your shoulders quit before your guard does.",
    "days": [
     {
-     "d": "Day 1 \u00b7 Hold",
+     "d": "Day 1 · Hold",
      "items": [
       [
        "Guard hold with light weights (2 lb or water bottles)",
@@ -417,7 +417,7 @@
      ]
     },
     {
-     "d": "Day 2 \u00b7 Endure",
+     "d": "Day 2 · Endure",
      "items": [
       [
        "Shoulder taps",
@@ -437,7 +437,7 @@
      ]
     },
     {
-     "d": "Day 3 \u00b7 Under fatigue",
+     "d": "Day 3 · Under fatigue",
      "items": [
       [
        "20 burpees, then 2 min shadowboxing hands up",
@@ -463,7 +463,7 @@
    "note": "As a kid, Lomachenko spent about 4 years in traditional Ukrainian dance before going back to boxing. His footwork is drilled, not gifted.",
    "days": [
     {
-     "d": "Monday \u00b7 Feet",
+     "d": "Monday · Feet",
      "items": [
       [
        "Quick feet",
@@ -483,7 +483,7 @@
      ]
     },
     {
-     "d": "Tuesday \u00b7 Hands and eyes",
+     "d": "Tuesday · Hands and eyes",
      "items": [
       [
        "Tennis ball wall catch",
@@ -498,7 +498,7 @@
      ]
     },
     {
-     "d": "Wednesday \u00b7 Engine",
+     "d": "Wednesday · Engine",
      "items": [
       [
        "Skipping",
@@ -513,7 +513,7 @@
      ]
     },
     {
-     "d": "Thursday \u00b7 Reaction",
+     "d": "Thursday · Reaction",
      "items": [
       [
        "Slip or punch on a called cue",
@@ -528,7 +528,7 @@
      ]
     },
     {
-     "d": "Friday \u00b7 Rounds",
+     "d": "Friday · Rounds",
      "items": [
       [
        "Shadowboxing",
@@ -551,7 +551,7 @@
    "note": "Tyson's coach Cus D'Amato built the peek-a-boo style: high guard, constant head movement, punches from angles.",
    "days": [
     {
-     "d": "Monday \u00b7 Slips",
+     "d": "Monday · Slips",
      "items": [
       [
        "Slip line",
@@ -566,7 +566,7 @@
      ]
     },
     {
-     "d": "Tuesday \u00b7 Neck and core",
+     "d": "Tuesday · Neck and core",
      "items": [
       [
        "Hand-resisted neck holds",
@@ -581,7 +581,7 @@
      ]
     },
     {
-     "d": "Wednesday \u00b7 Power",
+     "d": "Wednesday · Power",
      "items": [
       [
        "Squat jumps",
@@ -596,7 +596,7 @@
      ]
     },
     {
-     "d": "Thursday \u00b7 Peek-a-boo",
+     "d": "Thursday · Peek-a-boo",
      "items": [
       [
        "High-guard shadowboxing: slip, slip, hook",
@@ -606,7 +606,7 @@
      ]
     },
     {
-     "d": "Friday \u00b7 Engine",
+     "d": "Friday · Engine",
      "items": [
       [
        "Jump rope",
@@ -630,7 +630,7 @@
    "note": "Khabib wrestled from early childhood under his father. His pressure works because his cardio lets him keep it up.",
    "days": [
     {
-     "d": "Monday \u00b7 Sprawls",
+     "d": "Monday · Sprawls",
      "items": [
       [
        "Sprawls",
@@ -645,7 +645,7 @@
      ]
     },
     {
-     "d": "Tuesday \u00b7 Grip",
+     "d": "Tuesday · Grip",
      "items": [
       [
        "Towel or dead hangs",
@@ -660,7 +660,7 @@
      ]
     },
     {
-     "d": "Wednesday \u00b7 Engine",
+     "d": "Wednesday · Engine",
      "items": [
       [
        "Burpees",
@@ -670,7 +670,7 @@
      ]
     },
     {
-     "d": "Thursday \u00b7 Drive",
+     "d": "Thursday · Drive",
      "items": [
       [
        "Wall drive",
@@ -685,7 +685,7 @@
      ]
     },
     {
-     "d": "Friday \u00b7 Grind",
+     "d": "Friday · Grind",
      "items": [
       [
        "1 min each: sprawls, push-ups, squats, mountain climbers, rest",
@@ -709,7 +709,7 @@
    "note": "Usyk's training videos are famous for odd-looking balance and coordination drills. That's the point.",
    "days": [
     {
-     "d": "Monday \u00b7 Balance",
+     "d": "Monday · Balance",
      "items": [
       [
        "Single-leg stand, eyes closed",
@@ -724,7 +724,7 @@
      ]
     },
     {
-     "d": "Tuesday \u00b7 Coordination",
+     "d": "Tuesday · Coordination",
      "items": [
       [
        "2-ball juggling (or toss and catch)",
@@ -739,7 +739,7 @@
      ]
     },
     {
-     "d": "Wednesday \u00b7 Feet",
+     "d": "Wednesday · Feet",
      "items": [
       [
        "Lateral shuffles",
@@ -754,7 +754,7 @@
      ]
     },
     {
-     "d": "Thursday \u00b7 Engine",
+     "d": "Thursday · Engine",
      "items": [
       [
        "Skipping",
@@ -764,7 +764,7 @@
      ]
     },
     {
-     "d": "Friday \u00b7 Rounds",
+     "d": "Friday · Rounds",
      "items": [
       [
        "Shadowboxing",
@@ -788,7 +788,7 @@
    "note": "The shoulder roll (Philly shell): lead shoulder up to take the right hand, lead hand low to catch the jab and guard the body, rear hand by the chin. Floyd's signature finish is the pull counter: lean back out of range, then fire the right hand.",
    "days": [
     {
-     "d": "Monday \u00b7 The shell",
+     "d": "Monday · The shell",
      "items": [
       [
        "Mirror shell holds",
@@ -808,7 +808,7 @@
      ]
     },
     {
-     "d": "Tuesday \u00b7 The roll",
+     "d": "Tuesday · The roll",
      "items": [
       [
        "Slip line rolls",
@@ -828,7 +828,7 @@
      ]
     },
     {
-     "d": "Wednesday \u00b7 Pull counter",
+     "d": "Wednesday · Pull counter",
      "items": [
       [
        "Pull back",
@@ -848,7 +848,7 @@
      ]
     },
     {
-     "d": "Thursday \u00b7 Engine",
+     "d": "Thursday · Engine",
      "items": [
       [
        "Jump rope",
@@ -863,7 +863,7 @@
      ]
     },
     {
-     "d": "Friday \u00b7 Rounds",
+     "d": "Friday · Rounds",
      "items": [
       [
        "Shell rounds",
@@ -888,7 +888,7 @@
    "note": "Saenchai won Lumpinee titles in four weight classes and often gave up weight to find opponents. He beat bigger men with timing and balance, not power.",
    "days": [
     {
-     "d": "Monday \u00b7 Step",
+     "d": "Monday · Step",
      "items": [
       [
        "Side step, then counter",
@@ -908,7 +908,7 @@
      ]
     },
     {
-     "d": "Tuesday \u00b7 Balance",
+     "d": "Tuesday · Balance",
      "items": [
       [
        "Single-leg stand, knee up",
@@ -928,7 +928,7 @@
      ]
     },
     {
-     "d": "Wednesday \u00b7 Catch",
+     "d": "Wednesday · Catch",
      "items": [
       [
        "Catch a light body kick, step out",
@@ -943,7 +943,7 @@
      ]
     },
     {
-     "d": "Thursday \u00b7 Sweep",
+     "d": "Thursday · Sweep",
      "items": [
       [
        "Catch, then sweep the standing leg",
@@ -958,7 +958,7 @@
      ]
     },
     {
-     "d": "Friday \u00b7 Rounds",
+     "d": "Friday · Rounds",
      "items": [
       [
        "Shadowboxing",
@@ -988,7 +988,7 @@
    "note": "Gane never stands in front of you: a small step to the side after every exchange, a long jab and teep from the edge of range, and the counter when you commit to a big shot. He came from Muay Thai, and it shows in his feet.",
    "days": [
     {
-     "d": "Monday \u00b7 Side steps",
+     "d": "Monday · Side steps",
      "items": [
       [
        "Side step drill",
@@ -1008,7 +1008,7 @@
      ]
     },
     {
-     "d": "Tuesday \u00b7 Range",
+     "d": "Tuesday · Range",
      "items": [
       [
        "Long jab from the edge",
@@ -1028,7 +1028,7 @@
      ]
     },
     {
-     "d": "Wednesday \u00b7 Counter",
+     "d": "Wednesday · Counter",
      "items": [
       [
        "Step and counter",
@@ -1048,7 +1048,7 @@
      ]
     },
     {
-     "d": "Thursday \u00b7 Engine",
+     "d": "Thursday · Engine",
      "items": [
       [
        "Jump rope",
@@ -1063,7 +1063,7 @@
      ]
     },
     {
-     "d": "Friday \u00b7 Rounds",
+     "d": "Friday · Rounds",
      "items": [
       [
        "Distance rounds",
@@ -1088,7 +1088,7 @@
    "note": "Inoue's power comes from the basics: a fast jab from the edge of range that measures you, body shots early so the guard comes down later, and balance, his weight over his feet on every punch so even the small ones land heavy.",
    "days": [
     {
-     "d": "Monday \u00b7 Jab",
+     "d": "Monday · Jab",
      "items": [
       [
        "Jab from the edge of range",
@@ -1108,7 +1108,7 @@
      ]
     },
     {
-     "d": "Tuesday \u00b7 Body",
+     "d": "Tuesday · Body",
      "items": [
       [
        "Jab, left hook to the body",
@@ -1128,7 +1128,7 @@
      ]
     },
     {
-     "d": "Wednesday \u00b7 Balance",
+     "d": "Wednesday · Balance",
      "items": [
       [
        "Freeze shadowboxing",
@@ -1148,7 +1148,7 @@
      ]
     },
     {
-     "d": "Thursday \u00b7 Engine",
+     "d": "Thursday · Engine",
      "items": [
       [
        "Jump rope",
@@ -1163,7 +1163,7 @@
      ]
     },
     {
-     "d": "Friday \u00b7 Rounds",
+     "d": "Friday · Rounds",
      "items": [
       [
        "Monster rounds",
@@ -1173,6 +1173,396 @@
      ]
     }
    ]
+  },
+  {
+   "slug": "round-two-cardio",
+   "reel": "READ-cardio",
+   "match": "round two cardio plan",
+   "title": "Round Two Cardio",
+   "sub": "3 days a week, about 20 minutes, no equipment.",
+   "days": [
+    {
+     "d": "Day 1 · Rounds",
+     "items": [
+      [
+       "Jump rope or fake rope",
+       "3 min",
+       "Easy pace. This is the warm-up."
+      ],
+      [
+       "Shadowboxing rounds",
+       "4 x 3 min, 1 min rest",
+       "Last 30 seconds of every round all out."
+      ],
+      [
+       "Burpees",
+       "3 x 10",
+       "Steady. No stopping inside a set."
+      ],
+      [
+       "Mountain climbers",
+       "3 x 30 s",
+       "Hips low, knees to your chest, fast."
+      ],
+      [
+       "Plank",
+       "3 x 45 s",
+       "Squeeze everything and keep breathing."
+      ]
+     ]
+    },
+    {
+     "d": "Day 2 · Bursts",
+     "items": [
+      [
+       "High knees",
+       "2 min",
+       "Easy. Just get warm."
+      ],
+      [
+       "Shadow sprints",
+       "10 x 20 s hard, 40 s easy",
+       "Straight punches as fast as you can, then walk and breathe."
+      ],
+      [
+       "Squat jumps",
+       "4 x 8",
+       "Land soft and go again."
+      ],
+      [
+       "Sprawls",
+       "4 x 8",
+       "Hips to the floor, pop back up into your stance."
+      ],
+      [
+       "Bicycle crunches",
+       "3 x 20",
+       "Slow. Elbow to the opposite knee."
+      ]
+     ]
+    },
+    {
+     "d": "Day 3 · Base",
+     "items": [
+      [
+       "Easy jog or fast walk",
+       "20 min",
+       "Easy enough that you could talk in full sentences."
+      ],
+      [
+       "Light shadowboxing",
+       "2 x 3 min",
+       "Move and breathe. Nothing hard."
+      ],
+      [
+       "Push-ups",
+       "3 x 12",
+       "Chest to the floor, full lockout."
+      ],
+      [
+       "Bodyweight squats",
+       "3 x 20",
+       "Same pace from the first rep to the last."
+      ]
+     ]
+    }
+   ],
+   "note": "Warm up for 5 minutes first. Land soft on every jump. Sharp pain means stop, not push through."
+  },
+  {
+   "slug": "no-gym-power",
+   "reel": "READ-power",
+   "match": "no gym power plan",
+   "title": "No Gym Power",
+   "sub": "3 days a week, about 25 minutes, no equipment.",
+   "days": [
+    {
+     "d": "Day 1 · Legs",
+     "items": [
+      [
+       "Squat jumps",
+       "4 x 5",
+       "Explode up, land soft, reset every rep."
+      ],
+      [
+       "Broad jumps",
+       "4 x 3",
+       "Jump for distance and stick the landing."
+      ],
+      [
+       "Split squat jumps",
+       "3 x 5 / side",
+       "Switch legs in the air. Quality over speed."
+      ],
+      [
+       "Wall sit",
+       "3 x 40 s",
+       "Thighs level, back flat on the wall."
+      ],
+      [
+       "Shadowboxing, power shots only",
+       "3 x 2 min",
+       "One hard shot at a time, full reset in between."
+      ]
+     ]
+    },
+    {
+     "d": "Day 2 · Push",
+     "items": [
+      [
+       "Explosive push-ups",
+       "4 x 5",
+       "Hands leave the floor, or as fast as you can."
+      ],
+      [
+       "Pike push-ups",
+       "3 x 8",
+       "Hips high, head goes between your hands."
+      ],
+      [
+       "Plank punches",
+       "3 x 20",
+       "Plank on your hands and punch forward. Hips stay still."
+      ],
+      [
+       "Wall press",
+       "5 x 5 s",
+       "Push the wall like you're trying to move it."
+      ],
+      [
+       "Shadowboxing, straight shots only",
+       "3 x 2 min",
+       "Jab and cross. Snap them back."
+      ]
+     ]
+    },
+    {
+     "d": "Day 3 · Hips",
+     "items": [
+      [
+       "Glute bridges",
+       "3 x 12",
+       "Squeeze at the top for a second."
+      ],
+      [
+       "Lunge with a twist",
+       "3 x 8 / side",
+       "Step out and turn your chest over the front knee."
+      ],
+      [
+       "Pivot punches",
+       "4 x 6 / side",
+       "Rear hand driven from the back foot through the hip."
+      ],
+      [
+       "Russian twists",
+       "3 x 20",
+       "Feet down if your back complains."
+      ],
+      [
+       "Shadowboxing, hooks and uppercuts",
+       "3 x 2 min",
+       "Turn the hip on every one."
+      ]
+     ]
+    }
+   ],
+   "note": "Warm up for 5 minutes first. Land soft on every jump. Sharp pain means stop, not push through."
+  },
+  {
+   "slug": "harder-to-hit",
+   "reel": "READ-feet",
+   "match": "harder to hit plan",
+   "title": "Harder To Hit",
+   "sub": "3 days a week, about 20 minutes. Feet first.",
+   "days": [
+    {
+     "d": "Day 1 · In and out",
+     "items": [
+      [
+       "Jump rope or fake rope",
+       "3 x 2 min",
+       "Light on the balls of your feet."
+      ],
+      [
+       "In-out steps",
+       "4 x 1 min",
+       "Step in behind a jab, step out before you admire it."
+      ],
+      [
+       "Jab and step back",
+       "3 x 10",
+       "The back foot moves first on the way out."
+      ],
+      [
+       "Side shuffles",
+       "4 x 20 s",
+       "Stay in your stance. Feet never cross."
+      ],
+      [
+       "Shadowboxing, feet never stop",
+       "3 x 2 min",
+       "If you catch yourself standing still, move."
+      ]
+     ]
+    },
+    {
+     "d": "Day 2 · Angles",
+     "items": [
+      [
+       "Pivots",
+       "3 x 10 / side",
+       "Front foot stays planted, back foot swings around."
+      ],
+      [
+       "Angle exits",
+       "4 x 1 min",
+       "Throw two, step off to the side. Never straight back."
+      ],
+      [
+       "Slip and step",
+       "3 x 10 / side",
+       "Slip, then step to the same side."
+      ],
+      [
+       "Skater jumps",
+       "3 x 10",
+       "Side to side, stick each landing."
+      ],
+      [
+       "Shadowboxing, leave on an angle",
+       "3 x 2 min",
+       "Every combination ends with a step off the line."
+      ]
+     ]
+    },
+    {
+     "d": "Day 3 · Legs that last",
+     "items": [
+      [
+       "Calf raises",
+       "3 x 20",
+       "Slow down, fast up."
+      ],
+      [
+       "Split squats",
+       "3 x 10 / leg",
+       "Back knee close to the floor."
+      ],
+      [
+       "Bounce in your stance",
+       "4 x 1 min",
+       "Hands up, small bounces, switch direction often."
+      ],
+      [
+       "Side lunges",
+       "3 x 8 / side",
+       "Sit into the hip, chest up."
+      ],
+      [
+       "Shadowboxing, moving the whole round",
+       "3 x 3 min",
+       "Punch while you move, not after."
+      ]
+     ]
+    }
+   ],
+   "note": "Warm up for 5 minutes first. Land soft on every jump. Sharp pain means stop, not push through."
+  },
+  {
+   "slug": "guard-that-lasts",
+   "reel": "READ-guard",
+   "match": "guard plan",
+   "title": "A Guard That Lasts",
+   "sub": "3 days a week, about 20 minutes. Two water bottles.",
+   "days": [
+    {
+     "d": "Day 1 · Hold",
+     "items": [
+      [
+       "Guard hold with water bottles",
+       "4 x 1 min",
+       "Small bottles, about a pound each. Hands at your cheekbones, elbows in."
+      ],
+      [
+       "Shadowboxing, hands glued up",
+       "3 x 2 min",
+       "Every punch comes back to your face."
+      ],
+      [
+       "Shoulder taps",
+       "3 x 20",
+       "Plank on your hands. Hips don't rock."
+      ],
+      [
+       "Pike push-ups",
+       "3 x 8",
+       "Hips high, head goes between your hands."
+      ],
+      [
+       "Plank",
+       "3 x 45 s",
+       "Squeeze everything."
+      ]
+     ]
+    },
+    {
+     "d": "Day 2 · Endure",
+     "items": [
+      [
+       "Punch-outs",
+       "5 x 30 s",
+       "Straight punches non-stop, full reach."
+      ],
+      [
+       "Small fast arm circles",
+       "3 x 30 s",
+       "Arms out to the side. It burns, that's the point."
+      ],
+      [
+       "Push-ups",
+       "4 x 12",
+       "Chest to the floor, full lockout."
+      ],
+      [
+       "Towel pull-aparts",
+       "3 x 15",
+       "Pull a towel apart at chest height and squeeze your shoulder blades."
+      ],
+      [
+       "Slow shadowboxing with water bottles",
+       "2 x 2 min",
+       "Slow punches only. Never snap a punch out with weight in your hand."
+      ]
+     ]
+    },
+    {
+     "d": "Day 3 · Tired",
+     "items": [
+      [
+       "15 burpees, then 2 min shadowboxing hands up",
+       "4 rounds",
+       "The burpees make you tired. The round is the practice."
+      ],
+      [
+       "Mountain climbers",
+       "3 x 30 s",
+       "Fast, hips low."
+      ],
+      [
+       "Slow jab and cross, back to your face",
+       "3 x 20",
+       "Touch your cheek after every punch."
+      ],
+      [
+       "Guard hold, no bottles",
+       "2 x 90 s",
+       "Hands up, bounce in your stance."
+      ]
+     ]
+    }
+   ],
+   "note": "Warm up for 5 minutes first. Land soft on every jump. Sharp pain means stop, not push through."
   }
  ]
 }
