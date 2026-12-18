@@ -164,6 +164,11 @@ def lint(batch):
             bad.append(f"{rid} caption: engagement bait")
         if not r.get("why"):
             bad.append(f"{rid} why: the number from our own reels that earns this topic its slot")
+        ev = r.get("evidence") or []
+        if not ev or not all(isinstance(e, dict) and e.get("claim") and e.get("source") and e.get("strength")
+                             for e in ev):
+            bad.append(f"{rid} evidence: every claim the read makes, with its source and how strong it is "
+                       f"(no source found: say so and keep the claim out of the script)")
     for i, a in enumerate(reads):
         for b in reads[i + 1:]:
             if a.get("caption") and b.get("caption") and alike(a["caption"], b["caption"]) > ALIKE:

@@ -140,3 +140,15 @@ def test_results_rank_reads_and_topics_by_what_was_kept():
     assert [t["plan"] for t in rs.by(done, "plan")] == ["cardio", "power"]
     assert "cardio-a" in rs.report(done, waiting) and "Waiting" in rs.report(done, waiting)
     assert rs.report([], ["new"]).startswith("No plan read")
+
+
+def test_every_read_shows_its_evidence(batch):
+    del batch["reads"][0]["evidence"]
+    assert breaks(batch, "cardio-a evidence")
+    batch = rd.load("batch-1")
+    batch["reads"][1]["evidence"][0]["source"] = ""
+    assert breaks(batch, "cardio-b evidence")
+
+
+def test_every_plan_carries_the_safety_note(batch):
+    assert all("Sharp pain means stop" in p["note"] for p in batch["plans"])

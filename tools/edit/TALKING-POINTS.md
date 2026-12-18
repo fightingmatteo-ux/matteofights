@@ -28,5 +28,8 @@ You run unattended in the "Talking points" workflow every Sunday. Turn this week
    problems people saved or sent most in `production/reels/LEDGER.md`. Every read needs its free plan in the same
    file, each day a real session of 4 to 6 exercises with sets and reps, no equipment beyond what a home has. Make
    `python3 -P tools/planreel/reads.py lint` pass, add the reads with `reads.py tp <batch> --add`, commit the batch
-   file (`git add production/reels/reads/`, pull --rebase, push). The workouts are Matteo's to approve: say in the
+   file (`git add production/reels/reads/`, pull --rebase, push). Before any of that, research every claim a read
+   makes and fill its `evidence` (claim, source, strength): a claim with no source found comes out of the script, a
+   tendency is said as one ("usually", "one reason"), and the workouts stay inside normal volume (jumps about 80 to
+   100 foot contacts a session at most, 48 h between jump days). The workouts are Matteo's to approve: say in the
    Telegram note that the new batch has plans to read.

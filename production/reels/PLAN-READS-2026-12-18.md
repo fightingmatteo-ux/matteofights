@@ -72,6 +72,34 @@ the plans site.
   problems people saved or sent most (LEDGER.md): a taller opponent (44 shares), reading round one (106 saves),
   blinking at punches (45 saves), a jab that hurts (33 saves), freezing in sparring (41 saves).
 
+## Not teaching bullshit (Matteo 2026-12-18: "do research to make sure I'm not teaching ppl bullshit")
+
+Every read carries an `evidence` list in its batch file: each claim it makes, the source, and how strong that source
+is. Lint refuses a read without it. A claim with no source found stays out of the script. Batch 1 was checked on
+2026-12-18 and these lines changed:
+
+| Was | Problem | Now |
+|---|---|---|
+| "Fights aren't jogs. They're bursts." | Boxing runs mostly on the aerobic system (Davis et al. 2014: about 77%), so running isn't wasted | "Running builds the engine. A fight is bursts on top of it." Caption says keep the running |
+| "Because running is one pace, and a fight never is." | Said as the only cause; nerves and tension likely matter too, no study found | "One reason: running is one pace, and a round never is." |
+| Caption: "20 seconds of everything, then 40 of trying to breathe" | Invented ratio | Cut |
+| "Your arms aren't why your punches feel weak." | Too absolute; the arm is still about a quarter of a skilled punch (Filimonov 1985) | "Most of a good boxer's punch isn't the arm." |
+| "The hardest hitter isn't the strongest guy." | Lower-body strength does go with punch impact (Loturco 2016); only upper-body strength doesn't | "...usually doesn't have the biggest arms." |
+| "Your feet stop when your hands go." | Coaching consensus, no study | "Usually because you stay right where you threw it." |
+| "Your shoulders quit before your guard does." | No study found on guard or shoulder endurance; guard drops over rounds may be pacing (Dunn 2019) | "Tired is when the habit breaks. So practise holding it up while you're tired." |
+| Plans: "nose breathing only" | A popular heuristic, weak evidence | The talk test: "easy enough that you could talk in full sentences" |
+| Plans: weighted shadowboxing | Heavier hand weights change technique and load shoulder and elbow | Small bottles, about a pound, slow punches only |
+
+Also checked: jump volume per session stays within the usual novice range of 80 to 100 foot contacts (the power plan's
+jump day is about 62), and jumps are one day a week. Every plan page now opens with a short safety note.
+
+Not settled, so never promised in a reel: that jump training alone makes punches harder (small trials, mixed
+results), and exact percentages for how much of a punch comes from the legs (one 1985 study known only through
+secondary citations).
+
+Already live before this batch and not touched: the `hands-up` plan's subtitle "Your shoulders quit before your
+guard does." has the same problem. Matteo decides.
+
 ## Batch 1
 
 Topics and why:
