@@ -1,0 +1,258 @@
+{
+  "batch": "batch-1",
+  "_how": "Plan reads: one 15 second selfie read per reel (hook, turn, 'Day one. Day two. Day three.', the ask, the loop words), a free 3-day workout behind each, shown on the reel as notes-app screenshots and sent by the comment-PLAN auto-DM. Tool: python3 -P tools/planreel/reads.py. Format: production/reels/PLAN-READS-2026-12-18.md.",
+  "plans": [
+    {
+      "slug": "round-two-cardio",
+      "reel": "READ-cardio",
+      "match": "round two cardio plan",
+      "title": "Round Two Cardio",
+      "sub": "3 days a week, about 20 minutes, no equipment.",
+      "days": [
+        {
+          "d": "Day 1 · Rounds",
+          "items": [
+            ["Jump rope or fake rope", "3 min", "Easy pace. This is the warm-up."],
+            ["Shadowboxing rounds", "4 x 3 min, 1 min rest", "Last 30 seconds of every round all out."],
+            ["Burpees", "3 x 10", "Steady. No stopping inside a set."],
+            ["Mountain climbers", "3 x 30 s", "Hips low, knees to your chest, fast."],
+            ["Plank", "3 x 45 s", "Breathe through your nose the whole time."]
+          ]
+        },
+        {
+          "d": "Day 2 · Bursts",
+          "items": [
+            ["High knees", "2 min", "Easy. Just get warm."],
+            ["Shadow sprints", "10 x 20 s hard, 40 s easy", "Straight punches as fast as you can, then walk and breathe."],
+            ["Squat jumps", "4 x 8", "Land soft and go again."],
+            ["Sprawls", "4 x 8", "Hips to the floor, pop back up into your stance."],
+            ["Bicycle crunches", "3 x 20", "Slow. Elbow to the opposite knee."]
+          ]
+        },
+        {
+          "d": "Day 3 · Base",
+          "items": [
+            ["Easy jog or fast walk", "20 min", "Nose breathing only. If you can't, slow down."],
+            ["Light shadowboxing", "2 x 3 min", "Move and breathe. Nothing hard."],
+            ["Push-ups", "3 x 12", "Chest to the floor, full lockout."],
+            ["Bodyweight squats", "3 x 20", "Same pace from the first rep to the last."]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "no-gym-power",
+      "reel": "READ-power",
+      "match": "no gym power plan",
+      "title": "No Gym Power",
+      "sub": "3 days a week, about 25 minutes, no equipment.",
+      "days": [
+        {
+          "d": "Day 1 · Legs",
+          "items": [
+            ["Squat jumps", "4 x 5", "Explode up, land soft, reset every rep."],
+            ["Broad jumps", "4 x 3", "Jump for distance and stick the landing."],
+            ["Split squat jumps", "3 x 5 / side", "Switch legs in the air. Quality over speed."],
+            ["Wall sit", "3 x 40 s", "Thighs level, back flat on the wall."],
+            ["Shadowboxing, power shots only", "3 x 2 min", "One hard shot at a time, full reset in between."]
+          ]
+        },
+        {
+          "d": "Day 2 · Push",
+          "items": [
+            ["Explosive push-ups", "4 x 5", "Hands leave the floor, or as fast as you can."],
+            ["Pike push-ups", "3 x 8", "Hips high, head goes between your hands."],
+            ["Plank punches", "3 x 20", "Plank on your hands and punch forward. Hips stay still."],
+            ["Wall press", "5 x 5 s", "Push the wall like you're trying to move it."],
+            ["Shadowboxing, straight shots only", "3 x 2 min", "Jab and cross. Snap them back."]
+          ]
+        },
+        {
+          "d": "Day 3 · Hips",
+          "items": [
+            ["Glute bridges", "3 x 12", "Squeeze at the top for a second."],
+            ["Lunge with a twist", "3 x 8 / side", "Step out and turn your chest over the front knee."],
+            ["Pivot punches", "4 x 6 / side", "Rear hand driven from the back foot through the hip."],
+            ["Russian twists", "3 x 20", "Feet down if your back complains."],
+            ["Shadowboxing, hooks and uppercuts", "3 x 2 min", "Turn the hip on every one."]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "harder-to-hit",
+      "reel": "READ-feet",
+      "match": "harder to hit plan",
+      "title": "Harder To Hit",
+      "sub": "3 days a week, about 20 minutes. Feet first.",
+      "days": [
+        {
+          "d": "Day 1 · In and out",
+          "items": [
+            ["Jump rope or fake rope", "3 x 2 min", "Light on the balls of your feet."],
+            ["In-out steps", "4 x 1 min", "Step in behind a jab, step out before you admire it."],
+            ["Jab and step back", "3 x 10", "The back foot moves first on the way out."],
+            ["Side shuffles", "4 x 20 s", "Stay in your stance. Feet never cross."],
+            ["Shadowboxing, feet never stop", "3 x 2 min", "If you catch yourself standing still, move."]
+          ]
+        },
+        {
+          "d": "Day 2 · Angles",
+          "items": [
+            ["Pivots", "3 x 10 / side", "Front foot stays planted, back foot swings around."],
+            ["Angle exits", "4 x 1 min", "Throw two, step off to the side. Never straight back."],
+            ["Slip and step", "3 x 10 / side", "Slip, then step to the same side."],
+            ["Skater jumps", "3 x 10", "Side to side, stick each landing."],
+            ["Shadowboxing, leave on an angle", "3 x 2 min", "Every combination ends with a step off the line."]
+          ]
+        },
+        {
+          "d": "Day 3 · Legs that last",
+          "items": [
+            ["Calf raises", "3 x 20", "Slow down, fast up."],
+            ["Split squats", "3 x 10 / leg", "Back knee close to the floor."],
+            ["Bounce in your stance", "4 x 1 min", "Hands up, small bounces, switch direction often."],
+            ["Side lunges", "3 x 8 / side", "Sit into the hip, chest up."],
+            ["Shadowboxing, moving the whole round", "3 x 3 min", "Punch while you move, not after."]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "guard-that-lasts",
+      "reel": "READ-guard",
+      "match": "guard plan",
+      "title": "A Guard That Lasts",
+      "sub": "3 days a week, about 20 minutes. Two water bottles.",
+      "days": [
+        {
+          "d": "Day 1 · Hold",
+          "items": [
+            ["Guard hold with water bottles", "4 x 1 min", "Hands at your cheekbones, elbows in."],
+            ["Shadowboxing, hands glued up", "3 x 2 min", "Every punch comes back to your face."],
+            ["Shoulder taps", "3 x 20", "Plank on your hands. Hips don't rock."],
+            ["Pike push-ups", "3 x 8", "Hips high, head goes between your hands."],
+            ["Plank", "3 x 45 s", "Squeeze everything."]
+          ]
+        },
+        {
+          "d": "Day 2 · Endure",
+          "items": [
+            ["Punch-outs", "5 x 30 s", "Straight punches non-stop, full reach."],
+            ["Small fast arm circles", "3 x 30 s", "Arms out to the side. It burns, that's the point."],
+            ["Push-ups", "4 x 12", "Chest to the floor, full lockout."],
+            ["Towel pull-aparts", "3 x 15", "Pull a towel apart at chest height and squeeze your shoulder blades."],
+            ["Slow shadowboxing with water bottles", "2 x 2 min", "Slow punches only. Light bottles."]
+          ]
+        },
+        {
+          "d": "Day 3 · Tired",
+          "items": [
+            ["15 burpees, then 2 min shadowboxing hands up", "4 rounds", "The burpees make you tired. The round is the practice."],
+            ["Mountain climbers", "3 x 30 s", "Fast, hips low."],
+            ["Slow jab and cross, back to your face", "3 x 20", "Touch your cheek after every punch."],
+            ["Guard hold, no bottles", "2 x 90 s", "Hands up, bounce in your stance."]
+          ]
+        }
+      ]
+    }
+  ],
+  "reads": [
+    {
+      "id": "cardio-a",
+      "plan": "round-two-cardio",
+      "opening": "contrast",
+      "text": "20 MIN, 3 DAYS",
+      "lines": [
+        "You run every morning and still gas in round two.",
+        "Fights aren't jogs. They're bursts.",
+        "So train bursts. Three days, twenty minutes.",
+        "Day one. Day two. Day three.",
+        "Comment PLAN and I'll send you the round two cardio plan.",
+        "Here's why."
+      ],
+      "why": "8 WAYS TO GET FIGHT FIT WITHOUT RUNNING EVERY MORNING: 5.83x views, 149 saves, the best listicle in the ledger.",
+      "caption": "Running every morning and still gassing in round two?\n\nA jog is one pace. A fight is 20 seconds of everything, then 40 of trying to breathe.\n\nSo train that:\n→ Day 1: rounds\n→ Day 2: bursts\n→ Day 3: easy base\n\nComment PLAN and I'll send you the round two cardio plan.\n\n#boxing #fightcardio #boxingtraining #muaythai"
+    },
+    {
+      "id": "cardio-b",
+      "plan": "round-two-cardio",
+      "opening": "question",
+      "text": "FIT ISN'T FIGHT FIT",
+      "lines": [
+        "Why do fit people gas out in sparring?",
+        "Because running is one pace, and a fight never is.",
+        "Three days, twenty minutes, no equipment.",
+        "Day one. Day two. Day three.",
+        "Comment PLAN and I'll send you the round two cardio plan.",
+        "Think about it."
+      ],
+      "why": "Same topic as cardio-a with a question opening: questions and contrasts are the two openings that win here (production/trials/learnings.md).",
+      "caption": "The guy who runs 6 miles is dying after one round of sparring. You've seen it.\n\nHe's fit. He's just not fight fit yet.\n\nThree short sessions a week close that gap, and none of them is a long run.\n\nSave it, and send it to the runner in your gym.\n\nWant every session written out? Comment PLAN for the round two cardio plan.\n\n#sparring #boxing #conditioning #mma #fightcardio"
+    },
+    {
+      "id": "power-a",
+      "plan": "no-gym-power",
+      "opening": "reframe",
+      "text": "IT'S A LEG THING",
+      "lines": [
+        "Your arms aren't why your punches feel weak.",
+        "Power comes off the floor, through your legs and hips.",
+        "Three days, no gym.",
+        "Day one. Day two. Day three.",
+        "Comment PLAN and I'll send you the no gym power plan.",
+        "Here's why."
+      ],
+      "why": "The 23 and 27 Aug plan reels were both punching power: 8.1k and 10.2k views, 389 and 346 saves, 162 and 71 comments.",
+      "caption": "Weak punches are almost never an arm problem.\n\nThe punch starts at your back foot. Your arm just delivers it.\n\n3 days, no equipment:\n→ Legs\n→ Push\n→ Hips\n\nRun it for 4 weeks.\n\nComment PLAN and I'll send you the no gym power plan.\n\n#boxing #punchingpower #boxingworkout #boxingtraining"
+    },
+    {
+      "id": "power-b",
+      "plan": "no-gym-power",
+      "opening": "curiosity",
+      "text": "STRONG ISN'T POWERFUL",
+      "lines": [
+        "The hardest hitter in your gym isn't the strongest guy.",
+        "He just pushes off the floor better than you.",
+        "You can train that at home.",
+        "Day one. Day two. Day three.",
+        "Comment PLAN and I'll send you the no gym power plan.",
+        "Here's why."
+      ],
+      "why": "Same topic as power-a with a curiosity opening about someone the viewer can picture.",
+      "caption": "Every gym has one. Not the biggest guy, not the strongest, and nobody wants to hold pads for him.\n\nHe isn't stronger than you. He's better at getting his legs into the shot.\n\nThat part is trainable in your living room.\n\nThe no gym power plan is 3 sessions a week. Comment PLAN and it lands in your DMs.\n\n#boxingtips #boxing #knockoutpower #muaythai #homeworkout"
+    },
+    {
+      "id": "feet-a",
+      "plan": "harder-to-hit",
+      "opening": "question",
+      "text": "NOT A SPEED PROBLEM",
+      "lines": [
+        "Why do you get hit right after you punch?",
+        "Because your feet stop when your hands go.",
+        "Three days to fix that.",
+        "Day one. Day two. Day three.",
+        "Comment PLAN and I'll send you the harder to hit plan.",
+        "Here's why."
+      ],
+      "why": "6 FOOTWORK DRILLS THAT MAKE YOU HARDER TO HIT: 34 saves. 6 WAYS TO STOP WALKING ONTO PUNCHES: 20 saves, 19 shares. Lomachenko footwork plan reel: 43 saves, 41 comments.",
+      "caption": "Getting hit right after you throw? Watch your feet next time.\n\nMost people plant, punch, and stay there to see if it landed.\n\nThree footwork sessions a week:\n→ In and out\n→ Angles\n→ Legs that last\n\nComment PLAN and I'll send you the harder to hit plan.\n\n#footwork #boxing #boxingdrills #sparring"
+    },
+    {
+      "id": "guard-a",
+      "plan": "guard-that-lasts",
+      "opening": "reframe",
+      "text": "ROUND THREE PROBLEM",
+      "lines": [
+        "Your hands don't drop because you're lazy.",
+        "Your shoulders quit before your guard does.",
+        "So train them to last three rounds.",
+        "Day one. Day two. Day three.",
+        "Comment PLAN and I'll send you the guard plan.",
+        "Here's why."
+      ],
+      "why": "7 WAYS TO KEEP YOUR HANDS UP WHEN YOU'RE EXHAUSTED: 1.66x views.",
+      "caption": "Everyone's guard looks good in round one.\n\nBy round three your coach is yelling hands up and you honestly can't. That's shoulder endurance, not discipline.\n\nAll you need is two water bottles.\n\nComment PLAN and I'll send you the guard plan, 3 days a week.\n\n#boxing #sparring #boxingtraining #boxingtips"
+    }
+  ]
+}

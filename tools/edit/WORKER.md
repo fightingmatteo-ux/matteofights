@@ -39,27 +39,31 @@ again, which is the number the dashboard tracks.
 6. `requests_cli.py finish upload <id> done --note "5 variants ready: <hooks>"`; if the talking point was used,
    `finish talking_point <tp> filmed`.
 
-### A fix reel (an upload whose talking point title starts `FIX:`)
+### A plan read (an upload whose talking point title starts `READ:`, or whose note says "plan reads")
 
-A fix reel is the plan-reel format rebuilt (`production/reels/FIX-REELS-2026-12-18.md`): one fight problem you can
-see, its cause, three drills, one ask, a loop. Its script is a spec, `production/reels/fix/<slug>.json` (the talking
-point's `why` names it). Same steps as an upload, with these differences:
+The August plan reel as a format (`production/reels/PLAN-READS-2026-12-18.md`): Matteo reads one script of about
+15 seconds to his phone; every read has a free 3-day workout. Scripts and plans live in a batch file,
+`production/reels/reads/<batch>.json` (the talking point's `why` names it). One clip may hold several reads in a
+row: transcribe it and match each read to its script by the hook line. One reel per read, not five variants.
 
-1. `python3 -P tools/fixreel/fixreel.py lint <slug>` must pass. Then `fixreel.py brief <slug>` is the edit map:
-   follow it beat by beat. Three variants (A, B, C), one per opening in the spec, not five.
-2. Frame 0 per variant is the shot the spec names, full screen and already moving. Never his face with a clip in a
-   box, never a title card. The on-screen text is the spec's `text`, kept clear of his face.
-3. His face is on screen for the cause, the promise and the ask only. Each drill line is covered by its drill clip
-   from `content-bank/drills/bank.json` (`tools/video/media.sh pull <file>`), opening on the move, with the
-   label `name · dose · n/3`. A drill missing from the bank: look for it in the upload (he films drills in the same
-   sitting); found, cut it, push it to the media release as `drill-<clip id>.mp4` and add it to the bank; not found, finish
-   `failed` with the drill's name. No stock, no broadcast footage, no card in place of a drill.
-4. The plan card (all three days of the spec's plan on one page, built with `tools/planreel/daycards.py`) is on screen 1.2 s, once,
-   between the payoff and the ask. The reel ends on the opening's lead-in, cut so the replay finishes the sentence.
-5. `fixreel.py captions <slug> production/reels/<folder>/` writes the three caption files; use them unchanged.
-   `fixreel.py plan <slug> --write` adds the free plan to `docs/plans/plans.json` (commit it with the reel).
-6. Queue as an upload's variants with `format: "fix reel"`, label each with its opening type, and set the three
-   `not_before` times to 14:30 / 17:00 / 19:00 New York on the next free day, each `hold_if_hot: true`.
+1. `python3 -P tools/planreel/reads.py lint <batch>` must pass. `reads.py brief <batch> <read>` is the edit map.
+2. Keep the read in one piece: trim only the dead air before the first word and after the last. His face is on
+   screen the whole time. **No b-roll, no fight footage, no stock** unless the upload note names a clip of his own.
+3. Frame 0 is his face, already talking, with the read's `text` in the top band, clear of his face. Phrase
+   captions as in the editorial kit.
+4. The plan is shown as **notes-app screenshots**, never as designed cards (Matteo 2026-12-18: graphics make him
+   look promotional): `reads.py notes <batch> <dir>` writes one page per plan, `node tools/planreel/notes_png.cjs
+   <dir>/notes-<plan>.html <dir>` cuts it into `-day1/2/3.png`. On the words "one", "two", "three" of the days line,
+   show that day's note over the upper half for about 1 s, his face still visible under it. No lock pill, no blur,
+   no logo, no animation on the note beyond a hard cut in and out. Do not use `tools/planreel/daycards.py` here.
+5. End right after the loop words (the last line) so the replay runs into the hook.
+6. `reads.py captions <batch> production/reels/<folder>/` writes `caption-<read>.txt`; use it unchanged.
+   `reads.py plans <batch> --write` adds the batch's plans to `docs/plans/plans.json`: commit that with the reel, or
+   the comment-PLAN auto-DM has nothing to send (it reads the live file and matches the plan's name in the caption).
+7. Queue each read as its own item, `<yyyy-mm-dd>-read-<id>`, `format: "plan read"`, `read: <id>`, `plan: <plan slug>`
+   (`tools/planreel/results.py` ranks by them), `approved: false`, labelled
+   with the read's `opening` (`trials.py label`). Two reads on the same plan are one hook test: same `trial_set`,
+   same day, 14:30 and 17:00 New York, `hold_if_hot: true`. Different plans go on different days.
 
 ### Round 2 (kind `request`, `kind_detail: "iterate"`): re-cut a hook-test winner 5 ways
 

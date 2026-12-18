@@ -1,0 +1,86 @@
+# Plan reads: the August plan reel as a format (2026-12-18)
+
+Matteo: take the concept of the 24 Aug reel (https://www.instagram.com/reel/Dca9jV7KFXh/), "use it for different
+topics and hooks that you help me pick and test so all I have to do is read about 15 seconds of footage in a row".
+Every reel has a free plan. The plan on the reel looks like a notes app, "not like graphics", "because if not, I
+look too promotional". The plans are "actually workouts". The plan is sent to people automatically.
+
+Nothing here posts anything. Every reel still needs Matteo's yes.
+
+## Why this concept (Metricool and LEDGER.md, pulled 2026-12-18)
+
+| Reel | Views | Skipped in 3 s | Avg watch | Saves + shares per 1k reached | Comments |
+|---|---|---|---|---|---|
+| 23 Aug, power plan ("Comment PLAN" for the Excel) | 8,116 | 46.9% | 10.8 s | 91 | 162 |
+| 27 Aug, hit harder plan | 10,231 | 39.6% | 8.2 s | 56 | 71 |
+| 24 Aug, head kick plan | 3,041 | 47.3% | 4.8 s | 24 | 9 |
+| Best talking head (30 Nov, Lomachenko question) | 15,309 | 29.7% | 16.0 s | 37 | 3 |
+| Nov plan reels in the designed look, no fighter named (n=4) | 216 to 341 | | | | |
+
+- Plan reels are the account's best format for being kept and sent. Even the weak one (24 Aug) beats most reels.
+- What separated the three: the hook and the ask. "How to: HEADKICKS" is a label and its ask named nothing ("the
+  full system"); 23 Aug promised a named thing ("the full Excel with every exercise") and got 162 comments.
+- The November versions swapped the notes screenshot for designed cards and broadcast footage and got 216 to 341
+  views (Claude's reading of the cause, not verified).
+- Ten times 3,041 is 30k. Nothing between 15 Oct and 18 Dec passed 18k, so no promise. What gets measured per
+  read: skip under 40%, saves plus shares per 1k reached above 40, comments above 50.
+
+## The format
+
+One selfie read of about 15 seconds, five beats, always in this order:
+
+1. **Hook** (12 words or fewer): the viewer's problem with a contradiction or a why in it. Never a label.
+2. **Turn**: the real cause, one sentence.
+3. **"Day one. Day two. Day three."** counted on his fingers. Each day's note flashes on its word.
+4. **Ask**: "Comment PLAN and I'll send you the <plan's name>."
+5. **Loop words** ("Here's why."): the reel ends there, so the replay runs straight into the hook.
+
+On screen: his face the whole time, a 2 to 5 word line in the top band that adds a second hook, phrase captions,
+and the plan as notes-app screenshots (black note, typed lines like "Squat jumps 4x5"). No designed cards, no lock
+pill, no logo, no b-roll unless he names a clip of his own.
+
+Every plan is a real 3-day workout: 4 to 6 exercises a day, each with sets and reps and one line on how to do it.
+The comment-PLAN auto-DM sends the plan page (`matteofights.me/plans/?p=<slug>`) by matching the plan's name in the
+reel's caption, so every caption carries that name and no other plan's.
+
+All of it is checked by `python3 -P tools/planreel/reads.py lint`.
+
+## Who does what
+
+| Step | Who | How |
+|---|---|---|
+| Topics, hooks, scripts, workouts | Claude | one batch file, `production/reels/reads/<batch>.json`, linted |
+| Read the workouts once, say yes or change them | **Matteo** | they go out under his name |
+| Film | **Matteo** | the reading page (`reads.py sheet`), about 15 s a read, all reads in one clip is fine; upload in Studio |
+| Edit | Edit worker | `tools/edit/WORKER.md` "A plan read" |
+| Notes screenshots, captions, plans onto the site | tool | `reads.py notes`, `captions`, `plans --write` |
+| Render, queue unapproved, trial slots, hold guard | existing | Submit render, state.py, trials.py |
+| Approve | **Matteo** | Home, as today |
+| Send the plan to commenters | existing | comment-PLAN auto-DM |
+| Which topic and hook won, next batch | Claude | `tools/planreel/results.py` at 72 h, then `tools/edit/TALKING-POINTS.md` step 6 |
+
+Live only after this branch is merged to master: the worker section, the weekly step, and the four new plans on
+the plans site.
+
+## The test
+
+- Batch 1 is 4 topics and 6 reads. Two topics have two reads each with different hooks: those are hook tests
+  (same day, hours apart, hold guard). The four topics against each other are the topic test.
+- At 72 h `results.py` ranks reads, topics and opening types by saves plus shares per 1k reached, with skip rate
+  and average watch next to it.
+- Next batch: the best topic comes back with two new hooks, the worst is dropped, new topics come from the
+  problems people saved or sent most (LEDGER.md): a taller opponent (44 shares), reading round one (106 saves),
+  blinking at punches (45 saves), a jab that hurts (33 saves), freezing in sparring (41 saves).
+
+## Batch 1
+
+Topics and why:
+
+| Topic | Free plan | Reads | Why this topic |
+|---|---|---|---|
+| Gassing in round two | Round Two Cardio | cardio-a (contrast), cardio-b (question) | fight fit without running: 5.83x views, 149 saves |
+| Weak punches | No Gym Power | power-a (reframe), power-b (curiosity) | 23 and 27 Aug plan reels: 8.1k and 10.2k views, 389 and 346 saves |
+| Getting hit after you punch | Harder To Hit | feet-a (question) | footwork drills 34 saves; walking onto punches 19 shares |
+| Hands dropping when tired | A Guard That Lasts | guard-a (reframe) | hands up when exhausted: 1.66x views |
+
+Reading page: `python3 -P tools/planreel/reads.py sheet batch-1`. Workouts: `reads.py plans batch-1`.
