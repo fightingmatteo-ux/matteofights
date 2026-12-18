@@ -1,0 +1,134 @@
+{
+ "src": "../../../media/loma-breakdown-src/raw.mp4",
+ "words": "work/words.json",
+ "speed": 1.0,
+ "takes": {
+  "hookH": [
+   52.45,
+   57.6
+  ],
+  "one": [
+   100.55,
+   109.3
+  ],
+  "two": [
+   109.65,
+   118.4
+  ],
+  "third": [
+   119.25,
+   122.3
+  ],
+  "pivot": [
+   162.15,
+   175.3
+  ],
+  "cta": [
+   [
+    183.4,
+    183.92
+   ],
+   [
+    184.48,
+    185.95
+   ],
+   [
+    187.72,
+    190.9
+   ]
+  ],
+  "twoA": [
+   109.65,
+   112.3
+  ],
+  "oneB": [
+   [
+    100.64,
+    103.57
+   ],
+   [
+    103.77,
+    109.15
+   ]
+  ],
+  "twoB": [
+   [
+    109.72,
+    110.09
+   ],
+   [
+    110.27,
+    111.97
+   ],
+   [
+    112.27,
+    118.33
+   ]
+  ],
+  "thirdB": [
+   119.32,
+   122.11
+  ],
+  "pivotB": [
+   [
+    162.15,
+    165.85
+   ],
+   [
+    166.71,
+    175.3
+   ]
+  ],
+  "hookE": [
+   52.56,
+   57.45
+  ]
+ },
+ "variants": {
+  "A": [
+   "hookH",
+   "one",
+   "twoA",
+   "third",
+   "pivot",
+   "cta"
+  ],
+  "B": [
+   "hookH",
+   "oneB",
+   "twoB",
+   "thirdB",
+   "pivotB",
+   "cta"
+  ],
+  "C": [
+   "hookH",
+   "one",
+   "cta"
+  ],
+  "D": [
+   "hookH",
+   "one",
+   "two",
+   "third",
+   "pivot",
+   "cta"
+  ],
+  "E": [
+   "hookE",
+   "one",
+   "two",
+   "third",
+   "pivot",
+   "cta"
+  ]
+ },
+ "why": {
+  "A": "cut-the-dip: avg watch 15.9 s = 'tiny steps in and out all the time...'; point 2 stops at 'his feet never stop'",
+  "B": "faster: pauses >= 0.35 s out of the body (0.15 s tail, 0.12 s lead kept), b-roll every 2-3 s",
+  "C": "shorter: hook, point one, ask = ~19 s",
+  "D": "payoff-first: first 2 s show the pivot (the payoff) before the hook's own footage",
+  "E": "trim-open: first strong word"
+ },
+ "fix": {}
+}

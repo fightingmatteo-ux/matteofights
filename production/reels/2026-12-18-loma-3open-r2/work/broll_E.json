@@ -1,0 +1,22 @@
+{
+ "lost": {
+  "start": 0.0,
+  "dur": 3.21
+ },
+ "side1": {
+  "start": 6.44,
+  "dur": 3.0
+ },
+ "side2": {
+  "start": 9.44,
+  "dur": 3.6
+ },
+ "inout": {
+  "start": 14.24,
+  "dur": 6.9
+ },
+ "pivot": {
+  "start": 26.79,
+  "dur": 3.3
+ }
+}
