@@ -104,3 +104,11 @@ def test_webhook_payload_is_the_shape_meta_sends(monkeypatch):
     v = got["body"]["entry"][0]["changes"][0]
     assert got["url"] == cr.WEBHOOK and v["field"] == "comments"
     assert v["value"] == {"id": "c1", "text": "PLAN", "media": {"id": "M1"}, "from": {"username": "fan"}}
+
+
+def test_our_reply_listed_without_a_username_still_counts_as_ours(world):
+    reel, collect, sent, _ = world
+    bot = {"id": "r1", "text": "Check your DMs 🥊", "username": "", "timestamp": ago(minutes=29)}
+    stranger = {"id": "r2", "text": "same here", "username": "", "timestamp": ago(minutes=20)}
+    reel("M1", LOMA, comment("c1", "PLAN", replies=[bot]), comment("c2", "PLAN", replies=[stranger]))
+    assert collect() == [] and sent == [("c2", "M1")]     # c1 is answered; a nameless reply by someone else is not ours

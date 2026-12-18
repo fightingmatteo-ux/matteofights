@@ -67,6 +67,19 @@ def any_comment_reel(caption):
     return any(m in low and a in low for m, a in ANY_PLANS)
 
 
+# Instagram lists our own replies without a username (seen 2026-12-18 under the loma-recut comments), so a reply also
+# counts as ours when it has no username and its text is one we send: the webhook's three public replies
+# (PUBLIC_REPLIES in ig-webhook.js) or a reply this script recorded.
+BOT_REPLIES = {"Sent it to your DMs 🥊", "Check your DMs 🥊", "In your DMs now 🥊"}
+
+
+def is_ours(reply, recorded=()):
+    if reply.get("username") == OWN:
+        return True
+    text = (reply.get("text") or "").strip()
+    return not reply.get("username") and bool(text) and (text in BOT_REPLIES or text in recorded)
+
+
 WEBHOOK = "https://matteo-signup.pages.dev/api/ig-webhook"
 DM_RETRY_MAX = 3
 DM_RETRY_WAIT = dt.timedelta(minutes=3)   # the live webhook answers within seconds; give it time before stepping in
@@ -131,6 +144,7 @@ def recent_media():
 
 def collect(out_path):
     done = {r.get("comment") for r in state.all("ig_reply")}
+    recorded = {r["reply"] for r in state.all("ig_reply") if r.get("reply")}
     per_user = {}
     for r in state.all("ig_reply"):
         if r.get("reply"):
@@ -155,7 +169,7 @@ def collect(out_path):
         any_reel = any_comment_reel(m.get("caption"))
         for c in cs:
             reps = (c.get("replies") or {}).get("data", [])
-            ours = [r for r in reps if r.get("username") == OWN]
+            ours = [r for r in reps if is_ours(r, recorded)]
             # the auto-DM webhook's comments that it left unanswered: send them to it again
             age = now() - ts(c["timestamp"])
             if (c["username"] != OWN and c.get("text") and not ours and (any_reel or auto_dm_handles(c["text"]))
