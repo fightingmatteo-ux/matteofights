@@ -164,7 +164,8 @@ def collect(out_path):
                 if n < DM_RETRY_MAX:
                     if age > DM_RETRY_WAIT:
                         ok, why = resend_to_webhook(c, m["id"])
-                        print(f"{c['id']} (@{c['username']}): sent to the auto-DM webhook again, try {n + 1}: {why}")
+                        print(f"{c['id']} (@{c['username']}): sent to the auto-DM webhook again, try {n + 1}: {why}"
+                              f" | replies under it: {[r.get('username') or '?' for r in reps]}")
                         if ok:
                             resent += 1
                             state.put("ig_dm_retry", c["id"], {"comment": c["id"], "media": m["id"], "user": c["username"],
