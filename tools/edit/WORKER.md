@@ -39,6 +39,28 @@ again, which is the number the dashboard tracks.
 6. `requests_cli.py finish upload <id> done --note "5 variants ready: <hooks>"`; if the talking point was used,
    `finish talking_point <tp> filmed`.
 
+### A fix reel (an upload whose talking point title starts `FIX:`)
+
+A fix reel is the plan-reel format rebuilt (`production/reels/FIX-REELS-2026-12-18.md`): one fight problem you can
+see, its cause, three drills, one ask, a loop. Its script is a spec, `production/reels/fix/<slug>.json` (the talking
+point's `why` names it). Same steps as an upload, with these differences:
+
+1. `python3 -P tools/fixreel/fixreel.py lint <slug>` must pass. Then `fixreel.py brief <slug>` is the edit map:
+   follow it beat by beat. Three variants (A, B, C), one per opening in the spec, not five.
+2. Frame 0 per variant is the shot the spec names, full screen and already moving. Never his face with a clip in a
+   box, never a title card. The on-screen text is the spec's `text`, kept clear of his face.
+3. His face is on screen for the cause, the promise and the ask only. Each drill line is covered by its drill clip
+   from `content-bank/drills/bank.json` (`tools/video/media.sh pull <file>`), opening on the move, with the
+   label `name · dose · n/3`. A drill missing from the bank: look for it in the upload (he films drills in the same
+   sitting); found, cut it, push it to the media release as `drill-<clip id>.mp4` and add it to the bank; not found, finish
+   `failed` with the drill's name. No stock, no broadcast footage, no card in place of a drill.
+4. The plan card (all three days of the spec's plan on one page, built with `tools/planreel/daycards.py`) is on screen 1.2 s, once,
+   between the payoff and the ask. The reel ends on the opening's lead-in, cut so the replay finishes the sentence.
+5. `fixreel.py captions <slug> production/reels/<folder>/` writes the three caption files; use them unchanged.
+   `fixreel.py plan <slug> --write` adds the free plan to `docs/plans/plans.json` (commit it with the reel).
+6. Queue as an upload's variants with `format: "fix reel"`, label each with its opening type, and set the three
+   `not_before` times to 14:30 / 17:00 / 19:00 New York on the next free day, each `hold_if_hot: true`.
+
 ### Round 2 (kind `request`, `kind_detail: "iterate"`): re-cut a hook-test winner 5 ways
 
 Opened by the Hook tests verdict 24 h after round 1 ("trial reel maxing": the winner gets re-edited before it ever

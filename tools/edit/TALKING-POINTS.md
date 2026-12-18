@@ -21,3 +21,10 @@ You run unattended in the "Talking points" workflow every Sunday. Turn this week
 4. Add each: `python3 -P tools/edit/requests_cli.py tp-add "<title>" --hook "..." x3
    --point "..." --point "..." --source <outlier url> --why "<why it should work, with the outlier's numbers>"`.
 5. No commit needed: talking points live in D1 and show up on the dashboard (Studio).
+6. **Fix reels:** 2 of the week's talking points are fix reels (`production/reels/FIX-REELS-2026-12-18.md`), only
+   while fewer than 4 are waiting unfilmed (titles starting `FIX:` in `requests_cli.py tps`). Pick a fight problem
+   a viewer can see in their own training, from topics that already got saved here (`production/reels/LEDGER.md`).
+   Write the spec `production/reels/fix/<slug>.json` from `head-kick.json`, make
+   `python3 -P tools/fixreel/fixreel.py lint <slug>` pass, add it with `fixreel.py tp <slug> --add`, and commit the
+   spec (`git add production/reels/fix/<slug>.json`, pull --rebase, push). Drills and tests are claims Matteo makes
+   to camera: list anything he has to confirm under `confirm` in the spec.

@@ -1,0 +1,114 @@
+{
+  "slug": "head-kick",
+  "title": "FIX: head kick stuck at chest height",
+  "remake_of": "https://www.instagram.com/reel/Dca9jV7KFXh/",
+  "problem": "Your kick stops at the chest.",
+  "confirm": [
+    "The 5 second test in opening B is a claim you make to camera: film it only if you stand behind it, or swap in the test you use.",
+    "The free plan people get by DM is a draft built from the Aug 24 caption (hip rotation, adductors, hamstrings, active flexibility, kick control). Swap in the drills from your original cards where they differ."
+  ],
+  "openings": [
+    {
+      "v": "A",
+      "type": "reframe",
+      "frame0": "training",
+      "shot": "Your own high kick on the bag, full screen, leg already on the way up in the first frame.",
+      "leadin": "Here's why",
+      "say": "Your kick stops at the chest, and it's not your technique.",
+      "text": "FLEXIBLE ISN'T ENOUGH"
+    },
+    {
+      "v": "B",
+      "type": "question",
+      "frame0": "test",
+      "shot": "You, side on, leg lifted out to the side at hip height, hands off, already holding it in the first frame.",
+      "leadin": "Quick test.",
+      "say": "Can you hold your leg here for five seconds?",
+      "bridge": "If you can't, that's why your kick stops at the chest.",
+      "text": "HEAD KICK TEST"
+    },
+    {
+      "v": "C",
+      "type": "contrast",
+      "frame0": "face",
+      "shot": "Face close up, eyes already on the lens, no walk-in.",
+      "leadin": "Here's why",
+      "say": "You can do the splits and still not kick the head.",
+      "text": "STRETCHING WON'T FIX IT"
+    }
+  ],
+  "cause": {
+    "say": "Your leg can get up there. Your hip can't hold it there.",
+    "leaves": "So what do I train?"
+  },
+  "promise": {
+    "say": "So train these three, and don't skip the third.",
+    "leaves": "Which three, and why the third?"
+  },
+  "drills": [
+    {
+      "clip": "90-90-switch",
+      "name": "90/90 switches",
+      "dose": "3 x 8 / side",
+      "say": "One. Open the hip. Ninety ninety switches.",
+      "leaves": "Is an open hip enough?"
+    },
+    {
+      "clip": "cossack-squat",
+      "name": "Cossack squats",
+      "dose": "3 x 6 / side",
+      "say": "Two. Get strong down there. Cossack squats, slow.",
+      "leaves": "And the third?"
+    },
+    {
+      "clip": "leg-lift-hold",
+      "name": "Leg lift holds",
+      "dose": "3 x 5 s / side",
+      "say": "Three, the one everybody skips. Lift the leg and hold it. No hands."
+    }
+  ],
+  "payoff": {
+    "say": "That hold is your head kick.",
+    "shot": "Your high kick landing clean on the bag."
+  },
+  "ask": "Comment PLAN and I'll send you the full head kick plan.",
+  "send": "Send this to the training partner whose kicks stop at your ribs.",
+  "plan": {
+    "slug": "head-kick",
+    "reel": "FIX-head-kick",
+    "match": "head kick plan",
+    "title": "Head Kick Plan",
+    "sub": "3 days a week, about 15 minutes, no equipment.",
+    "days": [
+      {
+        "d": "Day 1 · Open the hips",
+        "items": [
+          ["90/90 switches", "3 x 8 / side", "Sit tall and rotate both knees over. Hands off the floor if you can."],
+          ["Cossack squats", "3 x 6 / side", "Go slow. The heel of the bent leg stays on the floor."],
+          ["Frog rock-backs", "2 x 45 s", "Knees wide, rock back gently. Stop before it pinches."]
+        ]
+      },
+      {
+        "d": "Day 2 · Active range",
+        "items": [
+          ["Leg swings, front and side", "2 x 12 / side", "Hold a wall. Controlled, a little higher each rep."],
+          ["Standing hip circles", "2 x 5 / side", "Knee up, open it out, turn it over, bring it back. Slow."],
+          ["Leg lift holds", "3 x 5 s / side", "Lift the leg to the side as high as you can stay upright. No hands. Hold."]
+        ]
+      },
+      {
+        "d": "Day 3 · Kick control",
+        "items": [
+          ["Chamber holds", "3 x 5 / side", "Knee up, turn the hip over, hold 3 seconds, set it down."],
+          ["Slow kicks on a wall", "3 x 5 / side", "One hand on the wall. Kick in slow motion and pause at the top."],
+          ["High kicks, light", "3 x 8 / side", "Shadow or bag. Only as high as you can keep it clean."]
+        ]
+      }
+    ]
+  },
+  "captions": {
+    "A": "Head kick stuck at chest height? It's probably not your technique.\n\nYour leg can get up there. Your hip can't hold it there.\n\n3 drills, 3 days a week:\n→ 90/90 switches\n→ Cossack squats, slow\n→ Leg lift holds, no hands\n\nControlled range. Don't force it deeper.\n\nComment PLAN and I'll send you the head kick plan.\n\n#muaythai #headkick #kickboxing #hipmobility",
+    "B": "The 5 second head kick test: leg out to the side, hip height, no hands. Hold it.\n\nDropped early? That's the same strength your high kick runs on.\n\nSend this to the training partner whose kicks stop at your ribs.\n\nComment PLAN for the head kick plan. 3 days a week, no equipment.\n\n#headkick #muaythai #mma #kickboxing #mobility",
+    "C": "You can do the splits and still not kick the head.\n\nSplits are passive. A head kick is active: your hip has to lift the leg and keep it there.\n\nSave this, run it three times a week and see if the hold gets easier.\n\nWant every drill with sets and reps? Comment PLAN and the head kick plan lands in your DMs.\n\n#kickboxing #muaythai #headkick #flexibility"
+  }
+}

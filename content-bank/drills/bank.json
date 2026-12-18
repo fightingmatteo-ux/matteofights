@@ -1,0 +1,4 @@
+{
+ "_how": "Drill clips for fix reels, filmed once and reused. Key = the `clip` id a spec in production/reels/fix/ names. Value: {file (name on the media release, drill-<clip id>.mp4), in (seconds where the move starts), dur, note}. Phone on the floor, vertical, whole body in frame, about 5 s, the move already going when the clip starts. A drill goes in only if it looks sharp (production/editing/taste.md). What is still missing: python3 -P tools/fixreel/fixreel.py drills",
+ "drills": {}
+}
