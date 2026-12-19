@@ -7101,10 +7101,13 @@
       "hold_if_hot": true,
       "approved": true,
       "status": "queued",
-      "not_before": "2026-12-19T00:00:00Z",
+      "not_before": "2026-12-20T00:00:00Z",
       "slot_note": "edit-style test, same hook: Fri 18 Dec 19:00 NY (Matteo 12-17: US hours, India asleep; hours apart, at most two a day, 'max out US viewership'); hold_if_hot",
       "approved_note": "Matteo: yes in chat 2026-12-17 ('I want everything to start going out as trials in the next optimal time slot'), after the C/N/D previews were sent",
-      "note": "never went out: the double-post guard took R's reel for it (one caption for all four). Re-queued 2026-12-17 on Matteo's 'make sure all the ones we made today go out'"
+      "note": "never went out: the double-post guard took R's reel for it (one caption for all four). Re-queued 2026-12-17 on Matteo's 'make sure all the ones we made today go out'",
+      "hold_count": 1,
+      "hold_note": "sibling R (2026-12-17-loma-recut-R, 30.4 h old) has 13,236 views >= hot line 2,312 views = max(1000, 1.25 x 1,850 median of the last 30 hook-test variants); re-check 2026-12-20T00:00:00Z (Sat 19 Dec 19:00 NY); hold 1",
+      "hold_from": "2026-12-19T00:00:00Z"
     },
     {
       "id": "2026-12-17-loma-recut-N",
