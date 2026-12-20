@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:30:40Z",
+  "updated": "2026-12-20T21:43:30Z",
   "platforms": {
     "instagram": {
       "followers": 2182,
@@ -32,7 +32,7 @@
       "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-20T15:00:00Z",
+      "next_slot": "2026-12-21T02:00:00Z",
       "plan_per_day": 0,
       "plan_mix": "3 reels + 3 written posts",
       "posted_7d": 0,
@@ -45,7 +45,7 @@
       "last_post": "2026-11-29T00:06:06Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-20T17:30:00Z",
+      "next_slot": "2026-12-21T00:00:00Z",
       "privacy": "public",
       "plan_per_day": 3,
       "plan_mix": "3 Shorts",
@@ -207,11 +207,11 @@
     },
     "2026-11-20-loma-3open-H": {
       "instagram": {
-        "views": 15399,
-        "likes": 770,
+        "views": 15409,
+        "likes": 771,
         "comments": 3,
         "shares": 148,
-        "saves": 353,
+        "saves": 354,
         "url": "https://www.instagram.com/reel/DgYUoj6h9EP/"
       }
     },
@@ -227,7 +227,7 @@
     },
     "2026-12-05-loma-ep1-J": {
       "instagram": {
-        "views": 2020,
+        "views": 2021,
         "likes": 46,
         "comments": 1,
         "shares": 5,
@@ -237,7 +237,7 @@
     },
     "2026-12-05-loma-ep1-K": {
       "instagram": {
-        "views": 1958,
+        "views": 1959,
         "likes": 60,
         "comments": 0,
         "shares": 2,
@@ -317,17 +317,17 @@
     },
     "2026-12-17-loma-recut-C": {
       "instagram": {
-        "views": 2309,
-        "likes": 61,
+        "views": 2461,
+        "likes": 67,
         "comments": 0,
         "shares": 5,
-        "saves": 18,
+        "saves": 20,
         "url": "https://www.instagram.com/reel/DhJkVPfBlof/"
       }
     },
     "2026-12-17-loma-recut-D": {
       "instagram": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -337,7 +337,7 @@
     },
     "2026-12-17-loma-recut-N": {
       "instagram": {
-        "views": 3074,
+        "views": 3081,
         "likes": 81,
         "comments": 2,
         "shares": 21,
@@ -347,11 +347,11 @@
     },
     "2026-12-17-loma-recut-R": {
       "instagram": {
-        "views": 14161,
-        "likes": 568,
-        "comments": 17,
-        "shares": 62,
-        "saves": 229,
+        "views": 14268,
+        "likes": 573,
+        "comments": 18,
+        "shares": 63,
+        "saves": 230,
         "url": "https://www.instagram.com/reel/DhDuro6hUVU/"
       }
     },
@@ -399,16 +399,6 @@
         "url": "https://www.instagram.com/reel/DfyScW6nNnB/"
       }
     },
-    "lst-2026-11-15-combo-finally-lands": {
-      "instagram": {
-        "views": 2853,
-        "likes": 32,
-        "comments": 0,
-        "shares": 0,
-        "saves": 2,
-        "url": "https://www.instagram.com/reel/DfxUprIjryp/"
-      }
-    },
     "lst-2026-11-15-faster-opponent": {
       "instagram": {
         "views": 2879,
@@ -421,16 +411,6 @@
       "facebook": {
         "views": 446,
         "url": "https://www.facebook.com/reel/1613182769973916"
-      }
-    },
-    "lst-2026-11-15-hands-feet": {
-      "instagram": {
-        "views": 1994,
-        "likes": 25,
-        "comments": 2,
-        "shares": 4,
-        "saves": 5,
-        "url": "https://www.instagram.com/reel/Dfw8nJVDS8c/"
       }
     },
     "lst-2026-11-16-body-without-counter": {
@@ -495,7 +475,7 @@
     },
     "lst-2026-11-17-steal-from-loma": {
       "instagram": {
-        "views": 2422,
+        "views": 2423,
         "likes": 38,
         "comments": 2,
         "shares": 20,
@@ -545,7 +525,7 @@
     },
     "lst-2026-11-19-hate-sparring-you": {
       "instagram": {
-        "views": 8544,
+        "views": 8576,
         "likes": 53,
         "comments": 0,
         "shares": 1,
@@ -559,7 +539,7 @@
     },
     "lst-2026-11-19-stop-flinching": {
       "instagram": {
-        "views": 2918,
+        "views": 2920,
         "likes": 36,
         "comments": 0,
         "shares": 0,
@@ -619,7 +599,7 @@
     },
     "lst-2026-11-21-lazy-guard": {
       "instagram": {
-        "views": 3060,
+        "views": 3061,
         "likes": 38,
         "comments": 0,
         "shares": 1,
@@ -641,7 +621,7 @@
         "url": "https://www.instagram.com/reel/DgBassXD2XE/"
       },
       "facebook": {
-        "views": 973,
+        "views": 974,
         "url": "https://www.facebook.com/reel/1713631550092840"
       }
     },
@@ -702,7 +682,7 @@
     "lst-2026-11-23-first-year-embarrassing": {
       "instagram": {
         "views": 2060,
-        "likes": 32,
+        "likes": 31,
         "comments": 0,
         "shares": 1,
         "saves": 2,
