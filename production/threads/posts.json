@@ -2311,6 +2311,254 @@
       "from": "craft",
       "status": "queued",
       "approved": false
+    },
+    {
+      "id": "th-1211-1",
+      "at": "2026-12-11T12:30:00Z",
+      "kind": "question",
+      "topic": "Combat Sports",
+      "text": "Pads or shadowboxing when you're short on time?\n\nYou get 20 minutes. Which one do you pick?",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1211-2",
+      "at": "2026-12-11T17:30:00Z",
+      "kind": "take",
+      "topic": "Fight Psychology",
+      "text": "Sparring doesn't show your toughness. It shows what you do when you're confused.\n\nGetting hit is the easy part. Not knowing what comes next is where people fold.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1211-3",
+      "at": "2026-12-11T22:30:00Z",
+      "kind": "tip",
+      "topic": "Combat Sports",
+      "text": "Gassed in round two? Check your mouth.\n\nClenched jaw, held breath. Let it hang loose and breathe out through the nose on every punch.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1212-1",
+      "at": "2026-12-12T12:30:00Z",
+      "kind": "take",
+      "topic": "Fight Psychology",
+      "text": "The worst session of a hard week is Wednesday.\n\nMonday is fresh. Friday is almost done. Wednesday is where you find out if you're consistent.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1212-2",
+      "at": "2026-12-12T17:30:00Z",
+      "kind": "chain",
+      "topic": "Combat Sports",
+      "text": "What your coach sees in your first month that you don't.",
+      "chain": [
+        "1. You look at your hands.\nWhen you throw, your eyes drop to the glove. Your coach sees it from across the room.",
+        "2. You hold your breath.\nMost beginners stop breathing on combinations. That is why round two feels like round five.",
+        "3. You wait to be told.\nThe ones who ask \"what should I fix?\" improve faster than the ones who wait.",
+        "4. You flinch late.\nFlinching is normal. Flinching after the punch has landed means your eyes are closing.",
+        "5. You show up.\nThe gap between week three and week eight is usually just attendance."
+      ],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1212-3",
+      "at": "2026-12-12T22:30:00Z",
+      "kind": "question",
+      "topic": "Fight Psychology",
+      "text": "Which scares you more before a spar?\n\n1. Getting hurt\n2. Looking bad\n3. Letting your partner down\n\nBe honest, it's usually number 2.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1213-1",
+      "at": "2026-12-13T12:30:00Z",
+      "kind": "tip",
+      "topic": "Combat Sports",
+      "text": "Your jab feels slow? Stop pulling the hand back all the way.\n\nSnap it back to your cheek, not your shoulder. Shorter return, faster next punch.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1213-2",
+      "at": "2026-12-13T17:30:00Z",
+      "kind": "question",
+      "topic": "Combat Sports",
+      "text": "First gym rule you learned the hard way?\n\nWraps, tying your own gloves, tapping out early? What was yours?",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1213-3",
+      "at": "2026-12-13T22:30:00Z",
+      "kind": "take",
+      "topic": "Combat Sports",
+      "text": "Rounds don't get shorter. You get calmer.\n\nThree minutes feels like ten when your heart rate is spiking. It feels like three when you've been there a hundred times. The clock never changed.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1214-1",
+      "at": "2026-12-14T12:30:00Z",
+      "kind": "take",
+      "topic": "Fight Psychology",
+      "text": "Overthinking a spar the night before is practice for panicking during it.\n\nPick one thing to work on. Tell yourself nothing else.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1214-2",
+      "at": "2026-12-14T17:30:00Z",
+      "kind": "question",
+      "topic": "Combat Sports",
+      "text": "Southpaw in the gym, what do you do?\n\nAvoid them, drill against them, or hope they leave? Be honest.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1214-3",
+      "at": "2026-12-14T22:30:00Z",
+      "kind": "chain",
+      "topic": "Fight Psychology",
+      "text": "What actually goes wrong in the first 30 seconds of a hard spar.",
+      "chain": [
+        "1. Your heart rate jumps before anything lands.\nThat is adrenaline, not fitness. It settles in about a minute if you let it.",
+        "2. You rush the first exchange.\nEveryone does. The first thing you throw is rarely the thing you drilled.",
+        "3. Your shoulders climb.\nTense shoulders slow your hands and cost you air. Drop them once, early.",
+        "4. You stop looking at the person.\nYou watch their gloves instead of their chest. The chest tells you what's coming."
+      ],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1215-1",
+      "at": "2026-12-15T12:30:00Z",
+      "kind": "story",
+      "topic": "Combat Sports",
+      "text": "I grew up in Thailand training Muay Thai next to other Brazilians in a Brazilian-run gym.\n\nTwo cultures, one gym, same rule: finish the round. What's the unwritten rule at yours?",
+      "chain": [],
+      "from": "founder",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1215-2",
+      "at": "2026-12-15T17:30:00Z",
+      "kind": "take",
+      "topic": "Combat Sports",
+      "text": "Slow sparring teaches more than hard sparring.\n\nAt half speed you can see the mistake, fix it, and try again. At full speed you just survive.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1215-3",
+      "at": "2026-12-15T22:30:00Z",
+      "kind": "question",
+      "topic": "Combat Sports",
+      "text": "Drill on tired legs or fresh ones?\n\nFresh makes it clean. Tired makes it real. Which do you pick?",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1216-1",
+      "at": "2026-12-16T12:30:00Z",
+      "kind": "tip",
+      "topic": "Combat Sports",
+      "text": "Headaches after sparring? Drink water before, not during.\n\nAnd eat something small an hour earlier. Most post-spar headaches are just empty tanks.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1216-2",
+      "at": "2026-12-16T17:30:00Z",
+      "kind": "chain",
+      "topic": "Combat Sports",
+      "text": "How a beginner looks experienced in a week.",
+      "chain": [
+        "1. Stand still less.\nMove your feet between exchanges. Even small steps change how you read.",
+        "2. Keep your chin down.\nIt hides your target and makes you look calmer than you feel.",
+        "3. Breathe out on every punch.\nLoud breathing is normal. Silent breathing means you're holding it.",
+        "4. Reset to guard.\nAfter every punch, hands back. It's the most boring habit and the most obvious one.",
+        "5. Say thank you.\nShake your partner's hand. Gym culture notices manners more than skill."
+      ],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1216-3",
+      "at": "2026-12-16T22:30:00Z",
+      "kind": "take",
+      "topic": "Fight Psychology",
+      "text": "Losing a round teaches you faster than winning one.\n\nBut only if you ask what happened, not who was better.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1217-1",
+      "at": "2026-12-17T12:30:00Z",
+      "kind": "question",
+      "topic": "Fight Psychology",
+      "text": "Bad session. Replay it, forget it, or write it down?\n\nWhat do you actually do on the walk home?",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1217-2",
+      "at": "2026-12-17T17:30:00Z",
+      "kind": "take",
+      "topic": "Combat Sports",
+      "text": "Your reflexes are slower than you think.\n\nThat's why good fighters move early and read the shoulders, not the hands. You can't react to a fist. You can only recognize a pattern.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
+    },
+    {
+      "id": "th-1217-3",
+      "at": "2026-12-17T22:30:00Z",
+      "kind": "tip",
+      "topic": "Combat Sports",
+      "text": "Sore shins after kicking pads? Check where you're landing.\n\nThe lower third of the shin is bone. Land a hand higher, on the muscle, and it hurts less and hits harder.",
+      "chain": [],
+      "from": "craft",
+      "status": "queued",
+      "approved": false
     }
   ]
 }
