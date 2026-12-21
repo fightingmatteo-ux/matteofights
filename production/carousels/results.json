@@ -33,7 +33,7 @@
    "reach_vs_reels": 0.12
   }
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-21",
  "median": {
   "reach": null,
   "views_per_reach": null,
@@ -42,5 +42,5 @@
   "follows_per_k": null,
   "visits_per_k": null
  },
- "reel_median_reach": 1500.0
+ "reel_median_reach": 1501.0
 }

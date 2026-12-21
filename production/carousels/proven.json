@@ -1,6 +1,6 @@
 {
   "note": "Proven hooks for carousels. Every carousel in posts.json needs hook_ref = a 'read' entry's code (other creators' outlier carousels, found weekly by tools/carousel/scout.py) or an 'own' id (our own reels that proved the hook on our audience). Adapt the pattern to Matteo's topic; never copy another creator's slides word for word.",
-  "updated": "2026-12-15T02:15Z",
+  "updated": "2026-12-21T15:50Z",
   "own": [
     {
       "id": "own-born-fighter",
@@ -2913,6 +2913,97 @@
       "hook": null,
       "pattern": null,
       "found": "2026-12-15"
+    },
+    {
+      "code": "DhLLI-SExO_",
+      "user": "ringmagazine",
+      "followers": 1356385,
+      "permalink": "https://www.instagram.com/p/DhLLI-SExO_/",
+      "posted": "2026-12-20T14:59:41+0000",
+      "likes": 12179,
+      "comments": 2818,
+      "x_median": 2.34,
+      "caption_first_line": "Keyshawn Davis gives his thoughts on Devin Haney’s win over Liam Paro 👀",
+      "slides": [
+        "production/carousels/proven/DhLLI-SExO_/01.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-21"
+    },
+    {
+      "code": "DhGkN-xE45h",
+      "user": "ringmagazine",
+      "followers": 1356385,
+      "permalink": "https://www.instagram.com/p/DhGkN-xE45h/",
+      "posted": "2026-12-18T20:02:38+0000",
+      "likes": 17750,
+      "comments": 196,
+      "x_median": 2.08,
+      "caption_first_line": "Gennady ‘GGG’ Golovkin dropped Kamil Szeremeta four times en route to a corner stoppage to retain his IBF middleweight title on this day in 2020 🇰🇿",
+      "slides": [
+        "production/carousels/proven/DhGkN-xE45h/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-21"
+    },
+    {
+      "code": "DhBaawGkx2J",
+      "user": "ringmagazine",
+      "followers": 1356385,
+      "permalink": "https://www.instagram.com/p/DhBaawGkx2J/",
+      "posted": "2026-12-16T20:00:47+0000",
+      "likes": 36559,
+      "comments": 840,
+      "x_median": 4.44,
+      "caption_first_line": "Undefeated. Undisputed.",
+      "slides": [
+        "production/carousels/proven/DhBaawGkx2J/01.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-21"
+    },
+    {
+      "code": "DhJrGZFAfmf",
+      "user": "onechampionship",
+      "followers": 12759270,
+      "permalink": "https://www.instagram.com/p/DhJrGZFAfmf/",
+      "posted": "2026-12-20T01:00:29+0000",
+      "likes": 46082,
+      "comments": 72,
+      "x_median": 2.78,
+      "caption_first_line": "KICKING OFF THE CELEBRATIONS 🎂 🎉 Happy birthday to Japanese kickboxing star Yuki Yoza! yozayuki_1",
+      "slides": [
+        "production/carousels/proven/DhJrGZFAfmf/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-21"
+    },
+    {
+      "code": "Dg7NxjOmef6",
+      "user": "evolvemma",
+      "followers": 158549,
+      "permalink": "https://www.instagram.com/p/Dg7NxjOmef6/",
+      "posted": "2026-12-14T10:14:52+0000",
+      "likes": 643,
+      "comments": 13,
+      "x_median": 2.19,
+      "caption_first_line": "THE LAST ONE IS A MUST-WATCH. 👀",
+      "slides": [
+        "production/carousels/proven/Dg7NxjOmef6/01.jpg",
+        "production/carousels/proven/Dg7NxjOmef6/02.jpg"
+      ],
+      "status": "unread",
+      "hook": null,
+      "pattern": null,
+      "found": "2026-12-21"
     }
   ],
   "errors": []
