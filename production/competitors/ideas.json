@@ -1,7 +1,129 @@
 {
  "_how": "Idea cards from competitor outliers (production/competitors/outliers.json), written by the competitor-ideas skill. Shown in the control center under Results > Rivals; 'Use this' sends the idea to production/control/ideas.json. 'skip' lists off-topic outlier ids hidden from the list (not combat sports or not makeable by Matteo).",
- "updated": "2026-12-07",
+ "updated": "2026-12-21",
  "ideas": [
+  {
+   "id": "skills-check-8-of-10",
+   "title": "If you train X, you should be able to do 8/10",
+   "status": "new",
+   "evidence": [
+    {
+     "id": "Dgwkl52KZ1X",
+     "platform": "instagram",
+     "handle": "brezojr",
+     "name": "Brezo Jr",
+     "views": 152338,
+     "x": 29.4,
+     "url": "https://www.instagram.com/reel/Dgwkl52KZ1X/",
+     "hook": "If you call yourself an MMA fighter, you should be able to do at least 8/10 of these."
+    }
+   ],
+   "pattern": "A skills gatekeeping checklist ('if you call yourself X you should be able to do at least 8/10 of these') that makes the viewer test their own body against the list.",
+   "why": "Likely why: it dares the viewer to prove they belong, so they run the list in their head, fail a few, and send it to a training partner to compare. One outlier: Brezo Jr, 152k views, 29.4x his 5.2k median, only 5 comments, so the reach came from watch-through and sends, not talk. I have not watched the clip, so the list contents are unknown; copy the frame only. Same family as our own signs listicles (331k best ever), but a physical test instead of a mindset one.",
+   "version": {
+    "format": "listicle factory reel, 8 items, 25-30 s",
+    "hook": "IF YOU TRAIN MUAY THAI, YOU SHOULD DO 8 OF THESE 10",
+    "beats": [
+     "10 things you can SEE someone do in a gym, each one a single physical skill (checks a kick without losing balance, throws a teep without leaning back, keeps the rear hand up while kicking)",
+     "Mix easy and hard items so most people land between 5 and 7",
+     "Last item is the humbling one nobody gets cleanly",
+     "Caption: 'Be honest. How many did you get?' as a plain question, no bait line",
+     "Close: repost this so someone you train with finds it"
+    ],
+    "needs": "Nothing for the frame. Matteo should veto any item he would not stand behind (he has not fought in years, so no 'real fighters do this' claims)."
+   },
+   "platforms": {
+    "instagram": "Listicle reel, caption is one honest question about the score, repost line at the end",
+    "facebook": "Same reel",
+    "tiktok": "Same reel",
+    "youtube": "Muay Thai Skills Test: Can You Do 8 of 10? #shorts",
+    "threads": "Question: 'Quick self-test. Can you check a kick while moving backward, throw a teep without leaning, and keep your rear hand up while kicking? Which of the three do you still fail?'"
+   }
+  },
+  {
+   "id": "mistakes-before-sparring",
+   "title": "Mistakes before you train (item 1 is the hook)",
+   "status": "new",
+   "evidence": [
+    {
+     "id": "Dg7vCyCAVND",
+     "platform": "instagram",
+     "handle": "brezojr",
+     "name": "Brezo Jr",
+     "views": 65085,
+     "x": 12.6,
+     "url": "https://www.instagram.com/reel/Dg7vCyCAVND/",
+     "hook": "1. Eating a big meal 30 minutes before. Eat 2–3 hours before."
+    }
+   ],
+   "pattern": "A numbered 'mistakes before X' list that opens straight on item 1 with the fix in the same line, so the hook is already useful and the viewer waits for item 2.",
+   "why": "Likely why: no setup, the first line is the value, and it implies there are more mistakes you might be making. One outlier: Brezo Jr, 65k views, 12.6x his 5.2k median, 13 comments, so it spread by saves and sends rather than talk. Single creator, so treat as a test, not proof. It also fits the adjacent lifestyle lane (nutrition, recovery, routine for people who train).",
+   "version": {
+    "format": "listicle factory reel, 5 items, 20-25 s",
+    "hook": "5 MISTAKES BEFORE SPARRING THAT COST YOU ROUND TWO",
+    "beats": [
+     "Each item is 'the mistake, then the fix' in one line, said as fact",
+     "Use only things Matteo has lived or a named source can back: warming up cold, skipping the mouthguard check, arriving rushed, not telling your partner the pace",
+     "Item 3 is a short personal one in his voice, only if he confirms it happened",
+     "Last item is the one most people laugh at because they do it",
+     "Close: repost this so your sparring partner sees it"
+    ],
+    "needs": "Matteo's own real pre-sparring mistakes from Zurich, Rome, Koh Samui or Bangkok. Any number (hours, minutes, grams) needs a source or his say-so; I invented none."
+   },
+   "platforms": {
+    "instagram": "Listicle reel, caption opens on the costliest mistake, repost line at the end",
+    "facebook": "Same reel",
+    "tiktok": "Same reel",
+    "youtube": "5 Mistakes Before Sparring (Muay Thai & Boxing) #shorts",
+    "threads": "Tip: 'The worst thing you can do before sparring is arrive rushed and cold. Five minutes of easy rounds on the bag changes how the first round feels more than any warm-up drill.'"
+   }
+  },
+  {
+   "id": "send-it-to-your-partner",
+   "title": "Send it to the guy who does this",
+   "status": "new",
+   "evidence": [
+    {
+     "id": "Dg5J8cIsTPJ",
+     "platform": "instagram",
+     "handle": "brezojr",
+     "name": "Brezo Jr",
+     "views": 85513,
+     "x": 16.5,
+     "url": "https://www.instagram.com/reel/Dg5J8cIsTPJ/",
+     "hook": "Tag him in the comments🫡"
+    },
+    {
+     "id": "Dg4TAtCNIIJ",
+     "platform": "instagram",
+     "handle": "brezojr",
+     "name": "Brezo Jr",
+     "views": 65104,
+     "x": 12.6,
+     "url": "https://www.instagram.com/reel/Dg4TAtCNIIJ/",
+     "hook": "Write in comments 👇🏻"
+    }
+   ],
+   "pattern": "A relatable gym clip whose caption hands the viewer a specific person to send it to ('tag him', 'write in the comments'), so the comments and DMs do the distribution.",
+   "why": "Likely why: the prompt names an action that costs nothing and gives the viewer a reason to share. Two outliers from one creator: Brezo Jr, 85.5k views with 935 comments (16.5x) and 65.1k views with 527 comments (12.6x). His typical post gets a handful of comments, so these two clearly pulled talk. I have not watched either clip, so I do not know why the clip itself worked. Caution: this is engagement bait by the creator-voice rules on Threads. On Instagram, keep it a plain share line tied to a real gym behaviour, never 'tag three friends'.",
+   "version": {
+    "format": "talking head or voiceover b-roll, 15-20 s",
+    "hook": "SEND THIS TO THE GUY WHO NEVER DRILLS WITH A PARTNER",
+    "beats": [
+     "One recognisable gym type shown with a single concrete behaviour (the one who only wants to spar, the one who skips the warm-up)",
+     "One dry line that names the cost to him, no mocking",
+     "Caption: 'Send it to the guy in your gym who does this.'"
+    ],
+    "needs": "Matteo's own real gym observation, one concrete behaviour he has actually seen (the gym-inside-joke and calling-out-gym-types cards are close, so pick a different behaviour). Footage from his own gym folder, not Brezo's."
+   },
+   "platforms": {
+    "instagram": "Reel, caption ends on one plain share line, no 'tag 3 friends'",
+    "facebook": "Same reel",
+    "tiktok": "Same reel",
+    "youtube": "The Guy In Every Gym Who Never Drills #shorts",
+    "threads": "Question: 'What is the one thing the guy in your gym does every single session that nobody has told him about?'"
+   }
+  },
   {
    "id": "spot-it-in-a-minute",
    "title": "What I notice in the first minute of a gym",
@@ -1413,6 +1535,63 @@
   "Df7fTP7j2qB",
   "cw03xbkUROI",
   "S4wpkxjRD7g",
-  "DgX3jQdhlDp"
+  "DgX3jQdhlDp",
+  "Dgc3Lg3ocCF",
+  "DgaW-iEMbrO",
+  "Dgpz0fWN8XA",
+  "DgrQ-qDBkjD",
+  "DgpudnusL3u",
+  "Dg2cQokyLEJ",
+  "Dg34g68NZFd",
+  "DgXrMqsM4b5",
+  "DgpyBAaqpUe",
+  "DgxfL7gKW2c",
+  "DgxhqzEMqWs",
+  "DgVvXbbMDFC",
+  "Dgu9nE1TbCB",
+  "DgxPqoXK824",
+  "DgfhDZLsOXi",
+  "Dgthrh_tluQ",
+  "Dgu7Sh1sYhh",
+  "DgkpJU5sITl",
+  "Dgkccm1sKDh",
+  "Dgu8IP7TFYf",
+  "Dg1P4nuIo8H",
+  "Dg3O8wXA3hk",
+  "DgsnC48MLA3",
+  "Dgr36t6zdlI",
+  "Dg7yJyPI38P",
+  "Dgz_rHbI2Cn",
+  "Dg5lIx4xSgq",
+  "DgsWBQUTLoA",
+  "DguFzlSzJ9y",
+  "Dg5SesMhCw3",
+  "DgrgCCsTmoC",
+  "DemjVboD2Q4",
+  "Dga8pDTBmHA",
+  "Dg0I28lzuHF",
+  "Dg76lqvJiWa",
+  "Dg8BNkHoC66",
+  "Dgu_LEfq-Of",
+  "DgppEFZzRKJ",
+  "Dgp1pdNRz4B",
+  "Dgky4d1BW5c",
+  "DgKlyHTh47k",
+  "DgxkBVVhxAl",
+  "DgksCYSAzq1",
+  "Dg2tlpvBJoX",
+  "DgsabFzhQ93",
+  "DgnQ4h2h_fS",
+  "DgiHNFnhrY-",
+  "Dgsd00DtIuL",
+  "DgusqGezkfF",
+  "Dgp5C0hSqlv",
+  "DgnDCdxsP-u",
+  "Dg0Pq2thSGi",
+  "DXehQ8MjgoM",
+  "Dg2j_ZXqpCr",
+  "DgvGCuQNXdk",
+  "Dg5V2yBSGJt",
+  "Dg20blHM0Uj"
  ]
 }
