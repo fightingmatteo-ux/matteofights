@@ -1,12 +1,12 @@
 # What opens best: every hook test so far
 
-_Auto-written by tools/trials/trials.py after each verdict (12 tests). Placing: 100% = always first, 0% = always last. Talking points and new variants should lean on the top rows and keep testing the rest._
+_Auto-written by tools/trials/trials.py after each verdict (13 tests). Placing: 100% = always first, 0% = always last. Talking points and new variants should lean on the top rows and keep testing the rest._
 
 | Opening | Variants | Clear wins | Avg placing | Median past 3 s | Median avg watch |
 |---|---|---|---|---|---|
 | contrast | 10 | 4 | 57% | 60% | 12.65 s |
 | reframe | 4 | 1 | 56% | 56% | 9.4 s |
-| question | 12 | 3 | 54% | 63% | 9.1 s |
+| question | 16 | 4 | 53% | 65% | 11.4 s |
 | result | 6 | 2 | 50% | 58% | 11.649999999999999 s |
 | story | 6 | 1 | 33% | 59% | 12.0 s |
 | number | 2 | 0 | 25% | 52% | 11.95 s |
@@ -25,3 +25,4 @@ _Auto-written by tools/trials/trials.py after each verdict (12 tests). Placing: 
 - 2026-12-06 loma-ep1: J question (0.938) > K result (0.924) > M question (0.826) (too close)
 - 2026-12-13 start-here: C story (0.966) > A reframe (0.825) > B question (0.783)
 - 2026-12-13 least-violent: A reframe (0.824) > B question (0.4) > C story (0.078)
+- 2026-12-21 loma-recut: R question (0.963) > N question (0.824) > C question (0.679) > D question (0.41)

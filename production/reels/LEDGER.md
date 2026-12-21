@@ -205,6 +205,10 @@ Sort by follows per 1k views when looking for what grows the account.
 | 2026-12-13 | least-violent | A | 18418593115091618 | Fighters are some of the least violent people you'll ever meet. | talking head, reframe opening, full | own experience | trial | 1764 (0.67x) | ? | 2 | 4 | | **WINNER** | 56% past 3 s, 11.1 s watch, score 0.824 (auto verdict) |
 | 2026-12-13 | least-violent | B | 18027761435719520 | Ever told someone you train and watched them get weird about it? | talking head, question opening, full | own experience | trial | 0 (0.00x) | ? | 0 | 0 | | no | 100% past 3 s, 0.0 s watch, score 0.4 (auto verdict) |
 | 2026-12-13 | least-violent | C | 18463753624192046 | "Fight me instead." I was 12. | talking head, story opening, full | own experience | trial | 1 (0.00x) | ? | 0 | 0 | | no | 0% past 3 s, 2.6 s watch, score 0.078 (auto verdict) |
+| 2026-12-21 | loma-recut | R | 18142201144633780 | Why do good boxers look completely lost against Lomachenko? | talking head, question opening, full | own experience | trial | 14349 (5.48x) | ? | 63 | 230 | | **WINNER** | 67% past 3 s, 12.6 s watch, score 0.963 (auto verdict) |
+| 2026-12-21 | loma-recut | N | 17975083329197860 | Why do good boxers look completely lost against Lomachenko? | talking head, question opening, full | own experience | trial | 3083 (1.18x) | ? | 21 | 55 | | no | 66% past 3 s, 13.0 s watch, score 0.824 (auto verdict) |
+| 2026-12-21 | loma-recut | C | 18666701407027979 | Why do good boxers look completely lost against Lomachenko? | talking head, question opening, full | own experience | trial | 2527 (0.97x) | ? | 5 | 20 | | no | 66% past 3 s, 11.4 s watch, score 0.679 (auto verdict) |
+| 2026-12-21 | loma-recut | D | 18205156579384571 | Why do good boxers look completely lost against Lomachenko? | talking head, question opening, full | own experience | trial | 3 (0.00x) | ? | 0 | 0 | | no | 33% past 3 s, 11.4 s watch, score 0.41 (auto verdict) |
 
 ## Patterns so far
 - _Add a line whenever a test is decided. Keep it to what the numbers showed._
@@ -239,3 +243,4 @@ Sort by follows per 1k views when looking for what grows the account.
 - 2026-12-06 (auto, loma-ep1): question opening won (too close to call) over result, question.
 - 2026-12-13 (auto, start-here): story opening won over reframe, question.
 - 2026-12-13 (auto, least-violent): reframe opening won over question, story.
+- 2026-12-21 (auto, loma-recut): question opening won over question, question, question.

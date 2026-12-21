@@ -897,5 +897,95 @@
         "follows": null
       }
     ]
+  },
+  "loma-recut": {
+    "decided_at": "2026-12-21T06:17:11Z",
+    "winner": "2026-12-17-loma-recut-R",
+    "too_close": false,
+    "metrics_used": [
+      "hold",
+      "watch",
+      "reach",
+      "keep"
+    ],
+    "round": 1,
+    "variants": [
+      {
+        "id": "2026-12-17-loma-recut-R",
+        "variant": "R",
+        "hook": "Why do good boxers look completely lost against Lomachenko?",
+        "opening": "question",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18142201144633780",
+        "permalink": "https://www.instagram.com/reel/DhDuro6hUVU/",
+        "score": 0.963,
+        "views": 14349,
+        "reach": 13766,
+        "shares": 63,
+        "saves": 230,
+        "avg_watch_s": 12.6,
+        "skip_rate": 33.3,
+        "follows": null
+      },
+      {
+        "id": "2026-12-17-loma-recut-N",
+        "variant": "N",
+        "hook": "Why do good boxers look completely lost against Lomachenko?",
+        "opening": "question",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "17975083329197860",
+        "permalink": "https://www.instagram.com/reel/DhEGIREtAl-/",
+        "score": 0.824,
+        "views": 3083,
+        "reach": 2863,
+        "shares": 21,
+        "saves": 55,
+        "avg_watch_s": 13.0,
+        "skip_rate": 33.6,
+        "follows": null
+      },
+      {
+        "id": "2026-12-17-loma-recut-C",
+        "variant": "C",
+        "hook": "Why do good boxers look completely lost against Lomachenko?",
+        "opening": "question",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18666701407027979",
+        "permalink": "https://www.instagram.com/reel/DhJkVPfBlof/",
+        "score": 0.679,
+        "views": 2527,
+        "reach": 2282,
+        "shares": 5,
+        "saves": 20,
+        "avg_watch_s": 11.4,
+        "skip_rate": 34.1,
+        "follows": null
+      },
+      {
+        "id": "2026-12-17-loma-recut-D",
+        "variant": "D",
+        "hook": "Why do good boxers look completely lost against Lomachenko?",
+        "opening": "question",
+        "length": "full",
+        "edit": null,
+        "parent": null,
+        "media_id": "18205156579384571",
+        "permalink": "https://www.instagram.com/reel/DhJI4v-OfTF/",
+        "score": 0.41,
+        "views": 3,
+        "reach": 3,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_s": 11.4,
+        "skip_rate": 66.7,
+        "follows": null
+      }
+    ]
   }
 }
