@@ -92,7 +92,7 @@ def test_metric_units_and_dashes_are_refused(batch):
 
 def test_reading_page_holds_only_the_words_he_says(batch):
     s = rd.sheet(batch)
-    assert "You run every morning and still gas in round two." in s
+    assert "Your morning run won't save you in round two." in s
     assert "#boxing" not in s and "5.83x" not in s
 
 
@@ -117,7 +117,7 @@ def test_plans_are_written_once_and_a_rerun_passes_lint(batch, tmp_path, monkeyp
 def test_one_talking_point_per_read(batch):
     tps = rd.talking_points(batch)
     assert [t["title"] for t in tps][:2] == ["READ: cardio-a", "READ: cardio-b"]
-    assert tps[0]["hooks"] == ["You run every morning and still gas in round two."]
+    assert tps[0]["hooks"] == ["Your morning run won't save you in round two."]
 
 
 def test_results_rank_reads_and_topics_by_what_was_kept():

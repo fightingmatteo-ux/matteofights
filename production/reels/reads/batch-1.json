@@ -400,12 +400,12 @@
       "opening": "contrast",
       "text": "KEEP RUNNING, ADD THIS",
       "lines": [
-        "You run every morning and still gas in round two.",
-        "Running builds the engine. A fight is bursts on top of it.",
-        "So train the bursts. Twenty minutes.",
-        "Day one. Day two. Day three.",
-        "Comment PLAN and I'll send you the round two cardio plan.",
-        "Here's why."
+        "Your morning run won't save you in round two.",
+        "It builds the engine. But a fight is bursts on top of it.",
+        "So train the bursts.",
+        "Save this. Day one. Day two. Day three.",
+        "Follow and comment PLAN for the round two cardio plan.",
+        "Until then,"
       ],
       "why": "8 WAYS TO GET FIGHT FIT WITHOUT RUNNING EVERY MORNING: 5.83x views, 149 saves, the best listicle in the ledger.",
       "caption": "Running every morning and still gassing in round two?\n\nKeep the running. Boxing runs mostly on your aerobic engine, and that's what running builds.\n\nBut a round is short hard bursts on top of that engine, and a steady jog never trains those.\n\n→ Day 1: rounds\n→ Day 2: bursts\n→ Day 3: easy base\n\nComment PLAN and I'll send you the round two cardio plan.\n\n#boxing #fightcardio #boxingtraining #muaythai",
@@ -433,12 +433,12 @@
       "opening": "question",
       "text": "FIT ISN'T FIGHT FIT",
       "lines": [
-        "Why do fit people gas out in sparring?",
-        "One reason: running is one pace, and a round never is.",
-        "Three days, twenty minutes, no equipment.",
-        "Day one. Day two. Day three.",
-        "Comment PLAN and I'll send you the round two cardio plan.",
-        "Think about it."
+        "Why do gym-fit people die in one round of sparring?",
+        "One reason: their cardio is one pace, and a round never is.",
+        "Train the changes.",
+        "Save this. Day one. Day two. Day three.",
+        "Follow and comment PLAN for the round two cardio plan.",
+        "So tell me,"
       ],
       "why": "Same topic as cardio-a with a question opening: questions and contrasts are the two openings that win here (production/trials/learnings.md).",
       "caption": "Fit and fight fit are not the same thing.\n\nA round changes pace every few seconds. If all your cardio is one steady pace, the changes are what wear you out.\n\nThree short sessions a week, and you still keep your easy runs.\n\nSave it, and send it to the runner in your gym.\n\nWant every session written out? Comment PLAN for the round two cardio plan.\n\n#sparring #boxing #conditioning #mma #fightcardio",
@@ -459,14 +459,14 @@
       "id": "power-a",
       "plan": "no-gym-power",
       "opening": "reframe",
-      "text": "IT STARTS AT THE FLOOR",
+      "text": "TRAIN THIS INSTEAD",
       "lines": [
-        "Most of a good boxer's punch isn't the arm.",
-        "It starts at the back foot and turns through the hips.",
-        "Three days to train that, no gym.",
-        "Day one. Day two. Day three.",
-        "Comment PLAN and I'll send you the no gym power plan.",
-        "Here's why."
+        "Nobody ever got knocked out by a bench press.",
+        "A hard punch starts at your back foot and turns through the hips.",
+        "So train that at home.",
+        "Save this. Day one. Day two. Day three.",
+        "Follow and comment PLAN for the no gym power plan.",
+        "Because"
       ],
       "why": "The 23 and 27 Aug plan reels were both punching power: 8.1k and 10.2k views, 389 and 346 saves, 162 and 71 comments.",
       "caption": "In experienced boxers, the arm is the smallest part of the punch. Legs and hips do most of the work.\n\nBeginners do it the other way round, which is why their punches feel weak.\n\n3 days, no equipment:\n→ Legs\n→ Push\n→ Hips, and putting them into the punch\n\nComment PLAN and I'll send you the no gym power plan.\n\n#boxing #punchingpower #boxingworkout #boxingtraining",
@@ -477,59 +477,64 @@
           "strength": "one old study, known only through secondary citations"
         },
         {
-          "claim": "Lower-body power goes with harder punches",
-          "source": "Loturco et al. 2016, JSCR (15 elite boxers, r about 0.67 to 0.85); Dunn et al. 2022, Eur J Sport Sci (lower-body fatigue lowered punch force in 28 boxers)",
-          "strength": "correlational plus one fatigue experiment"
-        },
-        {
           "claim": "Not claimed: that jumps alone make punches harder. Trials are mixed (plyometrics improved leg power but not jab or cross force in junior boxers), so the plan pairs them with punch technique",
           "source": "A comparison of plyometric and jump rope training in junior amateur boxers, 2022 (PubMed 35685089)",
           "strength": "small trials, mixed"
+        },
+        {
+          "claim": "Lower-body strength goes with punch force; upper-body strength and power did not",
+          "source": "Dunn et al. 2022, JSCR 36(4):1019-1025 (28 highly trained male amateur boxers; abstract read 2026-12-22, PMID 32218063). Against it: Loturco et al. 2016, JSCR 30(1):109-116 (PMID 26110348) tested bench press too and reports r 0.67 to 0.85 across its strength and power variables",
+          "strength": "correlational, two studies that disagree on the upper body; the reel never says arms don't matter"
+        },
+        {
+          "claim": "'Nobody ever got knocked out by a bench press' is a joke, not a finding",
+          "source": "wording",
+          "strength": "opinion"
         }
       ]
     },
     {
       "id": "power-b",
       "plan": "no-gym-power",
-      "opening": "curiosity",
-      "text": "NOT AN ARM THING",
+      "opening": "identity",
+      "text": "WAKE YOUR HIPS UP",
       "lines": [
-        "The hardest hitter in your gym usually doesn't have the biggest arms.",
-        "He gets his legs and hips into every shot.",
-        "You can train both at home.",
-        "Day one. Day two. Day three.",
-        "Comment PLAN and I'll send you the no gym power plan.",
-        "Here's why."
+        "You punch like someone who only trains arms.",
+        "The hardest hitters get their legs and hips into it.",
+        "You can train that at home.",
+        "Save this. Day one. Day two. Day three.",
+        "Follow and comment PLAN for the no gym power plan.",
+        "Because right now,"
       ],
-      "why": "Same topic as power-a with a curiosity opening about someone the viewer can picture.",
-      "caption": "Every gym has one, and he's rarely the guy with the biggest arms.\n\nIn elite boxers, upper-body strength barely tracks punch impact. Leg power does.\n\nBuilding the legs is half of it. Putting them into the shot is the other half.\n\nThe no gym power plan is 3 sessions a week. Comment PLAN and it lands in your DMs.\n\n#boxingtips #boxing #knockoutpower #muaythai #homeworkout",
+      "why": "Same topic as power-a with a call-out opening, a new angle to test against the bench press line.",
+      "caption": "Big arms look good on the bag. They're not where the power comes from.\n\nIn a study of 28 trained boxers, leg strength went with harder punches. Upper-body strength didn't.\n\nBuilding the legs is half of it. Putting them into the shot is the other half.\n\nThe no gym power plan is 3 sessions a week. Comment PLAN and it lands in your DMs.\n\n#boxingtips #boxing #knockoutpower #muaythai #homeworkout",
       "evidence": [
         {
-          "claim": "Upper-body maximal strength is not associated with punch impact; lower-body strength and explosive power are",
-          "source": "Loturco et al. 2016, JSCR, and a review of boxing research citing it",
-          "strength": "correlational, elite amateurs"
+          "claim": "Lower-body strength goes with punch force; upper-body strength and power did not",
+          "source": "Dunn et al. 2022, JSCR 36(4):1019-1025 (28 highly trained male amateur boxers; abstract read 2026-12-22, PMID 32218063). Against it: Loturco et al. 2016, JSCR 30(1):109-116 (PMID 26110348) tested bench press too and reports r 0.67 to 0.85 across its strength and power variables",
+          "strength": "correlational, two studies that disagree on the upper body; the reel never says arms don't matter"
         },
         {
-          "claim": "'Usually': said as a tendency, not a rule",
+          "claim": "'You punch like someone who only trains arms' is a call-out, not a finding",
           "source": "wording",
-          "strength": "hedged"
+          "strength": "opinion"
         }
       ]
     },
     {
       "id": "feet-a",
       "plan": "harder-to-hit",
-      "opening": "question",
-      "text": "DON'T ADMIRE IT",
+      "opening": "reframe",
+      "text": "THROW AND LEAVE",
       "lines": [
-        "Why do you get hit right after you punch?",
-        "Usually because you stay right where you threw it.",
-        "Three days to fix that.",
-        "Day one. Day two. Day three.",
-        "Comment PLAN and I'll send you the harder to hit plan.",
-        "Here's why."
+        "You're not slow. You're just admiring your own punches.",
+        "You throw, you stand there looking, and you get hit.",
+        "So throw, then move.",
+        "Save this. Day one. Day two. Day three.",
+        "Follow and comment PLAN for the harder to hit plan.",
+        "Because"
       ],
-      "why": "6 FOOTWORK DRILLS THAT MAKE YOU HARDER TO HIT: 34 saves. 6 WAYS TO STOP WALKING ONTO PUNCHES: 20 saves, 19 shares. Lomachenko footwork plan reel: 43 saves, 41 comments.",
+      "why": "6 FOOTWORK DRILLS THAT MAKE YOU HARDER TO HIT: 34 saves. 6 WAYS TO STOP WALKING ONTO PUNCHES: 20 saves, 19 shares. Lomachenko footwork plan reel: 43 saves, 41 comments. Hook reworked 2026-12-22: Matteo asked for more polarizing hooks.",
       "caption": "Getting hit right after you throw? Watch your feet next time.\n\nMost people plant, punch, and stay there to see if it landed.\n\nThree footwork sessions a week:\n→ In and out\n→ Angles\n→ Legs that last\n\nComment PLAN and I'll send you the harder to hit plan.\n\n#footwork #boxing #boxingdrills #sparring",
       "evidence": [
         {
@@ -547,18 +552,18 @@
     {
       "id": "guard-a",
       "plan": "guard-that-lasts",
-      "opening": "reframe",
-      "text": "TRAIN IT TIRED",
+      "opening": "contrast",
+      "text": "YOUR COACH WON'T AGREE",
       "lines": [
-        "Your guard looks great until round three.",
-        "Tired is when the habit breaks.",
-        "So practise holding it up while you're tired.",
-        "Day one. Day two. Day three.",
-        "Comment PLAN and I'll send you the guard plan.",
-        "Here's why."
+        "Hands up is the most useless advice in boxing.",
+        "Everyone knows it. Then round three comes and the guard drops.",
+        "So practise holding it up tired.",
+        "Save this. Day one. Day two. Day three.",
+        "Follow and comment PLAN for the guard plan.",
+        "That's why"
       ],
       "why": "7 WAYS TO KEEP YOUR HANDS UP WHEN YOU'RE EXHAUSTED: 1.66x views.",
-      "caption": "Everyone's guard looks good in round one.\n\nBy round three your coach is yelling hands up. Tired is exactly when the habit breaks, so practise holding it up while you're tired, and build the shoulders that hold it.\n\nAll you need is two small water bottles.\n\nComment PLAN and I'll send you the guard plan, 3 days a week.\n\n#boxing #sparring #boxingtraining #boxingtips",
+      "caption": "\"Hands up\" doesn't teach you anything. You already know.\n\nBy round three your guard drops anyway. Tired is exactly when the habit breaks, so practise holding it up while you're tired, and build the shoulders that hold it.\n\nAll you need is two small water bottles.\n\nComment PLAN and I'll send you the guard plan, 3 days a week.\n\n#boxing #sparring #boxingtraining #boxingtips",
       "evidence": [
         {
           "claim": "Guards drop more as a bout goes on",
@@ -574,6 +579,11 @@
           "claim": "Light hand weights only, slow punches",
           "source": "coaching sources advise about 1 to 3 lb and warn heavier weights change technique and load the shoulder and elbow; no good trial either way",
           "strength": "advice, no trial"
+        },
+        {
+          "claim": "'Hands up is the most useless advice in boxing' is a stance",
+          "source": "wording",
+          "strength": "opinion"
         }
       ]
     }
