@@ -112,3 +112,12 @@ Topics and why:
 | Hands dropping when tired | A Guard That Lasts | guard-a (reframe) | hands up when exhausted: 1.66x views |
 
 Reading page: `python3 -P tools/planreel/reads.py sheet batch-1`. Workouts: `reads.py plans batch-1`.
+
+## Changed 2026-12-22 (Matteo: more polarizing hooks, a clean loop, "save this", a follow ask)
+
+- All six hooks rewritten in `batch-1.json`, which is the truth for the words (the tables above show the first version).
+- "Save this." is said right before the days, while the notes are on screen. "Follow and comment PLAN for the <plan>." is
+  one ask line. "Screenshot this" was left out: a screenshot isn't a number we can see, a save is.
+- The loop words are now the start of the hook's own sentence ("Because | nobody ever got knocked out by a bench press.").
+- Source fixed: "upper-body strength doesn't track punch force" is Dunn 2022, not Loturco 2016, which tested bench press
+  too and found strong correlations. The caption now says it as one study.
