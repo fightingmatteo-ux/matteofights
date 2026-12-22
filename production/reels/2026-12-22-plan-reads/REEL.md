@@ -4,7 +4,7 @@ One DJI clip (`E:\DCIM\DJI_001\DJI_20261222191623_0121_D.MP4`, Normal colour, tw
 Each read is ONE raw take that OPENS ON THE HOOK and ENDS ON ITS LOOP WORDS (he says them right before the hook; `prep_aroll.py`
 moves them to the end, the only cut). A build that left the loop word at the start was sent back. Three variants per read from that take, each with its own written hook,
 position (tl, tr, tc) and hook visual. The visuals are transparent 3D diagrams floating over the full-frame take
-(no split screen: he sent the first, split-screen build back on 2026-12-22). Nothing is queued or posted.
+(no split screen: he sent the first, split-screen build back on 2026-12-22). 
 
 | Step | Command |
 |---|---|
@@ -13,11 +13,22 @@ position (tl, tr, tc) and hook visual. The visuals are transparent 3D diagrams f
 | One variant's page | `python -P build.py <read> <A|B|C>`, then `npx hyperframes@0.8.147 snapshot --at ... --describe false` to look |
 | Render (free, public repo `clip-render`, workflow `reads.yml`) | copy this folder there without `prep_aroll.py`, `caption-*`, `REEL.md` and without `_how`/`source`/`prep` in reads.json; upload `assets/media/aroll_<read>.mp4` to a release; `gh workflow run reads.yml -f tag=<tag> -f jobs='["power-a:A",...]'` |
 
-State 2026-12-22: power-a and power-b rendered as overlays, loop words last (run 51087198282, release `reads-2`), six files in
-`media/2026-12-22-plan-reads/read-<read>-<V>-phone.mp4`, checked (cut sheets, captions against the audio, loop twice,
-eyes by hand). Waiting for Matteo's yes. cardio-a, cardio-b, feet-a, guard-a: takes picked
-(`media/plan-reads-2026-12-22/picks.json`), not built; they need their own 3D scenes in `assets/scenes.js` and a
-`reads.json` entry each.
+State 2026-12-22: power-a and power-b rendered (public repo run 51087198282, release `reads-2`), checked (cut sheets,
+subtitles against the audio, loop twice, eyes by hand) and QUEUED as one hook test, `read-no-gym-power`, approved by
+Matteo in chat 2026-12-22 ("Yeah run those but maybe spread em out over a couple days since we are doing hook variations"):
+
+| Day (New York) | 14:30 | 17:00 |
+|---|---|---|
+| 22 Dec | power-a A: TRAIN THIS INSTEAD, bench press figure | power-b A: WAKE YOUR HIPS UP, arm punches |
+| 23 Dec | power-a B: WHY LIFTERS PUNCH SOFT, barbell | power-b B: IT'S NOT YOUR ARMS, curls |
+| 24 Dec | power-a C: BIG CHEST, WEAK PUNCH, bench press on his head | power-b C: WHERE POWER REALLY STARTS, heavy bag |
+
+Queue ids `2026-12-22-read-power-<a|b>-<A|B|C>`, files of the same name + `-phone.mp4` on the media release and R2.
+Spreading one set over days goes against "never spread one reel's hooks over days" (CLAUDE.md); he chose it for this
+test, and `hold_if_hot` is on every item. The 24 h verdict comes after the last post, so variant A has had two more
+days than C: read the numbers at equal age before calling it.
+cardio-a, cardio-b, feet-a, guard-a: takes picked (`media/plan-reads-2026-12-22/picks.json` on the PC), not built;
+each needs a `reads.json` entry and its own 3D hook visuals in `assets/scenes.js`.
 
 Known: `tools/editor/gaze.py` needs `--up 0.10 --down 0.09` at this camera position, and `--check` still flags his
 blinks and the days line (chin down while he counts, eyes on the lens): look at the flagged seconds in the original.
