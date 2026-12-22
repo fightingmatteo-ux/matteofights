@@ -7205,10 +7205,14 @@
       "hook_visual": "bench",
       "hold_if_hot": true,
       "approved": true,
-      "status": "queued",
+      "status": "posted",
       "not_before": "2026-12-22T19:30:00Z",
       "slot_note": "hook-text test, one take per read, spread over three days: 2026-12-22 14:30 NY (Matteo 12-22: 'spread em out over a couple days since we are doing hook variations')",
-      "approved_note": "Matteo: yes in chat 2026-12-22 ('Yeah run those but maybe spread em out over a couple days since we are doing hook variations'), after seeing all six previews (recorded 2026-12-22T15:06Z)"
+      "approved_note": "Matteo: yes in chat 2026-12-22 ('Yeah run those but maybe spread em out over a couple days since we are doing hook variations'), after seeing all six previews (recorded 2026-12-22T15:06Z)",
+      "posting_since": "2026-12-22T19:31:26Z",
+      "media_id": "17922885885466951",
+      "permalink": "https://www.instagram.com/reel/DhQz15GoKXg/",
+      "posted_at": "2026-12-22T19:32:06Z"
     },
     {
       "id": "2026-12-22-read-power-a-B",
