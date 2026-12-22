@@ -1,0 +1,370 @@
+[
+ {
+  "text": "Nobody",
+  "line": 1,
+  "said": "nobody",
+  "scripted": true,
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "text": "ever",
+  "line": 1,
+  "said": "ever",
+  "scripted": true,
+  "start": 0.34,
+  "end": 0.72
+ },
+ {
+  "text": "got",
+  "line": 1,
+  "said": "got",
+  "scripted": true,
+  "start": 0.72,
+  "end": 0.96
+ },
+ {
+  "text": "knocked",
+  "line": 1,
+  "said": "knocked",
+  "scripted": true,
+  "start": 0.96,
+  "end": 1.22
+ },
+ {
+  "text": "out",
+  "line": 1,
+  "said": "out",
+  "scripted": true,
+  "start": 1.22,
+  "end": 1.5
+ },
+ {
+  "text": "by",
+  "line": 1,
+  "said": "by",
+  "scripted": true,
+  "start": 1.5,
+  "end": 1.66
+ },
+ {
+  "text": "a",
+  "line": 1,
+  "said": "a",
+  "scripted": true,
+  "start": 1.66,
+  "end": 1.9
+ },
+ {
+  "text": "bench",
+  "line": 1,
+  "said": "bench",
+  "scripted": true,
+  "start": 1.9,
+  "end": 2.12
+ },
+ {
+  "text": "press.",
+  "line": 1,
+  "said": "press",
+  "scripted": true,
+  "start": 2.12,
+  "end": 2.94
+ },
+ {
+  "text": "A",
+  "line": 2,
+  "said": "a",
+  "scripted": true,
+  "start": 2.94,
+  "end": 3.04
+ },
+ {
+  "text": "hard",
+  "line": 2,
+  "said": "hard",
+  "scripted": true,
+  "start": 3.04,
+  "end": 3.26
+ },
+ {
+  "text": "punch",
+  "line": 2,
+  "said": "punch",
+  "scripted": true,
+  "start": 3.26,
+  "end": 3.64
+ },
+ {
+  "text": "starts",
+  "line": 2,
+  "said": "starts",
+  "scripted": true,
+  "start": 3.64,
+  "end": 4.08
+ },
+ {
+  "text": "at",
+  "line": 2,
+  "said": "at",
+  "scripted": true,
+  "start": 4.08,
+  "end": 4.22
+ },
+ {
+  "text": "your",
+  "line": 2,
+  "said": "your",
+  "scripted": true,
+  "start": 4.22,
+  "end": 4.36
+ },
+ {
+  "text": "back",
+  "line": 2,
+  "said": "back",
+  "scripted": true,
+  "start": 4.36,
+  "end": 4.62
+ },
+ {
+  "text": "foot",
+  "line": 2,
+  "said": "foot",
+  "scripted": true,
+  "start": 4.62,
+  "end": 4.92
+ },
+ {
+  "text": "and",
+  "line": 2,
+  "said": "and",
+  "scripted": true,
+  "start": 4.92,
+  "end": 5.18
+ },
+ {
+  "text": "turns",
+  "line": 2,
+  "said": "turns",
+  "scripted": true,
+  "start": 5.18,
+  "end": 5.52
+ },
+ {
+  "text": "through",
+  "line": 2,
+  "said": "through",
+  "scripted": true,
+  "start": 5.52,
+  "end": 5.74
+ },
+ {
+  "text": "the",
+  "line": 2,
+  "said": "the",
+  "scripted": true,
+  "start": 5.74,
+  "end": 5.92
+ },
+ {
+  "text": "hips.",
+  "line": 2,
+  "said": "hips",
+  "scripted": true,
+  "start": 5.92,
+  "end": 6.39
+ },
+ {
+  "text": "So",
+  "line": 3,
+  "said": "so",
+  "scripted": true,
+  "start": 6.39,
+  "end": 6.8
+ },
+ {
+  "text": "train",
+  "line": 3,
+  "said": "train",
+  "scripted": true,
+  "start": 6.8,
+  "end": 7.16
+ },
+ {
+  "text": "that",
+  "line": 3,
+  "said": "that",
+  "scripted": true,
+  "start": 7.16,
+  "end": 7.36
+ },
+ {
+  "text": "at",
+  "line": 3,
+  "said": "at",
+  "scripted": true,
+  "start": 7.36,
+  "end": 7.56
+ },
+ {
+  "text": "home.",
+  "line": 3,
+  "said": "home",
+  "scripted": true,
+  "start": 7.56,
+  "end": 7.78
+ },
+ {
+  "text": "Save",
+  "line": 4,
+  "said": "save",
+  "scripted": true,
+  "start": 7.78,
+  "end": 8.18
+ },
+ {
+  "text": "this.",
+  "line": 4,
+  "said": "this",
+  "scripted": true,
+  "start": 8.18,
+  "end": 8.5
+ },
+ {
+  "text": "Day",
+  "line": 4,
+  "said": "day",
+  "scripted": true,
+  "start": 8.5,
+  "end": 8.84
+ },
+ {
+  "text": "one.",
+  "line": 4,
+  "said": "one",
+  "scripted": true,
+  "start": 8.84,
+  "end": 9.1
+ },
+ {
+  "text": "Day",
+  "line": 4,
+  "said": "day",
+  "scripted": true,
+  "start": 9.1,
+  "end": 9.36
+ },
+ {
+  "text": "two.",
+  "line": 4,
+  "said": "two",
+  "scripted": true,
+  "start": 9.36,
+  "end": 9.6
+ },
+ {
+  "text": "Day",
+  "line": 4,
+  "said": "day",
+  "scripted": true,
+  "start": 9.6,
+  "end": 9.9
+ },
+ {
+  "text": "three.",
+  "line": 4,
+  "said": "three",
+  "scripted": true,
+  "start": 9.9,
+  "end": 10.54
+ },
+ {
+  "text": "Follow",
+  "line": 5,
+  "said": "follow",
+  "scripted": true,
+  "start": 10.54,
+  "end": 10.94
+ },
+ {
+  "text": "and",
+  "line": 5,
+  "said": "and",
+  "scripted": true,
+  "start": 10.94,
+  "end": 11.16
+ },
+ {
+  "text": "comment",
+  "line": 5,
+  "said": "comment",
+  "scripted": true,
+  "start": 11.16,
+  "end": 11.36
+ },
+ {
+  "text": "PLAN",
+  "line": 5,
+  "said": "plan",
+  "scripted": true,
+  "start": 11.36,
+  "end": 11.72
+ },
+ {
+  "text": "for",
+  "line": 5,
+  "said": "for",
+  "scripted": true,
+  "start": 11.72,
+  "end": 11.92
+ },
+ {
+  "text": "the",
+  "line": 5,
+  "said": "the",
+  "scripted": true,
+  "start": 11.92,
+  "end": 12.08
+ },
+ {
+  "text": "no",
+  "line": 5,
+  "said": "no",
+  "scripted": true,
+  "start": 12.08,
+  "end": 12.26
+ },
+ {
+  "text": "gym",
+  "line": 5,
+  "said": "gym",
+  "scripted": true,
+  "start": 12.26,
+  "end": 12.5
+ },
+ {
+  "text": "power",
+  "line": 5,
+  "said": "power",
+  "scripted": true,
+  "start": 12.5,
+  "end": 12.78
+ },
+ {
+  "text": "plan.",
+  "line": 5,
+  "said": "plan",
+  "scripted": true,
+  "start": 12.78,
+  "end": 13.3
+ },
+ {
+  "text": "Because",
+  "line": 6,
+  "said": "because",
+  "scripted": true,
+  "start": 13.3,
+  "end": 13.9
+ }
+]

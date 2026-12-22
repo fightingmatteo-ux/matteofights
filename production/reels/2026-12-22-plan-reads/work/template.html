@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>plan read __READ__ __VARIANT__</title>
+<script src="assets/lib/gsap.min.js"></script>
+<style>
+@font-face { font-family: "Geist"; src: url("assets/fonts/Geist-latin.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+body { margin: 0; background: #0b0b0d; }
+#root { position: relative; width: 100%; height: 100%; overflow: hidden; background: #0b0b0d; font-family: "Geist", sans-serif; }
+#aroll { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+/* the 3D layer: transparent, over the footage, cut out like a sticker so it reads on the wall and over hair */
+#gl { position: absolute; left: 0; top: 0; width: 1080px; height: __GLH__px; display: block; opacity: 0;
+      filter: drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(0 10px 16px rgba(0,0,0,0.35)); }
+#labels { position: absolute; left: 0; top: 0; width: 1080px; height: __GLH__px; }
+.notewrap { position: absolute; left: 0; top: 244px; width: 1080px; display: flex; justify-content: center; opacity: 0; }
+.note { display: block; border-radius: 22px; box-shadow: 0 14px 40px rgba(0,0,0,0.4); }
+.lab { position: absolute; left: 0; top: 0; opacity: 0; white-space: nowrap; font-weight: 800; font-size: 34px; line-height: 1;
+       letter-spacing: 0.5px; color: #fff; background: #e8112d; padding: 10px 15px 11px; border-radius: 9px; }
+.lab.big { font-size: 50px; padding: 14px 22px 16px; border-radius: 13px; }
+.dot { position: absolute; left: 0; top: 0; width: 16px; height: 16px; margin: -12px 0 0 -12px; border-radius: 50%; background: #e8112d;
+       border: 4px solid #fff; opacity: 0; }
+#hook { position: absolute; opacity: 0; font-weight: 900; text-transform: uppercase; letter-spacing: -1.5px; line-height: 1.02;
+        color: #0b0b0d; font-size: __HOOKSIZE__px; top: 258px; }
+#hook span { display: block; white-space: nowrap; }
+#hook em { font-style: normal; color: #e8112d; }
+#hook.tl { left: 50px; width: 700px; text-align: left; }
+#hook.tr { left: 330px; width: 700px; text-align: right; }
+#hook.tc { left: 30px; width: 1020px; text-align: center; }
+/* subtitles: his words, a few at a time, plain white type with a soft shadow; each word comes up to full white as he says it */
+#cap { position: absolute; left: 40px; width: 1000px; top: __CAPTOP__px; height: 110px; display: flex; align-items: center; justify-content: center; opacity: 0; }
+#cap-text { display: block; font-weight: 700; font-size: 60px; line-height: 1; letter-spacing: -0.4px; color: #fff; white-space: nowrap;
+            -webkit-text-stroke: 7px #0b0b0d; paint-order: stroke fill; text-shadow: 0 3px 10px rgba(0,0,0,0.45); }
+#cap-text span { display: inline-block; margin: 0 8px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-width="1080" data-height="1920" data-duration="__DUR__">
+  <video id="aroll" class="clip" src="assets/media/aroll___READ__.mp4" data-start="0" data-duration="__DUR__" data-track-index="0" muted playsinline></video>
+  <audio id="voice" src="assets/media/aroll___READ__.mp4" data-start="0" data-duration="__DUR__" data-track-index="5" data-volume="1"></audio>
+  <canvas id="gl" width="1080" height="__GLH__" data-layout-allow-overflow></canvas>
+  <div id="labels"></div>
+__NOTES__
+  <div id="hook" class="__HOOKPOS__">__HOOKHTML__</div>
+  <div id="cap"><span id="cap-text"></span></div>
+</div>
+<script>window.REEL = __DATA__;</script>
+<script type="module">
+import { createStage } from "./assets/scenes.js";
+const R = window.REEL, $ = (id) => document.getElementById(id);
+const gl = $("gl"), labels = $("labels"), hook = $("hook"), cap = $("cap"), capText = $("cap-text");
+const notes = [...document.querySelectorAll(".notewrap")];
+const stage = createStage(gl, 1080, R.glH);
+const pool = [];
+let shown = null;
+function label(i) {
+  while (pool.length <= i) {
+    const d = document.createElement("div"), l = document.createElement("div");
+    d.className = "dot"; l.className = "lab"; labels.append(d, l); pool.push({ d, l, text: "" });
+  }
+  return pool[i];
+}
+// Everything on screen is a pure function of the time: one call draws any frame. His take is never moved or covered.
+function apply(t) {
+  const w = R.windows.find((x) => t >= x.t0 && t < x.t1);
+  const scene = w && w.type === "scene", note = w && w.type === "note";
+  gl.style.opacity = scene ? 1 : 0;
+  notes.forEach((n, i) => (n.style.opacity = note && w.day === i ? 1 : 0));
+  const ls = scene ? stage.render(w.scene, w.opts, t - w.t0, w.marks) : [];
+  pool.forEach((p, i) => { if (i >= ls.length) { p.d.style.opacity = 0; p.l.style.opacity = 0; } });
+  ls.forEach((l, i) => {
+    const p = label(i);
+    if (p.text !== l.text) { p.l.textContent = l.text; p.text = l.text; }
+    p.l.className = l.big ? "lab big" : "lab";
+    const stamp = l.side === "sl" || l.side === "sr", pin = l.side === "l" || l.side === "r";
+    p.d.style.opacity = l.on && pin ? 1 : 0; p.l.style.opacity = l.on ? 1 : 0;
+    p.d.style.transform = `translate(${l.x.toFixed(1)}px, ${l.y.toFixed(1)}px)`;
+    const lw = p.l.offsetWidth, lh = p.l.offsetHeight;
+    let x = l.side === "r" ? l.x + 26 : l.side === "l" ? l.x - lw - 26 : l.x - lw / 2, y = pin ? l.y - lh / 2 : l.y - lh;
+    x = Math.max(24, Math.min(1080 - lw - 24, x)); y = Math.max(250, y);
+    if (stamp) { x = l.side === "sl" ? 50 : 1030 - lw; y = R.stampY; }
+    p.l.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
+  });
+  hook.style.opacity = !note ? 1 : 0;
+  const c = R.caps.find((x) => t >= x.t0 && t < x.t1);
+  cap.style.opacity = c ? 1 : 0;
+  if (c && shown !== c) {
+    capText.replaceChildren(...c.words.map(([text]) => Object.assign(document.createElement("span"), { textContent: text })));
+    shown = c;
+  }
+  if (c) [...capText.children].forEach((el, i) => (el.style.color = t >= c.words[i][1] ? "#ffffff" : "#b9b9c0"));
+}
+const clock = { _t: 0, get t() { return this._t; }, set t(x) { this._t = x; apply(x); } };
+const tl = gsap.timeline({ paused: true });
+tl.to(clock, { t: R.dur, duration: R.dur, ease: "none" }, 0);
+window.addEventListener("hf-seek", (e) => apply(e.detail.time));
+await document.fonts.ready;
+apply(0);
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

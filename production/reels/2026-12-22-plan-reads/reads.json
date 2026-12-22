@@ -1,0 +1,249 @@
+{
+ "batch": "batch-1",
+ "source": "E:/DCIM/DJI_001/DJI_20261222191623_0121_D.MP4",
+ "prep": "media/DJI_20261222191623_0121_D.edit",
+ "_how": "One raw take per read: `shot` is the read from the hook's first word to the last word, `loop` the loop words he says right before the hook (seconds on the original). The reel opens on the hook and ends on the loop words so the replay continues the sentence; that move is the only cut, the picture is never moved or split. Three variants per read from the same take, so the hook test needs no extra filming: each has its own written hook, its own position (pos: tl, tr, tc) and its own hook visual. The visuals are 3D diagrams with a transparent background floating over the footage (hook line and explanation line); the plan is a floating notes screenshot on the days line.",
+ "reads": [
+  {
+   "id": "power-a",
+   "plan": "no-gym-power",
+   "shot": [
+    7.4,
+    20.7
+   ],
+   "take": "round 1",
+   "variants": {
+    "A": {
+     "hook": {
+      "text": "TRAIN *THIS*|INSTEAD",
+      "pos": "tl"
+     },
+     "scenes": [
+      {
+       "line": 1,
+       "from_start": true,
+       "scene": "bench",
+       "opts": {
+        "label": "0 KNOCKOUTS",
+        "mark": "knocked"
+       }
+      },
+      {
+       "line": 2,
+       "scene": "chain",
+       "opts": {
+        "labels": [
+         [
+          "BACK FOOT",
+          "back",
+          "footR"
+         ],
+         [
+          "HIPS",
+          "hips",
+          "hipR"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    "B": {
+     "hook": {
+      "text": "WHY LIFTERS|PUNCH *SOFT*",
+      "pos": "tr"
+     },
+     "scenes": [
+      {
+       "line": 1,
+       "from_start": true,
+       "scene": "barbell",
+       "opts": {
+        "label": "KNOCKOUTS: 0",
+        "mark": "knocked"
+       }
+      },
+      {
+       "line": 2,
+       "scene": "chain",
+       "opts": {
+        "labels": [
+         [
+          "BACK FOOT",
+          "back",
+          "footR"
+         ],
+         [
+          "HIPS",
+          "hips",
+          "hipR"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    "C": {
+     "hook": {
+      "text": "BIG CHEST, *WEAK* PUNCH",
+      "pos": "tc"
+     },
+     "scenes": [
+      {
+       "line": 1,
+       "from_start": true,
+       "scene": "bench",
+       "opts": {
+        "cam": "head"
+       }
+      },
+      {
+       "line": 2,
+       "scene": "chain",
+       "opts": {
+        "labels": [
+         [
+          "BACK FOOT",
+          "back",
+          "footR"
+         ],
+         [
+          "HIPS",
+          "hips",
+          "hipR"
+         ]
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "loop": [
+    6.8,
+    7.4
+   ]
+  },
+  {
+   "id": "power-b",
+   "plan": "no-gym-power",
+   "shot": [
+    27.66,
+    41.36
+   ],
+   "take": "round 1, take 1",
+   "word_starts": {
+    "3": 27.66
+   },
+   "variants": {
+    "A": {
+     "hook": {
+      "text": "WAKE YOUR|*HIPS* UP",
+      "pos": "tl"
+     },
+     "scenes": [
+      {
+       "line": 1,
+       "from_start": true,
+       "scene": "arms",
+       "opts": {
+        "label": "ALL ARMS",
+        "mark": "only"
+       }
+      },
+      {
+       "line": 2,
+       "scene": "chain",
+       "opts": {
+        "labels": [
+         [
+          "LEGS",
+          "legs",
+          "kneeR"
+         ],
+         [
+          "HIPS",
+          "hips",
+          "hipR"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    "B": {
+     "hook": {
+      "text": "IT'S NOT|YOUR *ARMS*",
+      "pos": "tr"
+     },
+     "scenes": [
+      {
+       "line": 1,
+       "from_start": true,
+       "scene": "curl",
+       "opts": {
+        "label": "ONLY ARMS",
+        "mark": "only"
+       }
+      },
+      {
+       "line": 2,
+       "scene": "chain",
+       "opts": {
+        "labels": [
+         [
+          "LEGS",
+          "legs",
+          "kneeR"
+         ],
+         [
+          "HIPS",
+          "hips",
+          "hipR"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    "C": {
+     "hook": {
+      "text": "WHERE *POWER* REALLY STARTS",
+      "pos": "tc"
+     },
+     "scenes": [
+      {
+       "line": 1,
+       "from_start": true,
+       "scene": "arms",
+       "opts": {
+        "bag": true
+       }
+      },
+      {
+       "line": 2,
+       "scene": "chain",
+       "opts": {
+        "labels": [
+         [
+          "LEGS",
+          "legs",
+          "kneeR"
+         ],
+         [
+          "HIPS",
+          "hips",
+          "hipR"
+         ]
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "loop": [
+    26.52,
+    27.66
+   ]
+  }
+ ]
+}
