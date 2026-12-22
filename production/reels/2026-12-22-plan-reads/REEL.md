@@ -27,12 +27,14 @@ Queue ids `2026-12-22-read-power-<a|b>-<A|B|C>`, files of the same name + `-phon
 Spreading one set over days goes against "never spread one reel's hooks over days" (CLAUDE.md); he chose it for this
 test, and `hold_if_hot` is on every item. The 24 h verdict comes after the last post, so variant A has had two more
 days than C: read the numbers at equal age before calling it.
-cardio-a, cardio-b, feet-a, guard-a: BUILT the same day, three variants each (public repo runs 51096493876 and
-51100826139, release `reads-3`), files `media/2026-12-22-plan-reads/read-<read>-<V>-phone.mp4` on the PC, checked (cut
-sheets, subtitles against the audio, loop twice, eyes by hand in 4K). NOT queued, NOT on the media release: they wait
-for Matteo's yes. Captions `caption-<read>[-B|-C].txt` are written and all route to the right plan on the live matcher.
+cardio-a, cardio-b, feet-a, guard-a: built the same day, three variants each (public repo runs 51096493876 and
+51100826139, release `reads-3`), checked the same way, and QUEUED and approved after he saw them ("these can be the
+first ones", then "keep the cadence at around 3 to 5 trials a day ... optimized on USA post times"):
+cardio-a 14:30 and cardio-b 17:00 NY on 25, 26, 27 Dec (set `read-round-two-cardio`); feet-a 14:30 and guard-a 17:00 NY on
+28, 29, 30 Dec (sets `read-harder-to-hit`, `read-guard-that-lasts`); variant A, B, C by day. A listicle follows at 18:30 NY
+every day from 22 to 30 Dec (nine picked from the ledger for their hooks).
 Takes: cardio-a round 1 (the restart), cardio-b round 1 (he says "round one of sparring", not "one round"), feet-a
-round 1, guard-a round 2. cardio-a and cardio-b share the plan `round-two-cardio`, so they are one hook test.
+round 1, guard-a round 2. "Variations" to him = a different written hook and a different visual hook on screen.
 
 Known: `tools/editor/gaze.py` needs `--up 0.10 --down 0.09` at this camera position, and `--check` still flags his
 blinks and the days line (chin down while he counts, eyes on the lens): look at the flagged seconds in the original.
