@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22T00:44:30Z",
+  "updated": "2026-12-22T14:14:55Z",
   "platforms": {
     "instagram": {
-      "followers": 2179,
+      "followers": 2180,
       "last_post": "2026-12-20T00:01:55Z",
       "failed": [],
       "next_slot": null,
@@ -32,7 +32,7 @@
       "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-22T02:00:00Z",
+      "next_slot": "2026-12-22T15:00:00Z",
       "plan_per_day": 0,
       "plan_mix": "3 reels + 3 written posts",
       "posted_7d": 0,
@@ -78,7 +78,7 @@
     "2026-11-17-floyd-breakdown-D": {
       "instagram": {
         "views": 2063,
-        "likes": 46,
+        "likes": 45,
         "comments": 2,
         "shares": 8,
         "saves": 21,
@@ -207,21 +207,21 @@
     },
     "2026-11-20-loma-3open-H": {
       "instagram": {
-        "views": 15461,
-        "likes": 772,
+        "views": 15498,
+        "likes": 774,
         "comments": 3,
         "shares": 148,
-        "saves": 355,
+        "saves": 356,
         "url": "https://www.instagram.com/reel/DgYUoj6h9EP/"
       }
     },
     "2026-11-24-spotting-danger-A": {
       "instagram": {
-        "views": 6021,
+        "views": 6026,
         "likes": 65,
         "comments": 0,
         "shares": 6,
-        "saves": 28,
+        "saves": 29,
         "url": "https://www.instagram.com/reel/DgIiMBdgiNQ/"
       }
     },
@@ -317,8 +317,8 @@
     },
     "2026-12-17-loma-recut-C": {
       "instagram": {
-        "views": 2529,
-        "likes": 70,
+        "views": 2533,
+        "likes": 72,
         "comments": 0,
         "shares": 5,
         "saves": 20,
@@ -337,7 +337,7 @@
     },
     "2026-12-17-loma-recut-N": {
       "instagram": {
-        "views": 3095,
+        "views": 3096,
         "likes": 80,
         "comments": 2,
         "shares": 21,
@@ -347,11 +347,11 @@
     },
     "2026-12-17-loma-recut-R": {
       "instagram": {
-        "views": 14643,
-        "likes": 589,
+        "views": 14761,
+        "likes": 595,
         "comments": 18,
         "shares": 66,
-        "saves": 232,
+        "saves": 233,
         "url": "https://www.instagram.com/reel/DhDuro6hUVU/"
       }
     },
@@ -369,16 +369,6 @@
         "url": "https://www.facebook.com/reel/1167744109234554"
       }
     },
-    "lst-2026-11-10-faster-kicks": {
-      "instagram": {
-        "views": 2554,
-        "likes": 30,
-        "comments": 0,
-        "shares": 3,
-        "saves": 13,
-        "url": "https://www.instagram.com/reel/Df2GNO7CK-g/"
-      }
-    },
     "lst-2026-11-11-stays-after-class": {
       "instagram": {
         "views": 3403,
@@ -387,16 +377,6 @@
         "shares": 4,
         "saves": 3,
         "url": "https://www.instagram.com/reel/Df4rGHDjDUD/"
-      }
-    },
-    "lst-2026-11-16-body-without-counter": {
-      "instagram": {
-        "views": 3040,
-        "likes": 19,
-        "comments": 0,
-        "shares": 2,
-        "saves": 9,
-        "url": "https://www.instagram.com/reel/Df03Q78ki66/"
       }
     },
     "lst-2026-11-17-finish-round-stronger": {
@@ -471,7 +451,7 @@
     },
     "lst-2026-11-19-hate-sparring-you": {
       "instagram": {
-        "views": 8621,
+        "views": 8630,
         "likes": 53,
         "comments": 0,
         "shares": 1,
@@ -657,7 +637,7 @@
     },
     "lst-2026-11-23-scary-good-five-years": {
       "instagram": {
-        "views": 4943,
+        "views": 4944,
         "likes": 61,
         "comments": 0,
         "shares": 0,
@@ -1069,36 +1049,6 @@
       "who": null,
       "text": "Plan",
       "at": "2026-12-18T14:19:01+0000",
-      "on": "Why do good boxers look completely lost against Lomachenko?",
-      "url": "https://www.instagram.com/reel/DhDuro6hUVU/",
-      "answered": false
-    },
-    {
-      "platform": "instagram",
-      "id": "17959615239322975",
-      "who": null,
-      "text": "@matteofights thanks",
-      "at": "2026-12-18T05:49:00+0000",
-      "on": "Why do good boxers look completely lost against Lomachenko?",
-      "url": "https://www.instagram.com/reel/DhDuro6hUVU/",
-      "answered": false
-    },
-    {
-      "platform": "instagram",
-      "id": "18456900610121079",
-      "who": null,
-      "text": "Plan",
-      "at": "2026-12-18T05:47:30+0000",
-      "on": "Why do good boxers look completely lost against Lomachenko?",
-      "url": "https://www.instagram.com/reel/DhDuro6hUVU/",
-      "answered": false
-    },
-    {
-      "platform": "instagram",
-      "id": "17923384950541552",
-      "who": null,
-      "text": "Plan",
-      "at": "2026-12-18T04:09:11+0000",
       "on": "Why do good boxers look completely lost against Lomachenko?",
       "url": "https://www.instagram.com/reel/DhDuro6hUVU/",
       "answered": false
