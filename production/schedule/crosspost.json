@@ -27,7 +27,7 @@
         "19:00"
       ],
       "privacy_note": "Matteo: 'youtube approved' (2026-10-16). If YouTube still forces private, the audit isn't through yet.",
-      "last_slot": "2026-11-29T00:00:00Z"
+      "last_slot": "2026-12-23T00:00:00Z"
     },
     "threads": {
       "enabled": false,
@@ -2395,6 +2395,17 @@
         "at": "2026-11-29T00:06:06Z",
         "id": "ZnyVtdXXPUc",
         "url": "https://youtube.com/shorts/ZnyVtdXXPUc",
+        "privacy": "public"
+      }
+    },
+    "2026-12-22-read-power-a-A": {},
+    "2026-12-22-read-power-b-A": {},
+    "lst-2026-12-06-ruined-normal-workouts": {
+      "youtube": {
+        "status": "posted",
+        "at": "2026-12-23T00:06:19Z",
+        "id": "b3RSD3eA6wM",
+        "url": "https://youtube.com/shorts/b3RSD3eA6wM",
         "privacy": "public"
       }
     }
