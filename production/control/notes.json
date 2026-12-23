@@ -798,5 +798,9 @@
   {
     "id": "xp-1cbbbaa3",
     "text": "📤 YouTube Shorts: 6 SIGNS FIGHT TRAINING RUINED NORMAL WORKOUTS FOR YOU\nhttps://youtube.com/shorts/b3RSD3eA6wM"
+  },
+  {
+    "id": "hold-error-2026-12-22-read-power-a-B-0",
+    "text": "Hot-sibling check could not read the numbers for 2026-12-22-read-power-a-B (\"WHY LIFTERS PUNCH SOFT / Nobody ever got knocked out by a bench press.\"), so it posts as normal. 2026-12-22-read-power-a-A: HTTPError: HTTP Error 400: Bad Request | 2026-12-22-read-power-b-A: HTTPError: HTTP Error 400: Bad Request"
   }
 ]
