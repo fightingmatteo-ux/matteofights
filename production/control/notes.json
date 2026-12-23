@@ -1,17 +1,5 @@
 [
   {
-    "id": "health-job:2026-11-20-origin-pin-C-20261120T171912:stuck-2026112708",
-    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T171912 has had no result for over 2 h."
-  },
-  {
-    "id": "n-1127-week-missing",
-    "text": "Listicles stopped: the week 26 Nov - 3 Dec (28 reels, covers sent 23 Nov) isn't approved, so last night's 18:30 and 21:30 slots went out empty. One tap on Approve the week in the control center restarts it from the next slot."
-  },
-  {
-    "id": "xp-f98c946d",
-    "text": "📤 Threads: 6 THINGS TRAINING TEACHES YOU ABOUT HARD CONVERSATIONS\nhttps://www.threads.com/@matteofights/post/DgP9mdCqrDi"
-  },
-  {
     "id": "xp-eaadb341",
     "text": "📤 YouTube Shorts: 6 WAYS TO FIGHT SOMEONE WHO WON'T STOP KICKING\nhttps://youtube.com/shorts/TJAbefV5p20"
   },
@@ -802,5 +790,13 @@
   {
     "id": "hold-error-2026-12-22-read-power-a-B-0",
     "text": "Hot-sibling check could not read the numbers for 2026-12-22-read-power-a-B (\"WHY LIFTERS PUNCH SOFT / Nobody ever got knocked out by a bench press.\"), so it posts as normal. 2026-12-22-read-power-a-A: HTTPError: HTTP Error 400: Bad Request | 2026-12-22-read-power-b-A: HTTPError: HTTP Error 400: Bad Request"
+  },
+  {
+    "id": "health-queue:2026-12-22-read-power-a-B:missed-2026122323",
+    "text": "⏰ 2026-12-22-read-power-a-B was due 2026-12-23T19:30:00Z and still hasn't posted."
+  },
+  {
+    "id": "health-run:Post queue-2026122323",
+    "text": "⚠️ Workflow 'Post queue' failed: https://github.com/fightingmatteo-ux/matteofights/actions/runs/51458947793"
   }
 ]
