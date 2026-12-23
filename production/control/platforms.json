@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-22T23:14:43Z",
+  "updated": "2026-12-23T06:10:29Z",
   "platforms": {
     "instagram": {
-      "followers": 2182,
-      "last_post": "2026-12-22T22:02:01Z",
+      "followers": 2183,
+      "last_post": "2026-12-22T23:32:12Z",
       "failed": [],
-      "next_slot": "2026-12-22T23:30:00Z",
+      "next_slot": "2026-12-23T19:30:00Z",
       "plan_per_day": 3,
       "plan_mix": "3 trial reels",
-      "posted_7d": 6,
+      "posted_7d": 7,
       "token_expires": "2026-12-13",
-      "warn": "Login expires in -9 days"
+      "warn": "Login expires in -10 days"
     },
     "facebook": {
       "followers": 1291,
@@ -19,7 +19,7 @@
       "last_post": "2026-11-30T00:36:38Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-23T00:30:00Z",
+      "next_slot": "2026-12-24T00:30:00Z",
       "plan_per_day": 1,
       "plan_mix": "1 reel (best Instagram reel at 72 h)",
       "posted_7d": 0,
@@ -32,7 +32,7 @@
       "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-23T02:00:00Z",
+      "next_slot": "2026-12-23T15:00:00Z",
       "plan_per_day": 0,
       "plan_mix": "3 reels + 3 written posts",
       "posted_7d": 0,
@@ -40,18 +40,18 @@
       "warn": null
     },
     "youtube": {
-      "followers": null,
+      "followers": 49,
       "enabled": true,
-      "last_post": "2026-11-29T00:06:06Z",
+      "last_post": "2026-12-23T00:06:19Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-23T00:00:00Z",
+      "next_slot": "2026-12-23T17:30:00Z",
       "privacy": "public",
       "plan_per_day": 3,
       "plan_mix": "3 Shorts",
-      "posted_7d": 0,
+      "posted_7d": 1,
       "token_expires": null,
-      "warn": "YouTube numbers failed: GET https://www.googleapis.com/youtube/v3/channels -> 401: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The request u"
+      "warn": null
     }
   },
   "posts": {
@@ -187,8 +187,8 @@
     },
     "2026-11-20-loma-3open-H": {
       "instagram": {
-        "views": 15512,
-        "likes": 774,
+        "views": 15520,
+        "likes": 775,
         "comments": 3,
         "shares": 148,
         "saves": 356,
@@ -327,8 +327,8 @@
     },
     "2026-12-17-loma-recut-R": {
       "instagram": {
-        "views": 14796,
-        "likes": 595,
+        "views": 14814,
+        "likes": 596,
         "comments": 18,
         "shares": 66,
         "saves": 233,
@@ -337,21 +337,21 @@
     },
     "2026-12-22-read-power-a-A": {
       "instagram": {
-        "views": 1361,
-        "likes": 18,
+        "views": 1688,
+        "likes": 21,
         "comments": 2,
-        "shares": 0,
-        "saves": 20,
+        "shares": 8,
+        "saves": 25,
         "url": "https://www.instagram.com/reel/DhQz15GoKXg/"
       }
     },
     "2026-12-22-read-power-b-A": {
       "instagram": {
-        "views": 501,
-        "likes": 10,
+        "views": 1770,
+        "likes": 35,
         "comments": 0,
-        "shares": 0,
-        "saves": 13,
+        "shares": 8,
+        "saves": 32,
         "url": "https://www.instagram.com/reel/DhRE_o1O3n4/"
       }
     },
@@ -377,26 +377,6 @@
         "shares": 4,
         "saves": 3,
         "url": "https://www.instagram.com/reel/Df4rGHDjDUD/"
-      }
-    },
-    "lst-2026-11-17-finish-round-stronger": {
-      "instagram": {
-        "views": 2730,
-        "likes": 30,
-        "comments": 0,
-        "shares": 0,
-        "saves": 3,
-        "url": "https://www.instagram.com/reel/Df3cBtRD4Mj/"
-      }
-    },
-    "lst-2026-11-17-steal-from-loma": {
-      "instagram": {
-        "views": 2427,
-        "likes": 38,
-        "comments": 2,
-        "shares": 20,
-        "saves": 33,
-        "url": "https://www.instagram.com/reel/Df3HbFRjh9E/"
       }
     },
     "lst-2026-11-18-calm-when-panic": {
@@ -441,7 +421,7 @@
     },
     "lst-2026-11-19-hate-sparring-you": {
       "instagram": {
-        "views": 8653,
+        "views": 8666,
         "likes": 53,
         "comments": 0,
         "shares": 1,
@@ -733,6 +713,22 @@
         "url": "https://www.instagram.com/reel/DgNRXz0j9E4/"
       }
     },
+    "lst-2026-12-06-ruined-normal-workouts": {
+      "instagram": {
+        "views": 2332,
+        "likes": 13,
+        "comments": 2,
+        "shares": 1,
+        "saves": 2,
+        "url": "https://www.instagram.com/reel/DhRPVEDBmZ_/"
+      },
+      "youtube": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "url": "https://youtube.com/shorts/b3RSD3eA6wM"
+      }
+    },
     "lst-2026-10-15-built-for-fight-night": {
       "facebook": {
         "views": null,
@@ -1003,6 +999,16 @@
     }
   },
   "inbox": [
+    {
+      "platform": "instagram",
+      "id": "18109104284641481",
+      "who": null,
+      "text": "Protocol",
+      "at": "2026-12-23T02:33:44+0000",
+      "on": "6 SIGNS FIGHT TRAINING RUINED NORMAL WORKOUTS FOR YOU",
+      "url": "https://www.instagram.com/reel/DhRPVEDBmZ_/",
+      "answered": false
+    },
     {
       "platform": "instagram",
       "id": "18022016660992666",
