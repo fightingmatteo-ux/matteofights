@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-23T13:58:03Z",
+  "updated": "2026-12-23T23:08:09Z",
   "platforms": {
     "instagram": {
-      "followers": 2182,
+      "followers": null,
       "last_post": "2026-12-22T23:32:12Z",
       "failed": [],
       "next_slot": "2026-12-23T19:30:00Z",
@@ -32,7 +32,7 @@
       "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-23T15:00:00Z",
+      "next_slot": "2026-12-24T02:00:00Z",
       "plan_per_day": 0,
       "plan_mix": "3 reels + 3 written posts",
       "posted_7d": 0,
@@ -45,7 +45,7 @@
       "last_post": "2026-12-23T00:06:19Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-23T17:30:00Z",
+      "next_slot": "2026-12-24T00:00:00Z",
       "privacy": "public",
       "plan_per_day": 3,
       "plan_mix": "3 Shorts",
@@ -57,41 +57,41 @@
   "posts": {
     "2026-11-17-floyd-breakdown-B": {
       "instagram": {
-        "views": 1337,
-        "likes": 51,
-        "comments": 2,
-        "shares": 5,
-        "saves": 10,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgaykMlCGRw/"
       }
     },
     "2026-11-17-floyd-breakdown-C": {
       "instagram": {
-        "views": 251,
-        "likes": 6,
-        "comments": 0,
-        "shares": 0,
-        "saves": 2,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Dga5aYHTaSA/"
       }
     },
     "2026-11-17-floyd-breakdown-D": {
       "instagram": {
-        "views": 2063,
-        "likes": 45,
-        "comments": 2,
-        "shares": 8,
-        "saves": 21,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Dga1-erhxG-/"
       }
     },
     "2026-11-17-gane-breakdown-A": {
       "instagram": {
-        "views": 275,
-        "likes": 3,
-        "comments": 0,
-        "shares": 0,
-        "saves": 1,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgdeM1VBN1v/"
       }
     },
@@ -107,261 +107,241 @@
     },
     "2026-11-17-gane-breakdown-C": {
       "instagram": {
-        "views": 312,
-        "likes": 4,
-        "comments": 0,
-        "shares": 0,
-        "saves": 1,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgdazP8Pjeg/"
       }
     },
     "2026-11-17-inoue-breakdown-A": {
       "instagram": {
-        "views": 49,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Dgf_rBDB2bm/"
       }
     },
     "2026-11-17-inoue-breakdown-B": {
       "instagram": {
-        "views": 304,
-        "likes": 7,
-        "comments": 0,
-        "shares": 1,
-        "saves": 1,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DggDCPKBWMP/"
       }
     },
     "2026-11-17-inoue-breakdown-C": {
       "instagram": {
-        "views": 1821,
-        "likes": 61,
-        "comments": 0,
-        "shares": 5,
-        "saves": 19,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Dgf8IhLAwMl/"
-      }
-    },
-    "2026-11-17-saenchai-ep1-B": {
-      "instagram": {
-        "views": 306,
-        "likes": 10,
-        "comments": 0,
-        "shares": 0,
-        "saves": 1,
-        "url": "https://www.instagram.com/reel/Df440n0knsX/"
-      }
-    },
-    "2026-11-17-saenchai-ep1-C": {
-      "instagram": {
-        "views": 121,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "url": "https://www.instagram.com/reel/Df5Xn5vlTJR/"
       }
     },
     "2026-11-20-loma-3open-F": {
       "instagram": {
-        "views": 2224,
-        "likes": 76,
-        "comments": 2,
-        "shares": 1,
-        "saves": 22,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgYNwtPBI0D/"
       }
     },
     "2026-11-20-loma-3open-G": {
       "instagram": {
-        "views": 2213,
-        "likes": 56,
-        "comments": 1,
-        "shares": 1,
-        "saves": 23,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgYROcwuLpg/"
       }
     },
     "2026-11-20-loma-3open-H": {
       "instagram": {
-        "views": 15523,
-        "likes": 775,
-        "comments": 3,
-        "shares": 148,
-        "saves": 356,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgYUoj6h9EP/"
       }
     },
     "2026-11-24-spotting-danger-A": {
       "instagram": {
-        "views": 6026,
-        "likes": 65,
-        "comments": 0,
-        "shares": 6,
-        "saves": 29,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgIiMBdgiNQ/"
       }
     },
     "2026-12-05-loma-ep1-J": {
       "instagram": {
-        "views": 2021,
-        "likes": 46,
-        "comments": 1,
-        "shares": 5,
-        "saves": 19,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DglFuu8hHzw/"
       }
     },
     "2026-12-05-loma-ep1-K": {
       "instagram": {
-        "views": 1959,
-        "likes": 60,
-        "comments": 0,
-        "shares": 2,
-        "saves": 18,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DglHyq6gMCc/"
       }
     },
     "2026-12-05-loma-ep1-M": {
       "instagram": {
-        "views": 2158,
-        "likes": 30,
-        "comments": 1,
-        "shares": 0,
-        "saves": 6,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DglJx6CBAuZ/"
       }
     },
     "2026-12-10-start-here-A": {
       "instagram": {
-        "views": 1654,
-        "likes": 28,
-        "comments": 0,
-        "shares": 1,
-        "saves": 5,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Dg0fKuugVPQ/"
       }
     },
     "2026-12-10-start-here-B": {
       "instagram": {
-        "views": 1725,
-        "likes": 39,
-        "comments": 0,
-        "shares": 1,
-        "saves": 3,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Dg0HB4BsCd_/"
       }
     },
     "2026-12-10-start-here-C": {
       "instagram": {
-        "views": 1710,
-        "likes": 25,
-        "comments": 0,
-        "shares": 1,
-        "saves": 4,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Dg0pZeKCayB/"
       }
     },
     "2026-12-11-least-violent-A": {
       "instagram": {
-        "views": 1769,
-        "likes": 45,
-        "comments": 0,
-        "shares": 2,
-        "saves": 4,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Dg2r1SzTqA-/"
       }
     },
     "2026-12-11-least-violent-B": {
       "instagram": {
-        "views": 3,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Dg3EPaZh3Dj/"
       }
     },
     "2026-12-11-least-violent-C": {
       "instagram": {
-        "views": 1,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Dg3OM9vBzH6/"
       }
     },
     "2026-12-17-loma-recut-C": {
       "instagram": {
-        "views": 2535,
-        "likes": 72,
-        "comments": 0,
-        "shares": 5,
-        "saves": 20,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DhJkVPfBlof/"
       }
     },
     "2026-12-17-loma-recut-D": {
       "instagram": {
-        "views": 4,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DhJI4v-OfTF/"
       }
     },
     "2026-12-17-loma-recut-N": {
       "instagram": {
-        "views": 3098,
-        "likes": 80,
-        "comments": 2,
-        "shares": 21,
-        "saves": 55,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DhEGIREtAl-/"
       }
     },
     "2026-12-17-loma-recut-R": {
       "instagram": {
-        "views": 14836,
-        "likes": 596,
-        "comments": 18,
-        "shares": 66,
-        "saves": 234,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DhDuro6hUVU/"
       }
     },
     "2026-12-22-read-power-a-A": {
       "instagram": {
-        "views": 1724,
-        "likes": 22,
-        "comments": 2,
-        "shares": 8,
-        "saves": 26,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DhQz15GoKXg/"
       }
     },
     "2026-12-22-read-power-b-A": {
       "instagram": {
-        "views": 1799,
-        "likes": 35,
-        "comments": 0,
-        "shares": 8,
-        "saves": 32,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DhRE_o1O3n4/"
       }
     },
     "lst-2026-11-09-train-for-fun": {
       "instagram": {
-        "views": 3965,
-        "likes": 32,
-        "comments": 0,
-        "shares": 2,
-        "saves": 4,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Df7PyXgjM7m/"
       },
       "facebook": {
@@ -369,63 +349,43 @@
         "url": "https://www.facebook.com/reel/1167744109234554"
       }
     },
-    "lst-2026-11-11-stays-after-class": {
-      "instagram": {
-        "views": 3403,
-        "likes": 34,
-        "comments": 0,
-        "shares": 4,
-        "saves": 3,
-        "url": "https://www.instagram.com/reel/Df4rGHDjDUD/"
-      }
-    },
     "lst-2026-11-18-calm-when-panic": {
       "instagram": {
-        "views": 2754,
-        "likes": 20,
-        "comments": 0,
-        "shares": 0,
-        "saves": 5,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Df5sN7goDmw/"
       }
     },
     "lst-2026-11-18-left-hook": {
       "instagram": {
-        "views": 898,
-        "likes": 15,
-        "comments": 0,
-        "shares": 1,
-        "saves": 9,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Df6A1zwleT2/"
-      }
-    },
-    "lst-2026-11-18-look-after-hands": {
-      "instagram": {
-        "views": 2836,
-        "likes": 25,
-        "comments": 0,
-        "shares": 0,
-        "saves": 2,
-        "url": "https://www.instagram.com/reel/Df5NUv5giCh/"
       }
     },
     "lst-2026-11-19-before-hard-sparring": {
       "instagram": {
-        "views": 3317,
-        "likes": 19,
-        "comments": 0,
-        "shares": 7,
-        "saves": 9,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Df7n7ruD_kH/"
       }
     },
     "lst-2026-11-19-hate-sparring-you": {
       "instagram": {
-        "views": 8697,
-        "likes": 53,
-        "comments": 0,
-        "shares": 1,
-        "saves": 10,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Df8RBlSmu9T/"
       },
       "facebook": {
@@ -435,71 +395,71 @@
     },
     "lst-2026-11-19-stop-flinching": {
       "instagram": {
-        "views": 2920,
-        "likes": 36,
-        "comments": 0,
-        "shares": 0,
-        "saves": 10,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Df8lqlej_Zn/"
       }
     },
     "lst-2026-11-20-best-partners-good": {
       "instagram": {
-        "views": 816,
-        "likes": 4,
-        "comments": 0,
-        "shares": 1,
-        "saves": 2,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Df-MpCMDc_b/"
       }
     },
     "lst-2026-11-20-close-distance": {
       "instagram": {
-        "views": 3077,
-        "likes": 46,
-        "comments": 0,
-        "shares": 1,
-        "saves": 32,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Df_KbmYALpM/"
       }
     },
     "lst-2026-11-20-heavier-opponent": {
       "instagram": {
-        "views": 2155,
-        "likes": 23,
-        "comments": 0,
-        "shares": 2,
-        "saves": 9,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Df90nPqEeuf/"
       }
     },
     "lst-2026-11-20-shorter-rusher": {
       "instagram": {
-        "views": 2683,
-        "likes": 34,
-        "comments": 0,
-        "shares": 3,
-        "saves": 21,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/Df-10qckoCw/"
       }
     },
     "lst-2026-11-21-counter-the-jab": {
       "instagram": {
-        "views": 2825,
-        "likes": 24,
-        "comments": 2,
-        "shares": 1,
-        "saves": 16,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgBvN8ngekX/"
       }
     },
     "lst-2026-11-21-lazy-guard": {
       "instagram": {
-        "views": 3061,
-        "likes": 38,
-        "comments": 0,
-        "shares": 1,
-        "saves": 20,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgAxhnPCUEz/"
       },
       "facebook": {
@@ -509,11 +469,11 @@
     },
     "lst-2026-11-21-sparring-no-fear": {
       "instagram": {
-        "views": 4115,
-        "likes": 49,
-        "comments": 0,
-        "shares": 0,
-        "saves": 20,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgBassXD2XE/"
       },
       "facebook": {
@@ -523,11 +483,11 @@
     },
     "lst-2026-11-21-training-smarter": {
       "instagram": {
-        "views": 3311,
-        "likes": 34,
-        "comments": 0,
-        "shares": 0,
-        "saves": 12,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgAZatCAIdR/"
       },
       "facebook": {
@@ -537,81 +497,81 @@
     },
     "lst-2026-11-22-clinch-tired": {
       "instagram": {
-        "views": 2046,
-        "likes": 22,
-        "comments": 0,
-        "shares": 0,
-        "saves": 7,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgEUGhOE0Uj/"
       }
     },
     "lst-2026-11-22-new-gym-staring": {
       "instagram": {
-        "views": 2803,
-        "likes": 15,
-        "comments": 0,
-        "shares": 1,
-        "saves": 0,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgDZqtECsy0/"
       }
     },
     "lst-2026-11-22-read-a-feint": {
       "instagram": {
-        "views": 204,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saves": 1,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgC-LfcgOU8/"
       }
     },
     "lst-2026-11-22-same-jab-all-round": {
       "instagram": {
-        "views": 2759,
-        "likes": 17,
-        "comments": 0,
-        "shares": 4,
-        "saves": 9,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgD_bE3DZZD/"
       }
     },
     "lst-2026-11-23-first-year-embarrassing": {
       "instagram": {
-        "views": 2062,
-        "likes": 31,
-        "comments": 0,
-        "shares": 1,
-        "saves": 2,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgFi_JqFP9c/"
       }
     },
     "lst-2026-11-23-land-left-hook": {
       "instagram": {
-        "views": 764,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0,
-        "saves": 4,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgG40FRgjHC/"
       }
     },
     "lst-2026-11-23-recover-after-work": {
       "instagram": {
-        "views": 1678,
-        "likes": 14,
-        "comments": 0,
-        "shares": 6,
-        "saves": 15,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgF7Bl-FRQ4/"
       }
     },
     "lst-2026-11-23-scary-good-five-years": {
       "instagram": {
-        "views": 4944,
-        "likes": 61,
-        "comments": 0,
-        "shares": 0,
-        "saves": 16,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgGkOF5pb4P/"
       },
       "facebook": {
@@ -621,61 +581,61 @@
     },
     "lst-2026-11-24-body-shots-hurt": {
       "instagram": {
-        "views": 2767,
-        "likes": 20,
-        "comments": 0,
-        "shares": 0,
-        "saves": 18,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgJdo3Hk4zO/"
       }
     },
     "lst-2026-11-24-hands-up-relaxed": {
       "instagram": {
-        "views": 2608,
-        "likes": 26,
-        "comments": 0,
-        "shares": 0,
-        "saves": 17,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgIHyg9Ept9/"
       }
     },
     "lst-2026-11-24-hard-conversations": {
       "instagram": {
-        "views": 2486,
-        "likes": 13,
-        "comments": 0,
-        "shares": 0,
-        "saves": 3,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgIf0U8DPAO/"
       }
     },
     "lst-2026-11-24-wont-stop-kicking": {
       "instagram": {
-        "views": 2917,
-        "likes": 15,
-        "comments": 3,
-        "shares": 3,
-        "saves": 12,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgJJBI3nNEJ/"
       }
     },
     "lst-2026-11-25-consistent-busy": {
       "instagram": {
-        "views": 382,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgLEnjXlLF_/"
       }
     },
     "lst-2026-11-25-fighting-in-your-head": {
       "instagram": {
-        "views": 4004,
-        "likes": 39,
-        "comments": 0,
-        "shares": 3,
-        "saves": 12,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgKsqgKGgNc/"
       },
       "facebook": {
@@ -685,41 +645,41 @@
     },
     "lst-2026-11-25-make-them-miss": {
       "instagram": {
-        "views": 2633,
-        "likes": 14,
-        "comments": 0,
-        "shares": 13,
-        "saves": 5,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgMChHIAlZu/"
       }
     },
     "lst-2026-11-25-train-for-yourself": {
       "instagram": {
-        "views": 2200,
-        "likes": 16,
-        "comments": 0,
-        "shares": 1,
-        "saves": 5,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgLt2D7ldkG/"
       }
     },
     "lst-2026-11-26-lead-hand": {
       "instagram": {
-        "views": 2298,
-        "likes": 20,
-        "comments": 0,
-        "shares": 1,
-        "saves": 15,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DgNRXz0j9E4/"
       }
     },
     "lst-2026-12-06-ruined-normal-workouts": {
       "instagram": {
-        "views": 2396,
-        "likes": 13,
-        "comments": 2,
-        "shares": 1,
-        "saves": 2,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
         "url": "https://www.instagram.com/reel/DhRPVEDBmZ_/"
       },
       "youtube": {
@@ -998,38 +958,7 @@
       }
     }
   },
-  "inbox": [
-    {
-      "platform": "instagram",
-      "id": "18109104284641481",
-      "who": null,
-      "text": "Protocol",
-      "at": "2026-12-23T02:33:44+0000",
-      "on": "6 SIGNS FIGHT TRAINING RUINED NORMAL WORKOUTS FOR YOU",
-      "url": "https://www.instagram.com/reel/DhRPVEDBmZ_/",
-      "answered": false
-    },
-    {
-      "platform": "instagram",
-      "id": "18022016660992666",
-      "who": null,
-      "text": "Plan",
-      "at": "2026-12-22T22:02:57+0000",
-      "on": "TRAIN THIS INSTEAD / Nobody ever got knocked out by a bench press.",
-      "url": "https://www.instagram.com/reel/DhQz15GoKXg/",
-      "answered": false
-    },
-    {
-      "platform": "instagram",
-      "id": "18173989135483176",
-      "who": null,
-      "text": "@matteofights it’s working",
-      "at": "2026-12-19T23:44:31+0000",
-      "on": "Why do good boxers look completely lost against Lomachenko?",
-      "url": "https://www.instagram.com/reel/DhDuro6hUVU/",
-      "answered": false
-    }
-  ],
+  "inbox": [],
   "threads_written": {},
   "warned": [
     "instagram:2026-12-13",
