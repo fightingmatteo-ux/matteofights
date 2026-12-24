@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:17:00Z",
+  "updated": "2026-12-24T14:04:02Z",
   "platforms": {
     "instagram": {
       "followers": null,
@@ -333,20 +333,6 @@
         "shares": null,
         "saves": null,
         "url": "https://www.instagram.com/reel/DhRE_o1O3n4/"
-      }
-    },
-    "lst-2026-11-09-train-for-fun": {
-      "instagram": {
-        "views": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saves": null,
-        "url": "https://www.instagram.com/reel/Df7PyXgjM7m/"
-      },
-      "facebook": {
-        "views": 304,
-        "url": "https://www.facebook.com/reel/1167744109234554"
       }
     },
     "lst-2026-11-19-before-hard-sparring": {
@@ -935,6 +921,12 @@
       "facebook": {
         "views": 446,
         "url": "https://www.facebook.com/reel/1613182769973916"
+      }
+    },
+    "lst-2026-11-09-train-for-fun": {
+      "facebook": {
+        "views": 304,
+        "url": "https://www.facebook.com/reel/1167744109234554"
       }
     }
   },
