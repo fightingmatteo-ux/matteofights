@@ -938,5 +938,10 @@
     "at": "2026-12-22T16:38:13Z",
     "who": "system",
     "text": "Sent the week (7 reels) to Telegram"
+  },
+  {
+    "at": "2026-12-24T11:10:00Z",
+    "who": "claude",
+    "text": "Daily check: Post queue failing since 23 Dec 19:30 UTC (Instagram 400, login expired 13 Dec); 3 posts missed. Sent Matteo an urgent note."
   }
 ]

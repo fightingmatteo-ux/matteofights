@@ -798,5 +798,9 @@
   {
     "id": "health-job:2026-11-20-origin-pin-C-20261120T171912:stuck-2026122406",
     "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T171912 has had no result for over 2 h."
+  },
+  {
+    "id": "n-1224-ig-login-dead",
+    "text": "URGENT: nothing has posted since 22 Dec. The Instagram login expired on 13 Dec and Instagram finally stopped accepting it on 23 Dec around 19:30 UTC. Since then every Post queue run fails (Instagram answers 400 Bad Request), and stats come back empty.\n\nMissed so far: power-a B and power-b B (23 Dec) and the 'mirror says no' listicle. Today's power-a C, power-b C and the 18:30 listicle will miss too.\n\nFix on your PC: try `python -P tools/instagram/ig.py refresh`, then `bash tools/ops/sync-secrets.sh --github`. An expired login usually can't be refreshed, so if that fails, make a new long-lived token for our Meta app, put it in secrets/ as IG_ACCESS_TOKEN, then run the sync line.\n\nOnce it works, the missed posts will be overdue and could all go out close together. Tell me and I'll check the queue first."
   }
 ]
