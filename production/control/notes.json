@@ -1,41 +1,5 @@
 [
   {
-    "id": "xp-eaadb341",
-    "text": "📤 YouTube Shorts: 6 WAYS TO FIGHT SOMEONE WHO WON'T STOP KICKING\nhttps://youtube.com/shorts/TJAbefV5p20"
-  },
-  {
-    "id": "xp-e95256a6",
-    "text": "📤 Threads: 6 WAYS TO FIGHT SOMEONE WHO WON'T STOP KICKING\nhttps://www.threads.com/@matteofights/post/DgQjYJpRwKs"
-  },
-  {
-    "id": "xp-b938db59",
-    "text": "📤 YouTube Shorts: 6 WAYS TO STOP GETTING HURT BY BODY SHOTS\nhttps://youtube.com/shorts/wkFxmEIPgBc"
-  },
-  {
-    "id": "xp-ab3efcbd",
-    "text": "📤 YouTube Shorts: 6 SIGNS FIGHTING GOT INTO YOUR HEAD FOR GOOD\nhttps://youtube.com/shorts/oqaYJhKAlL4"
-  },
-  {
-    "id": "xp-5633c94e",
-    "text": "📤 Facebook Reels: 6 SIGNS YOU'LL BE SCARY GOOD IN FIVE YEARS\nhttps://www.facebook.com/reel/1620232376516624"
-  },
-  {
-    "id": "xp-f431049e",
-    "text": "📤 Threads: 6 WAYS TO STOP GETTING HURT BY BODY SHOTS\nhttps://www.threads.com/@matteofights/post/DgRJIZxJQxc"
-  },
-  {
-    "id": "health-queue:lst-2026-10-30-not-a-beginner:failed-2026112808",
-    "text": "⚠️ lst-2026-10-30-not-a-beginner failed to post: GET https://graph.facebook.com/v23.0/530317382955170 -> 404: {\"title\":\"Not Found\",\"detail\":\"No audio asset found for the given ID\",\"status\":404}"
-  },
-  {
-    "id": "xp-7fc32704",
-    "text": "📤 Threads: HOW PEOPLE WHO TRAIN STAY CONSISTENT WHEN LIFE GETS BUSY\nhttps://www.threads.com/@matteofights/post/DgSiZSVheFo"
-  },
-  {
-    "id": "xp-b33ff791",
-    "text": "📤 YouTube Shorts: 6 SIGNS YOU STOPPED TRAINING FOR ANYONE ELSE\nhttps://youtube.com/shorts/taWqfPfhKqY"
-  },
-  {
     "id": "health-job:2026-11-20-origin-pin-A-20261120T152131:stuck-2026112820",
     "text": "⚠️ Cloud render 2026-11-20-origin-pin-A-20261120T152131 has had no result for over 2 h."
   },
@@ -798,5 +762,41 @@
   {
     "id": "health-run:Post queue-2026122323",
     "text": "⚠️ Workflow 'Post queue' failed: https://github.com/fightingmatteo-ux/matteofights/actions/runs/51458947793"
+  },
+  {
+    "id": "health-queue:2026-12-22-read-power-b-B:missed-2026122406",
+    "text": "⏰ 2026-12-22-read-power-b-B was due 2026-12-23T22:00:00Z and still hasn't posted."
+  },
+  {
+    "id": "health-queue:lst-2026-11-28-mirror-says-no:missed-2026122406",
+    "text": "⏰ lst-2026-11-28-mirror-says-no was due 2026-12-23T23:30:00Z and still hasn't posted."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-A-20261120T152131:stuck-2026122406",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-A-20261120T152131 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-A-20261120T171805:stuck-2026122406",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-A-20261120T171805 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-B-20261120T152232:stuck-2026122406",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-B-20261120T152232 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-B-20261120T171718:stuck-2026122406",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-B-20261120T171718 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-C-20261120T154222:stuck-2026122406",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T154222 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-C-20261120T170840:stuck-2026122406",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T170840 has had no result for over 2 h."
+  },
+  {
+    "id": "health-job:2026-11-20-origin-pin-C-20261120T171912:stuck-2026122406",
+    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T171912 has had no result for over 2 h."
   }
 ]
