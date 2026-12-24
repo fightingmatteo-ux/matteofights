@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:04:02Z",
+  "updated": "2026-12-24T23:02:05Z",
   "platforms": {
     "instagram": {
       "followers": null,
@@ -8,7 +8,7 @@
       "next_slot": "2026-12-23T19:30:00Z",
       "plan_per_day": 3,
       "plan_mix": "3 trial reels",
-      "posted_7d": 7,
+      "posted_7d": 5,
       "token_expires": "2026-12-13",
       "warn": "Login expires in -11 days"
     },
@@ -32,7 +32,7 @@
       "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-24T15:00:00Z",
+      "next_slot": "2026-12-25T02:00:00Z",
       "plan_per_day": 0,
       "plan_mix": "3 reels + 3 written posts",
       "posted_7d": 0,
@@ -45,7 +45,7 @@
       "last_post": "2026-12-23T00:06:19Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-24T17:30:00Z",
+      "next_slot": "2026-12-25T00:00:00Z",
       "privacy": "public",
       "plan_per_day": 3,
       "plan_mix": "3 Shorts",
@@ -335,16 +335,6 @@
         "url": "https://www.instagram.com/reel/DhRE_o1O3n4/"
       }
     },
-    "lst-2026-11-19-before-hard-sparring": {
-      "instagram": {
-        "views": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saves": null,
-        "url": "https://www.instagram.com/reel/Df7n7ruD_kH/"
-      }
-    },
     "lst-2026-11-19-hate-sparring-you": {
       "instagram": {
         "views": null,
@@ -605,7 +595,7 @@
         "url": "https://www.instagram.com/reel/DgKsqgKGgNc/"
       },
       "facebook": {
-        "views": 496,
+        "views": 498,
         "url": "https://www.facebook.com/reel/1519648933622278"
       }
     },
@@ -649,7 +639,7 @@
         "url": "https://www.instagram.com/reel/DhRPVEDBmZ_/"
       },
       "youtube": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "url": "https://youtube.com/shorts/b3RSD3eA6wM"
@@ -865,7 +855,7 @@
     },
     "lst-2026-11-05-fell-for-training": {
       "facebook": {
-        "views": 380,
+        "views": 381,
         "url": "https://www.facebook.com/reel/1117864647906616"
       }
     },
