@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:01:49Z",
+  "updated": "2026-12-25T23:01:40Z",
   "platforms": {
     "instagram": {
       "followers": null,
@@ -32,7 +32,7 @@
       "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-25T15:00:00Z",
+      "next_slot": "2026-12-26T02:00:00Z",
       "plan_per_day": 0,
       "plan_mix": "3 reels + 3 written posts",
       "posted_7d": 0,
@@ -45,7 +45,7 @@
       "last_post": "2026-12-23T00:06:19Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-25T17:30:00Z",
+      "next_slot": "2026-12-26T00:00:00Z",
       "privacy": "public",
       "plan_per_day": 3,
       "plan_mix": "3 Shorts",
@@ -335,16 +335,6 @@
         "url": "https://www.instagram.com/reel/DhRE_o1O3n4/"
       }
     },
-    "lst-2026-11-20-best-partners-good": {
-      "instagram": {
-        "views": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saves": null,
-        "url": "https://www.instagram.com/reel/Df-MpCMDc_b/"
-      }
-    },
     "lst-2026-11-20-close-distance": {
       "instagram": {
         "views": null,
@@ -353,16 +343,6 @@
         "shares": null,
         "saves": null,
         "url": "https://www.instagram.com/reel/Df_KbmYALpM/"
-      }
-    },
-    "lst-2026-11-20-heavier-opponent": {
-      "instagram": {
-        "views": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saves": null,
-        "url": "https://www.instagram.com/reel/Df90nPqEeuf/"
       }
     },
     "lst-2026-11-20-shorter-rusher": {
