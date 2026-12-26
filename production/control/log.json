@@ -943,5 +943,10 @@
     "at": "2026-12-24T11:10:00Z",
     "who": "claude",
     "text": "Daily check: Post queue failing since 23 Dec 19:30 UTC (Instagram 400, login expired 13 Dec); 3 posts missed. Sent Matteo an urgent note."
+  },
+  {
+    "at": "2026-12-26T11:30:00Z",
+    "who": "claude",
+    "text": "Matteo's yes: dropped the 3 listicles missed in the login outage, moved the plan reads 3 days later (same 14:30/17:00 NY slots, now to 2 Jan). Login test: GitHub still has the token that expired 23 Dec, stats run 11:20 UTC still 400."
   }
 ]
