@@ -6253,12 +6253,13 @@
       "not_before": "2026-12-25T23:30:00Z",
       "min_gap_hours": 1.0,
       "approved": true,
-      "status": "queued",
+      "status": "dropped",
       "cta": "read",
       "app_audio": "id:576492425503806 Echo Sax Endless - Caleb Arredondo (add in the Instagram app)",
       "video_asset_music": "lst-2026-11-30-spar-someone-better-music.mp4",
       "approved_note": "Matteo: yes in chat 2026-12-22 ('take some of the listicles we had, and I want you to actually start posting them, but I want you to only select the ones with the best hooks ... around 3 to 5 trials a day ... optimized on USA post times'); picked by Claude from the ledger: SIGNS-YOU hooks with tension run a median 1.27x, fighter-named and plain technique lists were left parked (recorded 2026-12-22T16:04Z)",
-      "slot_note": "2026-12-25 18:30 NY, the day's third trial after the two plan reads (Matteo 12-22)"
+      "slot_note": "2026-12-25 18:30 NY, the day's third trial after the two plan reads (Matteo 12-22)",
+      "drop_note": "missed while the Instagram login was down (23-25 Dec); dropped on Matteo's yes 2026-12-26"
     },
     {
       "id": "lst-2026-12-01-defend-uppercut",
@@ -6485,12 +6486,13 @@
       "not_before": "2026-12-23T23:30:00Z",
       "min_gap_hours": 1.0,
       "approved": true,
-      "status": "queued",
+      "status": "dropped",
       "cta": "read",
       "app_audio": "id:530317382955170 Echo Sax End - Caleb Arredondo (add in the Instagram app)",
       "video_asset_music": "lst-2026-11-28-mirror-says-no-music.mp4",
       "approved_note": "Matteo: yes in chat 2026-12-22 ('take some of the listicles we had, and I want you to actually start posting them, but I want you to only select the ones with the best hooks ... around 3 to 5 trials a day ... optimized on USA post times'); picked by Claude from the ledger: SIGNS-YOU hooks with tension run a median 1.27x, fighter-named and plain technique lists were left parked (recorded 2026-12-22T16:04Z)",
-      "slot_note": "2026-12-23 18:30 NY, the day's third trial after the two plan reads (Matteo 12-22)"
+      "slot_note": "2026-12-23 18:30 NY, the day's third trial after the two plan reads (Matteo 12-22)",
+      "drop_note": "missed while the Instagram login was down (23-25 Dec); dropped on Matteo's yes 2026-12-26"
     },
     {
       "id": "lst-2026-11-29-knees-in-clinch",
@@ -6528,12 +6530,13 @@
       "not_before": "2026-12-24T23:30:00Z",
       "min_gap_hours": 1.0,
       "approved": true,
-      "status": "queued",
+      "status": "dropped",
       "cta": "protocol",
       "app_audio": "id:530317382955170 Echo Sax End - Caleb Arredondo (add in the Instagram app)",
       "video_asset_music": "lst-2026-11-30-peace-with-getting-hit-music.mp4",
       "approved_note": "Matteo: yes in chat 2026-12-22 ('take some of the listicles we had, and I want you to actually start posting them, but I want you to only select the ones with the best hooks ... around 3 to 5 trials a day ... optimized on USA post times'); picked by Claude from the ledger: SIGNS-YOU hooks with tension run a median 1.27x, fighter-named and plain technique lists were left parked (recorded 2026-12-22T16:04Z)",
-      "slot_note": "2026-12-24 18:30 NY, the day's third trial after the two plan reads (Matteo 12-22)"
+      "slot_note": "2026-12-24 18:30 NY, the day's third trial after the two plan reads (Matteo 12-22)",
+      "drop_note": "missed while the Instagram login was down (23-25 Dec); dropped on Matteo's yes 2026-12-26"
     },
     {
       "id": "lst-2026-12-01-between-rounds",
@@ -7244,8 +7247,8 @@
       "hold_if_hot": true,
       "approved": true,
       "status": "queued",
-      "not_before": "2026-12-23T19:30:00Z",
-      "slot_note": "hook-text test, one take per read, spread over three days: 2026-12-23 14:30 NY (Matteo 12-22: 'spread em out over a couple days since we are doing hook variations')",
+      "not_before": "2026-12-26T19:30:00Z",
+      "slot_note": "2026-12-26 14:30 NY: moved 3 days later, same slot and order, after the Instagram login outage of 23-25 Dec (Matteo's yes 2026-12-26). hook-text test, one take per read, spread over three days: 2026-12-23 14:30 NY (Matteo 12-22: 'spread em out over a couple days since we are doing hook variations')",
       "approved_note": "Matteo: yes in chat 2026-12-22 ('Yeah run those but maybe spread em out over a couple days since we are doing hook variations'), after seeing all six previews (recorded 2026-12-22T15:06Z)"
     },
     {
@@ -7271,8 +7274,8 @@
       "hold_if_hot": true,
       "approved": true,
       "status": "queued",
-      "not_before": "2026-12-24T19:30:00Z",
-      "slot_note": "hook-text test, one take per read, spread over three days: 2026-12-24 14:30 NY (Matteo 12-22: 'spread em out over a couple days since we are doing hook variations')",
+      "not_before": "2026-12-27T19:30:00Z",
+      "slot_note": "2026-12-27 14:30 NY: moved 3 days later, same slot and order, after the Instagram login outage of 23-25 Dec (Matteo's yes 2026-12-26). hook-text test, one take per read, spread over three days: 2026-12-24 14:30 NY (Matteo 12-22: 'spread em out over a couple days since we are doing hook variations')",
       "approved_note": "Matteo: yes in chat 2026-12-22 ('Yeah run those but maybe spread em out over a couple days since we are doing hook variations'), after seeing all six previews (recorded 2026-12-22T15:06Z)"
     },
     {
@@ -7329,8 +7332,8 @@
       "hold_if_hot": true,
       "approved": true,
       "status": "queued",
-      "not_before": "2026-12-23T22:00:00Z",
-      "slot_note": "hook-text test, one take per read, spread over three days: 2026-12-23 17:00 NY (Matteo 12-22: 'spread em out over a couple days since we are doing hook variations')",
+      "not_before": "2026-12-26T22:00:00Z",
+      "slot_note": "2026-12-26 17:00 NY: moved 3 days later, same slot and order, after the Instagram login outage of 23-25 Dec (Matteo's yes 2026-12-26). hook-text test, one take per read, spread over three days: 2026-12-23 17:00 NY (Matteo 12-22: 'spread em out over a couple days since we are doing hook variations')",
       "approved_note": "Matteo: yes in chat 2026-12-22 ('Yeah run those but maybe spread em out over a couple days since we are doing hook variations'), after seeing all six previews (recorded 2026-12-22T15:06Z)"
     },
     {
@@ -7356,8 +7359,8 @@
       "hold_if_hot": true,
       "approved": true,
       "status": "queued",
-      "not_before": "2026-12-24T22:00:00Z",
-      "slot_note": "hook-text test, one take per read, spread over three days: 2026-12-24 17:00 NY (Matteo 12-22: 'spread em out over a couple days since we are doing hook variations')",
+      "not_before": "2026-12-27T22:00:00Z",
+      "slot_note": "2026-12-27 17:00 NY: moved 3 days later, same slot and order, after the Instagram login outage of 23-25 Dec (Matteo's yes 2026-12-26). hook-text test, one take per read, spread over three days: 2026-12-24 17:00 NY (Matteo 12-22: 'spread em out over a couple days since we are doing hook variations')",
       "approved_note": "Matteo: yes in chat 2026-12-22 ('Yeah run those but maybe spread em out over a couple days since we are doing hook variations'), after seeing all six previews (recorded 2026-12-22T15:06Z)"
     },
     {
@@ -7384,8 +7387,8 @@
       "approved": true,
       "approved_note": "Matteo: yes in chat 2026-12-22, after seeing all twelve previews ('Different visual hooks and written hooks on screen is what I mean by variations, these can be the first ones though', then 'keep the cadence at around 3 to 5 trials a day ... optimized on USA post times') (recorded 2026-12-22T16:04Z)",
       "status": "queued",
-      "not_before": "2026-12-25T19:30:00Z",
-      "slot_note": "hook-text test, one take per read, one written hook per day: 2026-12-25 14:30 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
+      "not_before": "2026-12-28T19:30:00Z",
+      "slot_note": "2026-12-28 14:30 NY: moved 3 days later, same slot and order, after the Instagram login outage of 23-25 Dec (Matteo's yes 2026-12-26). hook-text test, one take per read, one written hook per day: 2026-12-25 14:30 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
     },
     {
       "id": "2026-12-22-read-cardio-a-B",
@@ -7411,8 +7414,8 @@
       "approved": true,
       "approved_note": "Matteo: yes in chat 2026-12-22, after seeing all twelve previews ('Different visual hooks and written hooks on screen is what I mean by variations, these can be the first ones though', then 'keep the cadence at around 3 to 5 trials a day ... optimized on USA post times') (recorded 2026-12-22T16:04Z)",
       "status": "queued",
-      "not_before": "2026-12-26T19:30:00Z",
-      "slot_note": "hook-text test, one take per read, one written hook per day: 2026-12-26 14:30 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
+      "not_before": "2026-12-29T19:30:00Z",
+      "slot_note": "2026-12-29 14:30 NY: moved 3 days later, same slot and order, after the Instagram login outage of 23-25 Dec (Matteo's yes 2026-12-26). hook-text test, one take per read, one written hook per day: 2026-12-26 14:30 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
     },
     {
       "id": "2026-12-22-read-cardio-a-C",
@@ -7438,8 +7441,8 @@
       "approved": true,
       "approved_note": "Matteo: yes in chat 2026-12-22, after seeing all twelve previews ('Different visual hooks and written hooks on screen is what I mean by variations, these can be the first ones though', then 'keep the cadence at around 3 to 5 trials a day ... optimized on USA post times') (recorded 2026-12-22T16:04Z)",
       "status": "queued",
-      "not_before": "2026-12-27T19:30:00Z",
-      "slot_note": "hook-text test, one take per read, one written hook per day: 2026-12-27 14:30 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
+      "not_before": "2026-12-30T19:30:00Z",
+      "slot_note": "2026-12-30 14:30 NY: moved 3 days later, same slot and order, after the Instagram login outage of 23-25 Dec (Matteo's yes 2026-12-26). hook-text test, one take per read, one written hook per day: 2026-12-27 14:30 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
     },
     {
       "id": "2026-12-22-read-cardio-b-A",
@@ -7465,8 +7468,8 @@
       "approved": true,
       "approved_note": "Matteo: yes in chat 2026-12-22, after seeing all twelve previews ('Different visual hooks and written hooks on screen is what I mean by variations, these can be the first ones though', then 'keep the cadence at around 3 to 5 trials a day ... optimized on USA post times') (recorded 2026-12-22T16:04Z)",
       "status": "queued",
-      "not_before": "2026-12-25T22:00:00Z",
-      "slot_note": "hook-text test, one take per read, one written hook per day: 2026-12-25 17:00 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
+      "not_before": "2026-12-28T22:00:00Z",
+      "slot_note": "2026-12-28 17:00 NY: moved 3 days later, same slot and order, after the Instagram login outage of 23-25 Dec (Matteo's yes 2026-12-26). hook-text test, one take per read, one written hook per day: 2026-12-25 17:00 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
     },
     {
       "id": "2026-12-22-read-cardio-b-B",
@@ -7492,8 +7495,8 @@
       "approved": true,
       "approved_note": "Matteo: yes in chat 2026-12-22, after seeing all twelve previews ('Different visual hooks and written hooks on screen is what I mean by variations, these can be the first ones though', then 'keep the cadence at around 3 to 5 trials a day ... optimized on USA post times') (recorded 2026-12-22T16:04Z)",
       "status": "queued",
-      "not_before": "2026-12-26T22:00:00Z",
-      "slot_note": "hook-text test, one take per read, one written hook per day: 2026-12-26 17:00 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
+      "not_before": "2026-12-29T22:00:00Z",
+      "slot_note": "2026-12-29 17:00 NY: moved 3 days later, same slot and order, after the Instagram login outage of 23-25 Dec (Matteo's yes 2026-12-26). hook-text test, one take per read, one written hook per day: 2026-12-26 17:00 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
     },
     {
       "id": "2026-12-22-read-cardio-b-C",
@@ -7519,8 +7522,8 @@
       "approved": true,
       "approved_note": "Matteo: yes in chat 2026-12-22, after seeing all twelve previews ('Different visual hooks and written hooks on screen is what I mean by variations, these can be the first ones though', then 'keep the cadence at around 3 to 5 trials a day ... optimized on USA post times') (recorded 2026-12-22T16:04Z)",
       "status": "queued",
-      "not_before": "2026-12-27T22:00:00Z",
-      "slot_note": "hook-text test, one take per read, one written hook per day: 2026-12-27 17:00 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
+      "not_before": "2026-12-30T22:00:00Z",
+      "slot_note": "2026-12-30 17:00 NY: moved 3 days later, same slot and order, after the Instagram login outage of 23-25 Dec (Matteo's yes 2026-12-26). hook-text test, one take per read, one written hook per day: 2026-12-27 17:00 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
     },
     {
       "id": "2026-12-22-read-feet-a-A",
@@ -7546,8 +7549,8 @@
       "approved": true,
       "approved_note": "Matteo: yes in chat 2026-12-22, after seeing all twelve previews ('Different visual hooks and written hooks on screen is what I mean by variations, these can be the first ones though', then 'keep the cadence at around 3 to 5 trials a day ... optimized on USA post times') (recorded 2026-12-22T16:04Z)",
       "status": "queued",
-      "not_before": "2026-12-28T19:30:00Z",
-      "slot_note": "hook-text test, one take per read, one written hook per day: 2026-12-28 14:30 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
+      "not_before": "2026-12-31T19:30:00Z",
+      "slot_note": "2026-12-31 14:30 NY: moved 3 days later, same slot and order, after the Instagram login outage of 23-25 Dec (Matteo's yes 2026-12-26). hook-text test, one take per read, one written hook per day: 2026-12-28 14:30 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
     },
     {
       "id": "2026-12-22-read-feet-a-B",
@@ -7573,8 +7576,8 @@
       "approved": true,
       "approved_note": "Matteo: yes in chat 2026-12-22, after seeing all twelve previews ('Different visual hooks and written hooks on screen is what I mean by variations, these can be the first ones though', then 'keep the cadence at around 3 to 5 trials a day ... optimized on USA post times') (recorded 2026-12-22T16:04Z)",
       "status": "queued",
-      "not_before": "2026-12-29T19:30:00Z",
-      "slot_note": "hook-text test, one take per read, one written hook per day: 2026-12-29 14:30 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
+      "not_before": "2027-01-01T19:30:00Z",
+      "slot_note": "2027-01-01 14:30 NY: moved 3 days later, same slot and order, after the Instagram login outage of 23-25 Dec (Matteo's yes 2026-12-26). hook-text test, one take per read, one written hook per day: 2026-12-29 14:30 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
     },
     {
       "id": "2026-12-22-read-feet-a-C",
@@ -7600,8 +7603,8 @@
       "approved": true,
       "approved_note": "Matteo: yes in chat 2026-12-22, after seeing all twelve previews ('Different visual hooks and written hooks on screen is what I mean by variations, these can be the first ones though', then 'keep the cadence at around 3 to 5 trials a day ... optimized on USA post times') (recorded 2026-12-22T16:04Z)",
       "status": "queued",
-      "not_before": "2026-12-30T19:30:00Z",
-      "slot_note": "hook-text test, one take per read, one written hook per day: 2026-12-30 14:30 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
+      "not_before": "2027-01-02T19:30:00Z",
+      "slot_note": "2027-01-02 14:30 NY: moved 3 days later, same slot and order, after the Instagram login outage of 23-25 Dec (Matteo's yes 2026-12-26). hook-text test, one take per read, one written hook per day: 2026-12-30 14:30 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
     },
     {
       "id": "2026-12-22-read-guard-a-A",
@@ -7627,8 +7630,8 @@
       "approved": true,
       "approved_note": "Matteo: yes in chat 2026-12-22, after seeing all twelve previews ('Different visual hooks and written hooks on screen is what I mean by variations, these can be the first ones though', then 'keep the cadence at around 3 to 5 trials a day ... optimized on USA post times') (recorded 2026-12-22T16:04Z)",
       "status": "queued",
-      "not_before": "2026-12-28T22:00:00Z",
-      "slot_note": "hook-text test, one take per read, one written hook per day: 2026-12-28 17:00 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
+      "not_before": "2026-12-31T22:00:00Z",
+      "slot_note": "2026-12-31 17:00 NY: moved 3 days later, same slot and order, after the Instagram login outage of 23-25 Dec (Matteo's yes 2026-12-26). hook-text test, one take per read, one written hook per day: 2026-12-28 17:00 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
     },
     {
       "id": "2026-12-22-read-guard-a-B",
@@ -7654,8 +7657,8 @@
       "approved": true,
       "approved_note": "Matteo: yes in chat 2026-12-22, after seeing all twelve previews ('Different visual hooks and written hooks on screen is what I mean by variations, these can be the first ones though', then 'keep the cadence at around 3 to 5 trials a day ... optimized on USA post times') (recorded 2026-12-22T16:04Z)",
       "status": "queued",
-      "not_before": "2026-12-29T22:00:00Z",
-      "slot_note": "hook-text test, one take per read, one written hook per day: 2026-12-29 17:00 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
+      "not_before": "2027-01-01T22:00:00Z",
+      "slot_note": "2027-01-01 17:00 NY: moved 3 days later, same slot and order, after the Instagram login outage of 23-25 Dec (Matteo's yes 2026-12-26). hook-text test, one take per read, one written hook per day: 2026-12-29 17:00 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
     },
     {
       "id": "2026-12-22-read-guard-a-C",
@@ -7681,8 +7684,8 @@
       "approved": true,
       "approved_note": "Matteo: yes in chat 2026-12-22, after seeing all twelve previews ('Different visual hooks and written hooks on screen is what I mean by variations, these can be the first ones though', then 'keep the cadence at around 3 to 5 trials a day ... optimized on USA post times') (recorded 2026-12-22T16:04Z)",
       "status": "queued",
-      "not_before": "2026-12-30T22:00:00Z",
-      "slot_note": "hook-text test, one take per read, one written hook per day: 2026-12-30 17:00 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
+      "not_before": "2027-01-02T22:00:00Z",
+      "slot_note": "2027-01-02 17:00 NY: moved 3 days later, same slot and order, after the Instagram login outage of 23-25 Dec (Matteo's yes 2026-12-26). hook-text test, one take per read, one written hook per day: 2026-12-30 17:00 NY (Matteo 12-22: spread over days, 3 to 5 trials a day, US hours)"
     }
   ]
 }
