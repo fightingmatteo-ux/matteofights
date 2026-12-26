@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T13:20:01Z",
+  "updated": "2026-12-26T21:58:09Z",
   "platforms": {
     "instagram": {
       "followers": null,
@@ -8,7 +8,7 @@
       "next_slot": "2026-12-26T19:30:00Z",
       "plan_per_day": 3,
       "plan_mix": "3 trial reels",
-      "posted_7d": 5,
+      "posted_7d": 4,
       "token_expires": "2026-12-13",
       "warn": "Login expires in -13 days"
     },
@@ -32,7 +32,7 @@
       "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-26T15:00:00Z",
+      "next_slot": "2026-12-27T02:00:00Z",
       "plan_per_day": 0,
       "plan_mix": "3 reels + 3 written posts",
       "posted_7d": 0,
@@ -45,7 +45,7 @@
       "last_post": "2026-12-23T00:06:19Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-26T17:30:00Z",
+      "next_slot": "2026-12-27T00:00:00Z",
       "privacy": "public",
       "plan_per_day": 3,
       "plan_mix": "3 Shorts",
@@ -345,20 +345,6 @@
         "url": "https://www.instagram.com/reel/DgBvN8ngekX/"
       }
     },
-    "lst-2026-11-21-lazy-guard": {
-      "instagram": {
-        "views": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saves": null,
-        "url": "https://www.instagram.com/reel/DgAxhnPCUEz/"
-      },
-      "facebook": {
-        "views": 414,
-        "url": "https://www.facebook.com/reel/1164741293189269"
-      }
-    },
     "lst-2026-11-21-sparring-no-fear": {
       "instagram": {
         "views": null,
@@ -371,20 +357,6 @@
       "facebook": {
         "views": 974,
         "url": "https://www.facebook.com/reel/1713631550092840"
-      }
-    },
-    "lst-2026-11-21-training-smarter": {
-      "instagram": {
-        "views": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saves": null,
-        "url": "https://www.instagram.com/reel/DgAZatCAIdR/"
-      },
-      "facebook": {
-        "views": 340,
-        "url": "https://www.facebook.com/reel/1341269474737429"
       }
     },
     "lst-2026-11-22-clinch-tired": {
@@ -779,7 +751,7 @@
     },
     "lst-2026-11-03-fighter-not-fit": {
       "facebook": {
-        "views": 1975,
+        "views": 1976,
         "url": "https://www.facebook.com/reel/1584928926731470"
       }
     },
@@ -859,6 +831,18 @@
       "facebook": {
         "views": 388,
         "url": "https://www.facebook.com/reel/1165250166059448"
+      }
+    },
+    "lst-2026-11-21-training-smarter": {
+      "facebook": {
+        "views": 340,
+        "url": "https://www.facebook.com/reel/1341269474737429"
+      }
+    },
+    "lst-2026-11-21-lazy-guard": {
+      "facebook": {
+        "views": 414,
+        "url": "https://www.facebook.com/reel/1164741293189269"
       }
     }
   },
