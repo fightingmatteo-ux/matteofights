@@ -798,5 +798,9 @@
   {
     "id": "health-queue:lst-2026-11-26-calmer-not-angrier:missed-2026122706",
     "text": "⏰ lst-2026-11-26-calmer-not-angrier was due 2026-12-26T23:30:00Z and still hasn't posted."
+  },
+  {
+    "id": "n-1227-ig-login-still-old",
+    "text": "Instagram posting is still down. GitHub still has the old login (Instagram: 'Session has expired on 23 Dec'), so the new token you put on the server isn't reaching the posting jobs. Yesterday's power-a B, power-b B and 'calmer not angrier' missed too.\n\nFix: on your PC run `bash tools/ops/sync-secrets.sh --github` with the new token in secrets/meta.env, or paste it into GitHub > repo Settings > Secrets and variables > Actions as IG_ACCESS_TOKEN. Tell me when it's in and I'll test it and move the missed posts."
   }
 ]

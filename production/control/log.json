@@ -948,5 +948,10 @@
     "at": "2026-12-26T11:30:00Z",
     "who": "claude",
     "text": "Matteo's yes: dropped the 3 listicles missed in the login outage, moved the plan reads 3 days later (same 14:30/17:00 NY slots, now to 2 Jan). Login test: GitHub still has the token that expired 23 Dec, stats run 11:20 UTC still 400."
+  },
+  {
+    "at": "2026-12-27T11:05:00Z",
+    "who": "claude",
+    "text": "Daily check: posting still failing on the expired Instagram login (GitHub secret not updated). 3 more missed on 26 Dec. Sent Matteo one note."
   }
 ]
