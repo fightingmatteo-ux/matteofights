@@ -6,14 +6,15 @@
   "job:2026-11-20-origin-pin-C-20261120T154222:stuck": "2026-12-26T13:29:05Z",
   "job:2026-11-20-origin-pin-C-20261120T170840:stuck": "2026-12-26T13:29:05Z",
   "job:2026-11-20-origin-pin-C-20261120T171912:stuck": "2026-12-26T13:29:05Z",
-  "queue:2026-12-22-read-power-a-B:missed": "2026-12-25T06:32:25Z",
+  "queue:2026-12-22-read-power-a-B:missed": "2026-12-27T06:04:52Z",
   "run:Post queue": "2026-12-26T22:07:11Z",
-  "queue:2026-12-22-read-power-b-B:missed": "2026-12-25T06:32:25Z",
+  "queue:2026-12-22-read-power-b-B:missed": "2026-12-27T06:04:52Z",
   "queue:lst-2026-11-28-mirror-says-no:missed": "2026-12-25T06:32:25Z",
   "queue:2026-12-22-read-power-a-C:missed": "2026-12-25T06:32:25Z",
   "queue:2026-12-22-read-power-b-C:missed": "2026-12-25T06:32:25Z",
   "queue:lst-2026-11-30-peace-with-getting-hit:missed": "2026-12-25T06:32:25Z",
   "queue:2026-12-22-read-cardio-a-A:missed": "2026-12-26T06:17:51Z",
   "queue:2026-12-22-read-cardio-b-A:missed": "2026-12-26T06:17:51Z",
-  "queue:lst-2026-11-30-spar-someone-better:missed": "2026-12-26T06:17:51Z"
+  "queue:lst-2026-11-30-spar-someone-better:missed": "2026-12-26T06:17:51Z",
+  "queue:lst-2026-11-26-calmer-not-angrier:missed": "2026-12-27T06:04:52Z"
 }
