@@ -953,5 +953,10 @@
     "at": "2026-12-27T11:05:00Z",
     "who": "claude",
     "text": "Daily check: posting still failing on the expired Instagram login (GitHub secret not updated). 3 more missed on 26 Dec. Sent Matteo one note."
+  },
+  {
+    "at": "2026-12-27T12:31:44Z",
+    "who": "system",
+    "text": "Sent 21 Threads posts to Telegram"
   }
 ]
