@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "read": 70,
- "blocked": 4,
+ "blocked": 6,
  "no_sound_info": 0,
  "_how": "tools/instagram/sound_scout.py. cleared=true sounds can be attached by the Audio API (audio_id); others only in the Instagram app.",
  "sounds": [
@@ -34,12 +34,12 @@
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 494895,
+   "views": 494991,
    "best_x": 10.4,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DPWfDVTjn7j/",
-     "views": 494895,
+     "views": 494991,
      "x": 10.4,
      "handle": "firas_zahabi",
      "hook": "The cross block is one of my favourite defensive technique. It’s really useful i"
@@ -56,12 +56,12 @@
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 367678,
+   "views": 367702,
    "best_x": 7.7,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DTiRzTJjml7/",
-     "views": 367678,
+     "views": 367702,
      "x": 7.7,
      "handle": "firas_zahabi",
      "hook": "Try this armbar switch whenever your opponent is resisting with a figure 4 grip."
@@ -122,12 +122,12 @@
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 307359,
+   "views": 307536,
    "best_x": 6.5,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DO_QxFVjvu2/",
-     "views": 307359,
+     "views": 307536,
      "x": 6.5,
      "handle": "firas_zahabi",
      "hook": "The ruotolobrothersjiujitsu showed me this half guard trick to fight pressure, I"
@@ -144,12 +144,12 @@
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 254739,
+   "views": 254835,
    "best_x": 5.3,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DQULQT_jqqj/",
-     "views": 254739,
+     "views": 254835,
      "x": 5.3,
      "handle": "firas_zahabi",
      "hook": "We’re seeing the calf kick more than ever in MMA, here’s when to throw it for ef"
@@ -160,48 +160,26 @@
    "first_seen": "2026-10-20"
   },
   {
-   "key": "Original audio @themuaythaiguy (https://www.instagram.com/reel/Dg-o9yzyC7b/)",
+   "key": "Original audio @themuaythaiguy (https://www.instagram.com/reel/DhalI25p-IG/)",
    "title": "Original audio",
    "artist": "",
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 169341,
-   "best_x": 5.9,
+   "views": 214825,
+   "best_x": 15.4,
    "examples": [
     {
-     "url": "https://www.instagram.com/reel/Dg-o9yzyC7b/",
-     "views": 169341,
-     "x": 5.9,
+     "url": "https://www.instagram.com/reel/DhalI25p-IG/",
+     "views": 214825,
+     "x": 15.4,
      "handle": "themuaythaiguy",
-     "hook": "1. You sleep deeper. Hard rounds tire your body the right way. Most guys notice "
+     "hook": "Love training with the wifey muaythaimami 😍 are you lucky enough to have a partn"
     }
    ],
    "audio_id": null,
    "cleared": false,
-   "first_seen": "2026-12-21"
-  },
-  {
-   "key": "Original audio @brezojr (https://www.instagram.com/reel/Dg-UA_dgekZ/)",
-   "title": "Original audio",
-   "artist": "",
-   "kind": "original",
-   "instagram_audio_page": null,
-   "reels": 1,
-   "views": 162957,
-   "best_x": 12.8,
-   "examples": [
-    {
-     "url": "https://www.instagram.com/reel/Dg-UA_dgekZ/",
-     "views": 162957,
-     "x": 12.8,
-     "handle": "brezojr",
-     "hook": "Mom, don't buy any sweets 😂"
-    }
-   ],
-   "audio_id": null,
-   "cleared": false,
-   "first_seen": "2026-12-21"
+   "first_seen": "2026-12-28"
   },
   {
    "key": "Original audio @firas_zahabi (https://www.instagram.com/reel/DXehQ8MjgoM/)",
@@ -210,12 +188,12 @@
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 152137,
+   "views": 152166,
    "best_x": 3.2,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/DXehQ8MjgoM/",
-     "views": 152137,
+     "views": 152166,
      "x": 3.2,
      "handle": "firas_zahabi",
      "hook": "The best slip n rip in the business was Conor McGregor. Learning how to slip pro"
@@ -226,21 +204,65 @@
    "first_seen": "2026-12-07"
   },
   {
-   "key": "Original audio @brezojr (https://www.instagram.com/reel/DhFY9OJzoOn/)",
+   "key": "PERFECT (Street Fighter Beat) - OnTheClockBeats",
+   "title": "PERFECT (Street Fighter Beat)",
+   "artist": "OnTheClockBeats",
+   "kind": "music",
+   "instagram_audio_page": "https://www.instagram.com/reels/audio/1598504224574455/",
+   "reels": 1,
+   "views": 151974,
+   "best_x": 10.9,
+   "examples": [
+    {
+     "url": "https://www.instagram.com/reel/DhX8YJgyo-Z/",
+     "views": 151974,
+     "x": 10.9,
+     "handle": "themuaythaiguy",
+     "hook": "Am I missing any? 😂👇"
+    }
+   ],
+   "audio_id": null,
+   "cleared": false,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "key": "Original audio @themuaythaiguy (https://www.instagram.com/reel/DhTYXtSycVs/)",
    "title": "Original audio",
    "artist": "",
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 133411,
-   "best_x": 10.5,
+   "views": 136693,
+   "best_x": 9.8,
    "examples": [
     {
-     "url": "https://www.instagram.com/reel/DhFY9OJzoOn/",
-     "views": 133411,
-     "x": 10.5,
-     "handle": "brezojr",
-     "hook": "Lol😂😂"
+     "url": "https://www.instagram.com/reel/DhTYXtSycVs/",
+     "views": 136693,
+     "x": 9.8,
+     "handle": "themuaythaiguy",
+     "hook": "Let me give you my thoughts 👇"
+    }
+   ],
+   "audio_id": null,
+   "cleared": false,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "key": "Original audio @radu_rewers (https://www.instagram.com/reel/DhBHUr8scC_/)",
+   "title": "Original audio",
+   "artist": "",
+   "kind": "original",
+   "instagram_audio_page": null,
+   "reels": 1,
+   "views": 132178,
+   "best_x": 19.6,
+   "examples": [
+    {
+     "url": "https://www.instagram.com/reel/DhBHUr8scC_/",
+     "views": 132178,
+     "x": 19.6,
+     "handle": "radu_rewers",
+     "hook": ""
     }
    ],
    "audio_id": null,
@@ -254,12 +276,12 @@
    "kind": "music",
    "instagram_audio_page": "https://www.instagram.com/reels/audio/1035177415800650/",
    "reels": 1,
-   "views": 124764,
+   "views": 124949,
    "best_x": 5.0,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/Df28hFyNy2y/",
-     "views": 124764,
+     "views": 124949,
      "x": 5.0,
      "handle": "chewjitsu",
      "hook": "The reality of being a skilled 40+ year old black belt. 🤣"
@@ -270,114 +292,180 @@
    "first_seen": "2026-12-15"
   },
   {
-   "key": "Original audio @radu_rewers (https://www.instagram.com/reel/DhBHUr8scC_/)",
+   "key": "Original audio @themuaythaiguy (https://www.instagram.com/reel/DhWRIdIysvr/)",
    "title": "Original audio",
    "artist": "",
    "kind": "original",
    "instagram_audio_page": null,
    "reels": 1,
-   "views": 116978,
-   "best_x": 37.9,
+   "views": 122635,
+   "best_x": 8.8,
    "examples": [
     {
-     "url": "https://www.instagram.com/reel/DhBHUr8scC_/",
-     "views": 116978,
-     "x": 37.9,
-     "handle": "radu_rewers",
-     "hook": ""
-    }
-   ],
-   "audio_id": null,
-   "cleared": false,
-   "first_seen": "2026-12-21"
-  },
-  {
-   "key": "Original audio @brezojr (https://www.instagram.com/reel/Dg7vCyCAVND/)",
-   "title": "Original audio",
-   "artist": "",
-   "kind": "original",
-   "instagram_audio_page": null,
-   "reels": 1,
-   "views": 115356,
-   "best_x": 9.1,
-   "examples": [
-    {
-     "url": "https://www.instagram.com/reel/Dg7vCyCAVND/",
-     "views": 115356,
-     "x": 9.1,
-     "handle": "brezojr",
-     "hook": "1. Eating a big meal 30 minutes before. Eat 2–3 hours before."
-    }
-   ],
-   "audio_id": null,
-   "cleared": false,
-   "first_seen": "2026-12-21"
-  },
-  {
-   "key": "1% Better - Craig Brennan",
-   "title": "1% Better",
-   "artist": "Craig Brennan",
-   "kind": "music",
-   "instagram_audio_page": "https://www.instagram.com/reels/audio/4287851028157450/",
-   "reels": 1,
-   "views": 90519,
-   "best_x": 3.1,
-   "examples": [
-    {
-     "url": "https://www.instagram.com/reel/DfHscQTJlSX/",
-     "views": 90519,
-     "x": 3.1,
+     "url": "https://www.instagram.com/reel/DhWRIdIysvr/",
+     "views": 122635,
+     "x": 8.8,
      "handle": "themuaythaiguy",
-     "hook": "Habits worth stealing:"
+     "hook": "The struggle is real 😂"
     }
    ],
    "audio_id": null,
    "cleared": false,
-   "first_seen": "2026-12-21"
+   "first_seen": "2026-12-28"
   },
   {
-   "key": "I Don't Know (Extended Mix) - Erika",
-   "title": "I Don't Know (Extended Mix)",
-   "artist": "Erika",
+   "key": "Safe and Sound - Capital Cities",
+   "title": "Safe and Sound",
+   "artist": "Capital Cities",
    "kind": "music",
-   "instagram_audio_page": "https://www.instagram.com/reels/audio/875163259354107/",
+   "instagram_audio_page": "https://www.instagram.com/reels/audio/423866028123501/",
    "reels": 1,
-   "views": 61553,
-   "best_x": 4.8,
+   "views": 122031,
+   "best_x": 35.6,
    "examples": [
     {
-     "url": "https://www.instagram.com/reel/DhC0VjAB4a8/",
-     "views": 61553,
-     "x": 4.8,
+     "url": "https://www.instagram.com/reel/DhaoND-h5_w/",
+     "views": 122031,
+     "x": 35.6,
      "handle": "brezojr",
-     "hook": "Haha real😂💪🏼"
+     "hook": "It's just a joke guys 😂"
     }
    ],
    "audio_id": null,
    "cleared": false,
-   "first_seen": "2026-12-21"
+   "first_seen": "2026-12-28"
   },
   {
-   "key": "Champagne Coast (Remix Version) - aurelia, dopuu",
-   "title": "Champagne Coast (Remix Version)",
-   "artist": "aurelia, dopuu",
-   "kind": "music",
-   "instagram_audio_page": "https://www.instagram.com/reels/audio/1515647980038785/",
+   "key": "Original audio @themuaythaiguy (https://www.instagram.com/reel/DhZRkctpz9g/)",
+   "title": "Original audio",
+   "artist": "",
+   "kind": "original",
+   "instagram_audio_page": null,
    "reels": 1,
-   "views": 57043,
-   "best_x": 4.5,
+   "views": 115739,
+   "best_x": 8.3,
    "examples": [
     {
-     "url": "https://www.instagram.com/reel/DhIquYQqRAO/",
-     "views": 57043,
-     "x": 4.5,
-     "handle": "brezojr",
-     "hook": "Living this life in Thailand is my dream come true and I’ll do everything I can "
+     "url": "https://www.instagram.com/reel/DhZRkctpz9g/",
+     "views": 115739,
+     "x": 8.3,
+     "handle": "themuaythaiguy",
+     "hook": "You think you suck at Muay Thai? 👎"
     }
    ],
    "audio_id": null,
    "cleared": false,
-   "first_seen": "2026-12-21"
+   "first_seen": "2026-12-28"
+  },
+  {
+   "key": "Original audio @themuaythaiguy (https://www.instagram.com/reel/DhV4Ezhyytn/)",
+   "title": "Original audio",
+   "artist": "",
+   "kind": "original",
+   "instagram_audio_page": null,
+   "reels": 1,
+   "views": 109426,
+   "best_x": 7.8,
+   "examples": [
+    {
+     "url": "https://www.instagram.com/reel/DhV4Ezhyytn/",
+     "views": 109426,
+     "x": 7.8,
+     "handle": "themuaythaiguy",
+     "hook": "Starting Muay Thai in your 30s isn’t a disadvantage. I’m living proof. I’m in my"
+    }
+   ],
+   "audio_id": null,
+   "cleared": false,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "key": "Original audio @radu_rewers (https://www.instagram.com/reel/DhDg_TmtMUS/)",
+   "title": "Original audio",
+   "artist": "",
+   "kind": "original",
+   "instagram_audio_page": null,
+   "reels": 1,
+   "views": 104780,
+   "best_x": 15.5,
+   "examples": [
+    {
+     "url": "https://www.instagram.com/reel/DhDg_TmtMUS/",
+     "views": 104780,
+     "x": 15.5,
+     "handle": "radu_rewers",
+     "hook": "Am primit primul compliment în viata…"
+    }
+   ],
+   "audio_id": null,
+   "cleared": false,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "key": "Phuket - Jade Horizon",
+   "title": "Phuket",
+   "artist": "Jade Horizon",
+   "kind": "music",
+   "instagram_audio_page": "https://www.instagram.com/reels/audio/1240211524920244/",
+   "reels": 1,
+   "views": 89105,
+   "best_x": 6.4,
+   "examples": [
+    {
+     "url": "https://www.instagram.com/reel/DhSvWE6yFr4/",
+     "views": 89105,
+     "x": 6.4,
+     "handle": "themuaythaiguy",
+     "hook": "How many of these 10 would you survive? 🇹🇭"
+    }
+   ],
+   "audio_id": null,
+   "cleared": false,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "key": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) - Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
+   "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard)",
+   "artist": "Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",
+   "kind": "music",
+   "instagram_audio_page": "https://www.instagram.com/reels/audio/1058774317195570/",
+   "reels": 1,
+   "views": 71037,
+   "best_x": 5.1,
+   "examples": [
+    {
+     "url": "https://www.instagram.com/reel/DhQKjTAy1yP/",
+     "views": 71037,
+     "x": 5.1,
+     "handle": "themuaythaiguy",
+     "hook": "Save this one. Which are you missing? 👇"
+    }
+   ],
+   "audio_id": null,
+   "cleared": false,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "key": "Muay Thai Trapper - STRYK MODE",
+   "title": "Muay Thai Trapper",
+   "artist": "STRYK MODE",
+   "kind": "music",
+   "instagram_audio_page": "https://www.instagram.com/reels/audio/1943209383229417/",
+   "reels": 1,
+   "views": 46099,
+   "best_x": 3.3,
+   "examples": [
+    {
+     "url": "https://www.instagram.com/reel/DhdbDc7SUzQ/",
+     "views": 46099,
+     "x": 3.3,
+     "handle": "themuaythaiguy",
+     "hook": "What’s your #1 muay thai goal for 2027? Comment CAMP and I’ll build your custom "
+    }
+   ],
+   "audio_id": null,
+   "cleared": false,
+   "first_seen": "2026-12-28"
   },
   {
    "key": "Me And The Devil Instrumental - Ergashov",
@@ -386,13 +474,13 @@
    "kind": "music",
    "instagram_audio_page": "https://www.instagram.com/reels/audio/1932491554335465/",
    "reels": 1,
-   "views": 12132,
-   "best_x": 4.8,
+   "views": 12278,
+   "best_x": 4.7,
    "examples": [
     {
      "url": "https://www.instagram.com/reel/Dga8pDTBmHA/",
-     "views": 12132,
-     "x": 4.8,
+     "views": 12278,
+     "x": 4.7,
      "handle": "tinapham.co",
      "hook": "She took too long to bring me food."
     }
