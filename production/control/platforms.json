@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:18:24Z",
+  "updated": "2026-12-29T20:04:53Z",
   "platforms": {
     "instagram": {
       "followers": null,
@@ -8,7 +8,7 @@
       "next_slot": "2026-12-26T19:30:00Z",
       "plan_per_day": 3,
       "plan_mix": "3 trial reels",
-      "posted_7d": 3,
+      "posted_7d": 2,
       "token_expires": "2026-12-13",
       "warn": "Login expires in -16 days"
     },
@@ -32,7 +32,7 @@
       "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-29T15:00:00Z",
+      "next_slot": "2026-12-29T20:30:00Z",
       "plan_per_day": 0,
       "plan_mix": "3 reels + 3 written posts",
       "posted_7d": 0,
@@ -45,7 +45,7 @@
       "last_post": "2026-12-23T00:06:19Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2026-12-29T17:30:00Z",
+      "next_slot": "2026-12-29T21:00:00Z",
       "privacy": "public",
       "plan_per_day": 3,
       "plan_mix": "3 Shorts",
@@ -173,16 +173,6 @@
         "shares": null,
         "saves": null,
         "url": "https://www.instagram.com/reel/DgYUoj6h9EP/"
-      }
-    },
-    "2026-11-24-spotting-danger-A": {
-      "instagram": {
-        "views": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saves": null,
-        "url": "https://www.instagram.com/reel/DgIiMBdgiNQ/"
       }
     },
     "2026-12-05-loma-ep1-J": {
@@ -343,26 +333,6 @@
         "shares": null,
         "saves": null,
         "url": "https://www.instagram.com/reel/DgJdo3Hk4zO/"
-      }
-    },
-    "lst-2026-11-24-hands-up-relaxed": {
-      "instagram": {
-        "views": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saves": null,
-        "url": "https://www.instagram.com/reel/DgIHyg9Ept9/"
-      }
-    },
-    "lst-2026-11-24-hard-conversations": {
-      "instagram": {
-        "views": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saves": null,
-        "url": "https://www.instagram.com/reel/DgIf0U8DPAO/"
       }
     },
     "lst-2026-11-24-wont-stop-kicking": {
