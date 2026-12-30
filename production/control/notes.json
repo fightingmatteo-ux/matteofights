@@ -798,5 +798,9 @@
   {
     "id": "health-job:2026-11-20-origin-pin-C-20261120T171912:stuck-2026123006",
     "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T171912 has had no result for over 2 h."
+  },
+  {
+    "id": "n-1230-ig-still-down",
+    "text": "Instagram posting has been down 7 days (nothing since 22 Dec, 12 approved posts now overdue). GitHub still has the expired login. Fix, about 5 min: developers.facebook.com > My Apps > matteofights-poster > Use cases > Instagram > Customize > API setup with Instagram login > Generate token for @matteofights. Put it in secrets/meta.env as IG_ACCESS_TOKEN, then run `bash tools/ops/sync-secrets.sh --github`. Tell me when it's done: I'll test it and re-space the overdue posts before they go out."
   }
 ]
