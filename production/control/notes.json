@@ -1,41 +1,5 @@
 [
   {
-    "id": "health-job:2026-11-20-origin-pin-B-20261120T171718:stuck-2026120620",
-    "text": "⚠️ Cloud render 2026-11-20-origin-pin-B-20261120T171718 has had no result for over 2 h."
-  },
-  {
-    "id": "health-job:2026-11-20-origin-pin-C-20261120T154222:stuck-2026120620",
-    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T154222 has had no result for over 2 h."
-  },
-  {
-    "id": "health-job:2026-11-20-origin-pin-C-20261120T170840:stuck-2026120620",
-    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T170840 has had no result for over 2 h."
-  },
-  {
-    "id": "health-job:2026-11-20-origin-pin-C-20261120T171912:stuck-2026120620",
-    "text": "⚠️ Cloud render 2026-11-20-origin-pin-C-20261120T171912 has had no result for over 2 h."
-  },
-  {
-    "id": "trial-loma-ep1",
-    "text": "🏆 Hook test done: loma-ep1 (24 h, 3 variants)\n\nWinner: J, question opening\n\"Why do good boxers look completely lost against Lomachenko?\"\n64% stayed past 3 s, 9.1 s avg watch, 1,985 views (0.76x normal), 12 saves+shares per 1k\n\nThe others: K 62% stayed past 3 s, 10.2 s avg watch, 1,924 views, 10 saves+shares per 1k; M 67% stayed past 3 s, 8.5 s avg watch, 2,143 views, 3 saves+shares per 1k\n\nToo close to call, so the views decide. Round 2 next: I re-cut J 5 ways, aimed at where people drop off, and queue them unapproved for your yes. Want the cuts to follow the exact drop-offs? In the next 4 h open the reel's Insights, look at the retention graph and send where it drops (a Studio revision note on 2026-12-05-loma-ep1-J, e.g. \"drops at 3 s and 12 s\", or a screenshot upload with the note \"retention 2026-12-05-loma-ep1-J\"). Don't share it to the grid yet. https://www.instagram.com/reel/DglFuu8hHzw/\n\nAcross all tests so far: question openings place best (60% avg placing, 3 clear wins in 10 variants)."
-  },
-  {
-    "id": "health-queue:lst-2026-10-30-not-a-beginner:failed-2026120802",
-    "text": "⚠️ lst-2026-10-30-not-a-beginner failed to post: GET https://graph.facebook.com/v23.0/530317382955170 -> 404: {\"title\":\"Not Found\",\"detail\":\"No audio asset found for the given ID\",\"status\":404}"
-  },
-  {
-    "id": "health-job:2026-11-20-origin-pin-A-20261120T152131:stuck-2026120802",
-    "text": "⚠️ Cloud render 2026-11-20-origin-pin-A-20261120T152131 has had no result for over 2 h."
-  },
-  {
-    "id": "health-job:2026-11-20-origin-pin-A-20261120T171805:stuck-2026120802",
-    "text": "⚠️ Cloud render 2026-11-20-origin-pin-A-20261120T171805 has had no result for over 2 h."
-  },
-  {
-    "id": "health-job:2026-11-20-origin-pin-B-20261120T152232:stuck-2026120802",
-    "text": "⚠️ Cloud render 2026-11-20-origin-pin-B-20261120T152232 has had no result for over 2 h."
-  },
-  {
     "id": "health-job:2026-11-20-origin-pin-B-20261120T171718:stuck-2026120802",
     "text": "⚠️ Cloud render 2026-11-20-origin-pin-B-20261120T171718 has had no result for over 2 h."
   },
@@ -802,5 +766,37 @@
   {
     "id": "n-1230-ig-still-down",
     "text": "Instagram posting has been down 7 days (nothing since 22 Dec, 12 approved posts now overdue). GitHub still has the expired login. Fix, about 5 min: developers.facebook.com > My Apps > matteofights-poster > Use cases > Instagram > Customize > API setup with Instagram login > Generate token for @matteofights. Put it in secrets/meta.env as IG_ACCESS_TOKEN, then run `bash tools/ops/sync-secrets.sh --github`. Tell me when it's done: I'll test it and re-space the overdue posts before they go out."
+  },
+  {
+    "id": "health-queue:2026-12-22-read-cardio-b-A:missed-2026123019",
+    "text": "⏰ 2026-12-22-read-cardio-b-A was due 2026-12-28T22:00:00Z and still hasn't posted."
+  },
+  {
+    "id": "health-queue:2026-12-22-read-power-a-B:missed-2026123019",
+    "text": "⏰ 2026-12-22-read-power-a-B was due 2026-12-26T19:30:00Z and still hasn't posted."
+  },
+  {
+    "id": "health-queue:2026-12-22-read-power-a-C:missed-2026123019",
+    "text": "⏰ 2026-12-22-read-power-a-C was due 2026-12-27T19:30:00Z and still hasn't posted."
+  },
+  {
+    "id": "health-queue:2026-12-22-read-power-b-B:missed-2026123019",
+    "text": "⏰ 2026-12-22-read-power-b-B was due 2026-12-26T22:00:00Z and still hasn't posted."
+  },
+  {
+    "id": "health-queue:2026-12-22-read-power-b-C:missed-2026123019",
+    "text": "⏰ 2026-12-22-read-power-b-C was due 2026-12-27T22:00:00Z and still hasn't posted."
+  },
+  {
+    "id": "health-queue:lst-2026-10-30-not-a-beginner:missed-2026123019",
+    "text": "⏰ lst-2026-10-30-not-a-beginner was due 2026-12-27T23:30:00Z and still hasn't posted."
+  },
+  {
+    "id": "health-queue:lst-2026-11-26-calmer-not-angrier:missed-2026123019",
+    "text": "⏰ lst-2026-11-26-calmer-not-angrier was due 2026-12-26T23:30:00Z and still hasn't posted."
+  },
+  {
+    "id": "health-queue:lst-2026-11-28-friends-dont-get-it:missed-2026123019",
+    "text": "⏰ lst-2026-11-28-friends-dont-get-it was due 2026-12-28T23:30:00Z and still hasn't posted."
   }
 ]
