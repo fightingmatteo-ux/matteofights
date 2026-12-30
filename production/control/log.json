@@ -993,5 +993,10 @@
     "at": "2026-12-30T11:05:00Z",
     "who": "claude",
     "text": "Daily check: posting still down (expired Instagram login on GitHub), 12 approved posts overdue. One reminder note to Matteo (last was 27 Dec)."
+  },
+  {
+    "at": "2026-12-30T12:31:14Z",
+    "who": "system",
+    "text": "Sent 14 Threads posts to Telegram"
   }
 ]
