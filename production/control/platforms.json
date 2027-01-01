@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:06:22Z",
+  "updated": "2027-01-01T19:57:28Z",
   "platforms": {
     "instagram": {
       "followers": null,
@@ -32,7 +32,7 @@
       "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2027-01-01T15:00:00Z",
+      "next_slot": "2027-01-01T20:30:00Z",
       "plan_per_day": 0,
       "plan_mix": "3 reels + 3 written posts",
       "posted_7d": 0,
@@ -45,7 +45,7 @@
       "last_post": "2026-12-23T00:06:19Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2027-01-01T17:30:00Z",
+      "next_slot": "2027-01-01T21:00:00Z",
       "privacy": "public",
       "plan_per_day": 3,
       "plan_mix": "3 Shorts",
@@ -629,7 +629,7 @@
     },
     "lst-2026-11-21-lazy-guard": {
       "facebook": {
-        "views": 415,
+        "views": 416,
         "url": "https://www.facebook.com/reel/1164741293189269"
       }
     },
