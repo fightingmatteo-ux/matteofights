@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:57:28Z",
+  "updated": "2027-01-02T06:38:24Z",
   "platforms": {
     "instagram": {
       "followers": null,
@@ -10,7 +10,7 @@
       "plan_mix": "3 trial reels",
       "posted_7d": 0,
       "token_expires": "2026-12-13",
-      "warn": "Login expires in -19 days"
+      "warn": "Login expires in -20 days"
     },
     "facebook": {
       "followers": 1290,
@@ -19,7 +19,7 @@
       "last_post": "2026-11-30T00:36:38Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2027-01-02T00:30:00Z",
+      "next_slot": "2027-01-03T00:30:00Z",
       "plan_per_day": 1,
       "plan_mix": "1 reel (best Instagram reel at 72 h)",
       "posted_7d": 0,
@@ -32,7 +32,7 @@
       "last_post": "2026-11-29T02:06:42Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2027-01-01T20:30:00Z",
+      "next_slot": "2027-01-02T15:00:00Z",
       "plan_per_day": 0,
       "plan_mix": "3 reels + 3 written posts",
       "posted_7d": 0,
@@ -40,18 +40,18 @@
       "warn": null
     },
     "youtube": {
-      "followers": 49,
+      "followers": null,
       "enabled": true,
       "last_post": "2026-12-23T00:06:19Z",
       "failed": [],
       "errors": [],
-      "next_slot": "2027-01-01T21:00:00Z",
+      "next_slot": "2027-01-02T17:30:00Z",
       "privacy": "public",
       "plan_per_day": 3,
       "plan_mix": "3 Shorts",
       "posted_7d": 0,
       "token_expires": null,
-      "warn": null
+      "warn": "YouTube numbers failed: GET https://www.googleapis.com/youtube/v3/channels -> 401: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The request u"
     }
   },
   "posts": {
@@ -333,12 +333,6 @@
         "shares": null,
         "saves": null,
         "url": "https://www.instagram.com/reel/DhRPVEDBmZ_/"
-      },
-      "youtube": {
-        "views": 3,
-        "likes": 0,
-        "comments": 0,
-        "url": "https://youtube.com/shorts/b3RSD3eA6wM"
       }
     },
     "lst-2026-10-15-built-for-fight-night": {
